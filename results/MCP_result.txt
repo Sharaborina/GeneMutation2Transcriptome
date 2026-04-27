@@ -1,0 +1,73 @@
+/Users/lyubovsharaborina/PycharmProjects/InterpretNN/.venv/bin/python /Users/lyubovsharaborina/PycharmProjects/InterpretNN/ml_mcp_analysis.py
+Data shape: (34, 54675)
+Labels:
+label
+1    24
+0    10
+Name: count, dtype: int64
+
+=== Fold 1 ===
+Accuracy:  0.857
+Precision: 0.833
+Recall:    1.000
+F1:        0.909
+
+=== Fold 2 ===
+Accuracy:  0.714
+Precision: 0.714
+Recall:    1.000
+F1:        0.833
+
+=== Fold 3 ===
+Accuracy:  0.857
+Precision: 0.833
+Recall:    1.000
+F1:        0.909
+
+=== Fold 4 ===
+Accuracy:  0.571
+Precision: 0.667
+Recall:    0.800
+F1:        0.727
+
+=== Fold 5 ===
+Accuracy:  0.667
+Precision: 0.667
+Recall:    1.000
+F1:        0.800
+
+=== MLP Results ===
+Accuracy:  0.733 ± 0.124
+Precision: 0.743 ± 0.085
+Recall:    0.960 ± 0.089
+F1:        0.836 ± 0.077
+
+=== SHAP for MLP ===
+Running SHAP KernelExplainer...
+100%|██████████| 20/20 [00:01<00:00, 16.70it/s]
+
+Top SHAP genes for MLP:
+        gene gene_readable  shap_importance
+ 214433_s_at      SELENBP1         0.026411
+   210504_at          KLF1         0.015455
+   242335_at      SLC25A37         0.014387
+ 204848_x_at          HBG1         0.010866
+ 223645_s_at        TXLNGY         0.009916
+ 203757_s_at       CEACAM6         0.009797
+   236694_at        TXLNGY         0.008765
+ 203116_s_at          FECH         0.008236
+   204351_at         S100P         0.008051
+   218864_at          TNS1         0.007868
+1552713_a_at        SLC4A1         0.007849
+   219672_at          AHSP         0.007464
+   205592_at        SLC4A1         0.006479
+   225046_at  LOC102724441         0.006427
+   203153_at         IFIT1         0.006366
+   205826_at         MYOM2         0.006300
+   242625_at         RSAD2         0.006274
+ 204466_s_at          SNCA         0.006104
+   228361_at          E2F2         0.005901
+ 215043_s_at        GUSBP3         0.005778
+
+SHAP for MLP done.
+

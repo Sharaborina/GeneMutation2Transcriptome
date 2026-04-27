@@ -1,0 +1,35 @@
+sample_id,title,source_name_ch1,characteristics_ch1
+GSM1293592,"groupA, biological rep1",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293593,"groupA, biological rep2",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293594,"groupA, biological rep3",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293595,"groupA, biological rep4",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293596,"groupA, biological rep5",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293597,"groupA, biological rep6",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293598,"groupA, biological rep7",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293599,"groupA, biological rep8",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293600,"groupA, biological rep9",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293601,"groupA, biological rep10",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293602,"groupA, biological rep11",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293603,"groupA, biological rep12",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293604,"groupA, biological rep13",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293605,"groupA, biological rep14",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293606,"groupA, biological rep15",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293607,"groupA, biological rep16",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293608,"groupA, biological rep17",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293609,"groupA, biological rep18",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293610,"groupA, biological rep19",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293611,"groupA, biological rep20",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293612,"groupA, biological rep21",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293613,"groupA, biological rep22",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293614,"groupA, biological rep23",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293615,"groupA, biological rep24",PBMC,diagnosis: sickle cell anemia (SCA) | tissue: PBMC
+GSM1293616,"control, biological rep1",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293617,"control, biological rep2",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293618,"control, biological rep4",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293619,"control, biological rep5",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293620,"control, biological rep6",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293621,"control, biological rep7",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293622,"control, biological rep8",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293623,"control, biological rep9",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293624,"control, biological rep10",PBMC,diagnosis: normal | tissue: PBMC
+GSM1293625,"control, biological rep11",PBMC,diagnosis: normal | tissue: PBMC

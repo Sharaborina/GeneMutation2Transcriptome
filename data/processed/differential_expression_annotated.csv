@@ -1,0 +1,2001 @@
+gene,p_value,gene_symbol,gene_title,gene_symbol_clean
+206834_at,2.3455102606716046e-06,HBD,"hemoglobin, delta",HBD
+227609_at,3.8251191142120705e-06,EPSTI1,epithelial stromal interaction 1 (breast),EPSTI1
+214453_s_at,5.1770209894098915e-06,IFI44,interferon-induced protein 44,IFI44
+204439_at,5.636697183472983e-06,IFI44L,interferon-induced protein 44-like,IFI44L
+205950_s_at,1.4159845050090209e-05,CA1,carbonic anhydrase I,CA1
+1553369_at,1.5791494978102083e-05,FAM129C,"family with sequence similarity 129, member C",FAM129C
+266_s_at,1.7736469036991546e-05,CD24,CD24 molecule,CD24
+211745_x_at,1.8630338885567496e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+202086_at,2.328162882171885e-05,MX1,"myxovirus (influenza virus) resistance 1, interferon-inducible protein p78 (mouse)",MX1
+214414_x_at,3.187698162377709e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+203153_at,3.6150748033232014e-05,IFIT1,interferon-induced protein with tetratricopeptide repeats 1,IFIT1
+205592_at,3.7008082765600826e-05,SLC4A1,"solute carrier family 4 (anion exchanger), member 1 (Diego blood group)",SLC4A1
+226702_at,3.7203103894161086e-05,CMPK2,"cytidine monophosphate (UMP-CMP) kinase 2, mitochondrial",CMPK2
+213515_x_at,3.821642257636692e-05,HBG1 /// HBG2,"hemoglobin, gamma A /// hemoglobin, gamma G",HBG1
+204018_x_at,3.85933309852811e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+242625_at,4.256115328075369e-05,RSAD2,radical S-adenosyl methionine domain containing 2,RSAD2
+209771_x_at,4.505526166211448e-05,CD24,CD24 molecule,CD24
+213797_at,4.8208738416430185e-05,RSAD2,radical S-adenosyl methionine domain containing 2,RSAD2
+209458_x_at,4.92263481622159e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+217414_x_at,5.171706329848279e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+211560_s_at,5.269340317736856e-05,ALAS2,"aminolevulinate, delta-, synthase 2",ALAS2
+204848_x_at,5.2723266740095496e-05,HBG1 /// HBG2,"hemoglobin, gamma A /// hemoglobin, gamma G",HBG1
+210873_x_at,5.307657575452037e-05,APOBEC3A /// APOBEC3A_B,"apolipoprotein B mRNA editing enzyme, catalytic polypeptide-like 3A /// APOBEC3A and APOBEC3B deletion hybrid",APOBEC3A
+243271_at,5.65645379692185e-05,,,
+208650_s_at,5.781150946322031e-05,CD24,CD24 molecule,CD24
+215925_s_at,6.154034771416606e-05,CD72,CD72 molecule,CD72
+211699_x_at,6.16640908724673e-05,HBA1 /// HBA2,"hemoglobin, alpha 1 /// hemoglobin, alpha 2",HBA1
+204415_at,6.228725569238334e-05,IFI6,"interferon, alpha-inducible protein 6",IFI6
+44673_at,6.353245653723e-05,SIGLEC1,"sialic acid binding Ig-like lectin 1, sialoadhesin",SIGLEC1
+204419_x_at,7.129241041336407e-05,HBG1 /// HBG2,"hemoglobin, gamma A /// hemoglobin, gamma G",HBG1
+208651_x_at,7.88162169090438e-05,CD24,CD24 molecule,CD24
+216054_x_at,7.92003859975559e-05,MYL4,"myosin, light chain 4, alkali; atrial, embryonic",MYL4
+216379_x_at,8.636911357930114e-05,CD24,CD24 molecule,CD24
+204747_at,8.798753746669563e-05,IFIT3,interferon-induced protein with tetratricopeptide repeats 3,IFIT3
+212827_at,9.007014674792911e-05,IGHM,immunoglobulin heavy constant mu,IGHM
+202411_at,9.308158205452975e-05,IFI27,"interferon, alpha-inducible protein 27",IFI27
+209969_s_at,0.00010064409111245378,STAT1,"signal transducer and activator of transcription 1, 91kDa",STAT1
+240336_at,0.00012158473942902636,HBM,"hemoglobin, mu",HBM
+232686_at,0.0001299310145191186,SIGLEC17P,"sialic acid binding Ig-like lectin 17, pseudogene",SIGLEC17P
+210889_s_at,0.00013243035379681184,FCGR2B,"Fc fragment of IgG, low affinity IIb, receptor (CD32)",FCGR2B
+229450_at,0.00014560045266388903,IFIT3,interferon-induced protein with tetratricopeptide repeats 3,IFIT3
+226811_at,0.00015086903121875307,FAM46C,"family with sequence similarity 46, member C",FAM46C
+211696_x_at,0.00015837834986962837,HBB,"hemoglobin, beta",HBB
+219672_at,0.00016477538475387197,AHSP,alpha hemoglobin stabilizing protein,AHSP
+202270_at,0.000166597518509918,GBP1,"guanylate binding protein 1, interferon-inducible",GBP1
+218400_at,0.00016681682147553248,OAS3,"2'-5'-oligoadenylate synthetase 3, 100kDa",OAS3
+209116_x_at,0.00016725329303917855,HBB,"hemoglobin, beta",HBB
+204581_at,0.00017227399942674925,CD22,CD22 molecule,CD22
+219629_at,0.0001793191928546408,FAM118A,"family with sequence similarity 118, member A",FAM118A
+220068_at,0.00018499488839734493,VPREB3,pre-B lymphocyte 3,VPREB3
+235276_at,0.00019560086402123868,EPSTI1,epithelial stromal interaction 1 (breast),EPSTI1
+226122_at,0.00019725398168751794,PLEKHG1,"pleckstrin homology domain containing, family G (with RhoGef domain) member 1",PLEKHG1
+228599_at,0.00022245021424769108,MS4A1,"membrane-spanning 4-domains, subfamily A, member 1",MS4A1
+217232_x_at,0.00023724633655536787,HBB,"hemoglobin, beta",HBB
+228372_at,0.00023857866889689494,C10orf128,chromosome 10 open reading frame 128,C10orf128
+239979_at,0.00026317396599753756,,,
+210088_x_at,0.00028146947541809537,MYL4,"myosin, light chain 4, alkali; atrial, embryonic",MYL4
+221969_at,0.00028692641543211065,PAX5,paired box 5,PAX5
+227224_at,0.00031523229877584486,RALGPS2,Ral GEF with PH domain and SH3 binding motif 2,RALGPS2
+210395_x_at,0.00032104671694506616,MYL4,"myosin, light chain 4, alkali; atrial, embryonic",MYL4
+203038_at,0.00035444362278944406,PTPRK,"protein tyrosine phosphatase, receptor type, K",PTPRK
+230245_s_at,0.0003629466792012071,LINC00926,long intergenic non-protein coding RNA 926,LINC00926
+39318_at,0.0003661631067466824,TCL1A,T-cell leukemia/lymphoma 1A,TCL1A
+44790_s_at,0.00039385810627068726,KIAA0226L,KIAA0226-like,KIAA0226L
+227646_at,0.00040623840699660965,EBF1,early B-cell factor 1,EBF1
+206133_at,0.00041173505093892115,XAF1,XIAP associated factor 1,XAF1
+217502_at,0.0004150112985703994,IFIT2,interferon-induced protein with tetratricopeptide repeats 2,IFIT2
+217427_s_at,0.0004288838578039761,HIRA,histone cell cycle regulator,HIRA
+226757_at,0.0004445185801426543,IFIT2,interferon-induced protein with tetratricopeptide repeats 2,IFIT2
+210746_s_at,0.0004556189559553165,EPB42,erythrocyte membrane protein band 4.2,EPB42
+217572_at,0.0005035872712092522,,,
+214407_x_at,0.0005067976046054888,GYPB,glycophorin B (MNS blood group),GYPB
+241525_at,0.0005323696727646876,LOC200772,uncharacterized LOC200772,LOC200772
+214433_s_at,0.0005481454834295157,SELENBP1,selenium binding protein 1,SELENBP1
+1558397_at,0.000573230460250147,PECAM1,platelet/endothelial cell adhesion molecule 1,PECAM1
+209995_s_at,0.0005822878935579083,TCL1A,T-cell leukemia/lymphoma 1A,TCL1A
+AFFX-HUMISGF3A/M97935_5_at,0.0005918163221421567,STAT1,"signal transducer and activator of transcription 1, 91kDa",STAT1
+235643_at,0.0006016558106677292,SAMD9L,sterile alpha motif domain containing 9-like,SAMD9L
+213256_at,0.0006235036916819118,MARCH3,"membrane-associated ring finger (C3HC4) 3, E3 ubiquitin protein ligase",MARCH3
+243968_x_at,0.0006458759030239195,FCRL1,Fc receptor-like 1,FCRL1
+232375_at,0.0006848350451970644,,,
+219519_s_at,0.0006865628109167585,SIGLEC1,"sialic acid binding Ig-like lectin 1, sialoadhesin",SIGLEC1
+209583_s_at,0.0006916045082602806,CD200,CD200 molecule,CD200
+216984_x_at,0.0007067559572316745,CKAP2 /// IGLC1 /// IGLJ2 /// IGLJ2 /// IGLJ3 /// IGLJ3 /// IGLJ3 /// IGLV1-44 /// IGLV2-14 /// IGLV@,cytoskeleton associated protein 2 /// immunoglobulin lambda constant 1 (Mcg marker) ///  /// immunoglobulin lambda joining 2 /// immunoglobulin lambda joining 3 /// immunoglobulin lambda joining 3 ///  /// immunoglobulin lambda variable 1-44 ///  /// immunoglobulin lambda variable cluster,CKAP2
+216510_x_at,0.0007364395507967983,IGHA1 /// IGHG1 /// IGHM /// IGHV3-23 /// IGHV4-31,immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 3-23 /// immunoglobulin heavy variable 4-31,IGHA1
+228377_at,0.0007375759589135051,KLHL14,kelch-like family member 14,KLHL14
+231972_at,0.0007596306109949965,,,
+231078_at,0.0007641725670320278,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+200986_at,0.0008090740217089195,SERPING1,"serpin peptidase inhibitor, clade G (C1 inhibitor), member 1",SERPING1
+230983_at,0.0008268794780005291,FAM129C,"family with sequence similarity 129, member C",FAM129C
+219863_at,0.0008296554580457059,HERC5,HECT and RLD domain containing E3 ubiquitin protein ligase 5,HERC5
+205483_s_at,0.000977522631200162,ISG15,ISG15 ubiquitin-like modifier,ISG15
+203502_at,0.0010741728499793417,BPGM,"2,3-bisphosphoglycerate mutase",BPGM
+214945_at,0.001094523015187963,FAM153A /// FAM153B /// FAM153C /// LOC100507387 /// LOC101928349 /// LOC101930363,"family with sequence similarity 153, member A /// family with sequence similarity 153, member B /// family with sequence similarity 153, member C, pseudogene /// uncharacterized LOC100507387 /// uncharacterized LOC101928349 /// uncharacterized LOC101930363",FAM153A
+238263_at,0.001139314385827986,EPHA1-AS1,EPHA1 antisense RNA 1,EPHA1-AS1
+1558185_at,0.0011708138066279892,CLLU1 /// LOC100507616,chronic lymphocytic leukemia up-regulated 1 /// uncharacterized LOC100507616,CLLU1
+1569136_at,0.001243688593285222,MGAT4A,"mannosyl (alpha-1,3-)-glycoprotein beta-1,4-N-acetylglucosaminyltransferase, isozyme A",MGAT4A
+205552_s_at,0.0013195370674712217,OAS1,"2'-5'-oligoadenylate synthetase 1, 40/46kDa",OAS1
+204794_at,0.0014353547383012838,DUSP2,dual specificity phosphatase 2,DUSP2
+214916_x_at,0.0014509861102768107,IGHA1 /// IGHA2 /// IGHG1 /// IGHG3 /// IGHM /// IGHV3-23 /// IGHV4-31,immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant alpha 2 (A2m marker) /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 3-23 /// immunoglobulin heavy variable 4-31,IGHA1
+228592_at,0.0014723861287486112,MS4A1,"membrane-spanning 4-domains, subfamily A, member 1",MS4A1
+205660_at,0.0014873671199171674,OASL,2'-5'-oligoadenylate synthetase-like,OASL
+235401_s_at,0.0015237541624534545,FCRLA,Fc receptor-like A,FCRLA
+228617_at,0.0015298273678340593,XAF1,XIAP associated factor 1,XAF1
+222529_at,0.0015415126627668738,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+202016_at,0.0016114727561320219,MEST,mesoderm specific transcript,MEST
+205758_at,0.0016378685461697568,CD8A,CD8a molecule,CD8A
+235014_at,0.001642584663478311,ILF3-AS1,ILF3 antisense RNA 1 (head to head),ILF3-AS1
+227868_at,0.0017059982160477652,LOC154761,"family with sequence similarity 115, member C pseudogene",LOC154761
+1552807_a_at,0.0017420010326018862,SIGLEC10,sialic acid binding Ig-like lectin 10,SIGLEC10
+229487_at,0.0017571464461599365,EBF1,early B-cell factor 1,EBF1
+217258_x_at,0.0017655970521402423,IGLV1-44,immunoglobulin lambda variable 1-44,IGLV1-44
+216401_x_at,0.001769623655872252,IGKV1-37 /// IGKV1-37 /// IGKV1D-37 /// IGKV1D-37,immunoglobulin kappa variable 1-37 (non-functional) ///  /// immunoglobulin kappa variable 1D-37 (non-functional) ///,IGKV1-37
+231029_at,0.0017716134449270223,F5,"coagulation factor V (proaccelerin, labile factor)",F5
+204995_at,0.001822826418617839,CDK5R1,"cyclin-dependent kinase 5, regulatory subunit 1 (p35)",CDK5R1
+216833_x_at,0.001888450341039743,GYPB,glycophorin B (MNS blood group),GYPB
+59644_at,0.0019194390412715714,BMP2K,BMP2 inducible kinase,BMP2K
+214511_x_at,0.002043975757625136,FCGR1B,"Fc fragment of IgG, high affinity Ib, receptor (CD64)",FCGR1B
+219211_at,0.0020671830997980377,USP18,ubiquitin specific peptidase 18,USP18
+207459_x_at,0.00210815132501717,GYPB,glycophorin B (MNS blood group),GYPB
+209374_s_at,0.002111921990906196,IGHM,immunoglobulin heavy constant mu,IGHM
+217933_s_at,0.0021995471416504236,LAP3,leucine aminopeptidase 3,LAP3
+235372_at,0.002257497525707554,FCRLA,Fc receptor-like A,FCRLA
+223432_at,0.0023076652941679044,OSBP2,oxysterol binding protein 2,OSBP2
+206760_s_at,0.002315705733470316,FCER2,"Fc fragment of IgE, low affinity II, receptor for (CD23)",FCER2
+201141_at,0.002348542497286206,GPNMB,glycoprotein (transmembrane) nmb,GPNMB
+216950_s_at,0.0023547737530388293,FCGR1A /// FCGR1B /// FCGR1C,"Fc fragment of IgG, high affinity Ia, receptor (CD64) /// Fc fragment of IgG, high affinity Ib, receptor (CD64) /// Fc fragment of IgG, high affinity Ic, receptor (CD64), pseudogene",FCGR1A
+230877_at,0.0024354746021689657,IGHD,immunoglobulin heavy constant delta,IGHD
+216517_at,0.0024812685949225995,IGKC,immunoglobulin kappa constant,IGKC
+209498_at,0.002485006475191824,CEACAM1,carcinoembryonic antigen-related cell adhesion molecule 1 (biliary glycoprotein),CEACAM1
+203887_s_at,0.0024912318302492656,THBD,thrombomodulin,THBD
+1554413_s_at,0.0025734647636126897,SNX29P1 /// SNX29P2,sorting nexin 29 pseudogene 1 /// sorting nexin 29 pseudogene 2,SNX29P1
+211820_x_at,0.0025902838896619458,GYPA,glycophorin A (MNS blood group),GYPA
+211821_x_at,0.0026463849260093737,GYPA,glycophorin A (MNS blood group),GYPA
+1555120_at,0.002655318698538392,CD96,CD96 molecule,CD96
+241535_at,0.002682261909740886,LOC101060391,formin-like protein 16-like,LOC101060391
+227309_at,0.0027432978318976584,YOD1,YOD1 deubiquitinase,YOD1
+213843_x_at,0.002770833799983702,SLC6A8,"solute carrier family 6 (neurotransmitter transporter), member 8",SLC6A8
+211637_x_at,0.002813186172124171,IGH /// IGHA1 /// IGHA2 /// IGHD /// IGHG1 /// IGHG3 /// IGHG4 /// IGHM /// IGHV3-23 /// IGHV4-31,immunoglobulin heavy locus /// immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant alpha 2 (A2m marker) /// immunoglobulin heavy constant delta /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant gamma 4 (G4m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 3-23 /// immunoglobulin heavy variable 4-31,IGH
+218876_at,0.0029523532596192796,TPPP3,tubulin polymerization-promoting protein family member 3,TPPP3
+237625_s_at,0.0029735180906935877,,,
+215262_at,0.003041068371674977,,,
+212845_at,0.003135243418703095,SAMD4A,sterile alpha motif domain containing 4A,SAMD4A
+220306_at,0.003182770797243365,FAM46C,"family with sequence similarity 46, member C",FAM46C
+205049_s_at,0.0032276571564583724,CD79A,"CD79a molecule, immunoglobulin-associated alpha",CD79A
+203116_s_at,0.003238286894542396,FECH,ferrochelatase,FECH
+215150_at,0.003318247772349952,YOD1,YOD1 deubiquitinase,YOD1
+216576_x_at,0.003370564180995806,IGK /// IGKC,immunoglobulin kappa locus /// immunoglobulin kappa constant,IGK
+217418_x_at,0.003419430134192378,MS4A1,"membrane-spanning 4-domains, subfamily A, member 1",MS4A1
+222679_s_at,0.0034982272124961483,DCUN1D1,"DCN1, defective in cullin neddylation 1, domain containing 1",DCUN1D1
+214059_at,0.003548602743292739,IFI44,interferon-induced protein 44,IFI44
+221920_s_at,0.00361038823902253,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+1563209_a_at,0.003627317632349095,MACROD2,MACRO domain containing 2,MACROD2
+215621_s_at,0.003674904981656247,IGHD,immunoglobulin heavy constant delta,IGHD
+207827_x_at,0.0037037683779614326,SNCA,"synuclein, alpha (non A4 component of amyloid precursor)",SNCA
+234764_x_at,0.0037045214865665714,CKAP2 /// DKFZp667J0810 /// IGLC1 /// IGLJ2 /// IGLJ2 /// IGLJ3 /// IGLJ3 /// IGLJ3 /// IGLV1-36 /// IGLV1-36 /// IGLV1-44 /// IGLV1-50 /// IGLV1-50 /// IGLV@,"cytoskeleton associated protein 2 /// Homo sapiens cDNA FLJ43597 fis, clone SMINT2015787, moderately similar to Immunoglobulin lambda light chain. /// immunoglobulin lambda constant 1 (Mcg marker) ///  /// immunoglobulin lambda joining 2 /// immunoglobulin lambda joining 3 /// immunoglobulin lambda joining 3 ///  /// immunoglobulin lambda variable 1-36 ///  /// immunoglobulin lambda variable 1-44 /// immunoglobulin lambda variable 1-50 (non-functional) ///  /// immunoglobulin lambda variable cluster",CKAP2
+212312_at,0.003975138688676513,BCL2L1,BCL2-like 1,BCL2L1
+1555779_a_at,0.004083533617841324,CD79A,"CD79a molecule, immunoglobulin-associated alpha",CD79A
+219546_at,0.00411491519118504,BMP2K,BMP2 inducible kinase,BMP2K
+228854_at,0.004132388350304828,,,
+221748_s_at,0.004195777912417262,TNS1,tensin 1,TNS1
+228361_at,0.0042146599123392865,E2F2,E2F transcription factor 2,E2F2
+1559078_at,0.004249385421892807,AL833181,Homo sapiens mRNA; cDNA DKFZp667E155 (from clone DKFZp667E155).,AL833181
+231933_at,0.004320504844710702,MARCH8,"membrane-associated ring finger (C3HC4) 8, E3 ubiquitin protein ligase",MARCH8
+233371_at,0.0043654456789841934,ABCC13,"ATP-binding cassette, sub-family C (CFTR/MRP), member 13, pseudogene",ABCC13
+203549_s_at,0.004447379407580226,LPL,lipoprotein lipase,LPL
+238439_at,0.004453990574006628,ANKRD22,ankyrin repeat domain 22,ANKRD22
+205569_at,0.004456082424795482,LAMP3,lysosomal-associated membrane protein 3,LAMP3
+224789_at,0.004654995610118643,DCAF12,DDB1 and CUL4 associated factor 12,DCAF12
+1552713_a_at,0.0046858445173153344,SLC4A1,"solute carrier family 4 (anion exchanger), member 1 (Diego blood group)",SLC4A1
+204466_s_at,0.004699433013734405,SNCA,"synuclein, alpha (non A4 component of amyloid precursor)",SNCA
+204560_at,0.004781227720019352,FKBP5,FK506 binding protein 5,FKBP5
+1552583_s_at,0.004829590798925765,ABCC13,"ATP-binding cassette, sub-family C (CFTR/MRP), member 13, pseudogene",ABCC13
+210356_x_at,0.004831602588511356,MS4A1,"membrane-spanning 4-domains, subfamily A, member 1",MS4A1
+238600_at,0.004947332499828177,JAKMIP1,janus kinase and microtubule interacting protein 1,JAKMIP1
+211643_x_at,0.00495756425027037,IGK /// IGKC,immunoglobulin kappa locus /// immunoglobulin kappa constant,IGK
+208268_at,0.005036597397453456,ADAM28,ADAM metallopeptidase domain 28,ADAM28
+219737_s_at,0.0050579114528772765,PCDH9,protocadherin 9,PCDH9
+211634_x_at,0.005072488119431029,IGHM,immunoglobulin heavy constant mu,IGHM
+235157_at,0.005136867342795602,,,
+211639_x_at,0.005155232918715481,IGH /// IGHA1 /// IGHA2 /// IGHD /// IGHG1 /// IGHG3 /// IGHG4 /// IGHM /// IGHV4-31,immunoglobulin heavy locus /// immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant alpha 2 (A2m marker) /// immunoglobulin heavy constant delta /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant gamma 4 (G4m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 4-31,IGH
+211650_x_at,0.005194940947567884,IGH /// IGHA1 /// IGHD /// IGHG1 /// IGHG3 /// IGHM /// IGHV3-23 /// IGHV4-31,immunoglobulin heavy locus /// immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant delta /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 3-23 /// immunoglobulin heavy variable 4-31,IGH
+231577_s_at,0.005306195924564185,GBP1,"guanylate binding protein 1, interferon-inducible",GBP1
+210797_s_at,0.0053143340457131845,OASL,2'-5'-oligoadenylate synthetase-like,OASL
+211546_x_at,0.005335417719101785,SNCA,"synuclein, alpha (non A4 component of amyloid precursor)",SNCA
+1563674_at,0.005380731530213722,FCRL2,Fc receptor-like 2,FCRL2
+223266_at,0.0055286340390387125,STRADB,STE20-related kinase adaptor beta,STRADB
+222285_at,0.005587687552562304,IGHD,immunoglobulin heavy constant delta,IGHD
+1560573_at,0.005694445065051718,LINC00944,long intergenic non-protein coding RNA 944,LINC00944
+204467_s_at,0.005701093768986598,SNCA,"synuclein, alpha (non A4 component of amyloid precursor)",SNCA
+1557293_at,0.006001676040645485,LINC00969,long intergenic non-protein coding RNA 969,LINC00969
+1569110_x_at,0.006009429534827201,LOC728613,programmed cell death 6 pseudogene,LOC728613
+242335_at,0.006262733665185668,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+213674_x_at,0.006419882986739435,IGHD,immunoglobulin heavy constant delta,IGHD
+242197_x_at,0.006702017624197927,CD36,CD36 molecule (thrombospondin receptor),CD36
+216491_x_at,0.006702821600515338,IGHM,immunoglobulin heavy constant mu,IGHM
+221824_s_at,0.006724108518230193,MARCH8,"membrane-associated ring finger (C3HC4) 8, E3 ubiquitin protein ligase",MARCH8
+210948_s_at,0.006770180586515706,LEF1,lymphoid enhancer-binding factor 1,LEF1
+226400_at,0.006812732177974566,CDC42,cell division cycle 42,CDC42
+211908_x_at,0.006814244230992101,IGK,immunoglobulin kappa locus,IGK
+243362_s_at,0.006961294786997051,LEF1-AS1,LEF1 antisense RNA 1,LEF1-AS1
+213096_at,0.007034069298432295,TMCC2,transmembrane and coiled-coil domain family 2,TMCC2
+218136_s_at,0.007069854312475755,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+222528_s_at,0.007200285478608649,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+1562367_at,0.007200613972693882,C15orf54,chromosome 15 open reading frame 54,C15orf54
+213338_at,0.007319786472278308,TMEM158,transmembrane protein 158 (gene/pseudogene),TMEM158
+202125_s_at,0.007368376368127776,TRAK2,"trafficking protein, kinesin binding 2",TRAK2
+215761_at,0.007451726134628076,DMXL2,Dmx-like 2,DMXL2
+203548_s_at,0.007509951400041696,LPL,lipoprotein lipase,LPL
+206665_s_at,0.007516882518135075,BCL2L1,BCL2-like 1,BCL2L1
+217144_at,0.007817182271179536,UBBP1 /// UBBP1 /// UBBP4 /// UBBP4,ubiquitin B pseudogene 1 ///  ///  /// ubiquitin B pseudogene 4,UBBP1
+215047_at,0.007818482789832158,TRIM58,tripartite motif containing 58,TRIM58
+226179_at,0.007835527221530499,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+235400_at,0.007842012356349834,FCRLA,Fc receptor-like A,FCRLA
+201160_s_at,0.00792559326074439,YBX3,Y box binding protein 3,YBX3
+1568781_at,0.00817629230901799,UROS,uroporphyrinogen III synthase,UROS
+1568763_s_at,0.00825427201523302,LOC102724884 /// LOC728613 /// PDCD6,uncharacterized LOC102724884 /// programmed cell death 6 pseudogene /// programmed cell death 6,LOC102724884
+202269_x_at,0.008261615544097446,GBP1,"guanylate binding protein 1, interferon-inducible",GBP1
+214038_at,0.008285463705998827,CCL8,chemokine (C-C motif) ligand 8,CCL8
+206851_at,0.008456119828460203,RNASE3,"ribonuclease, RNase A family, 3",RNASE3
+202887_s_at,0.00855247104597559,DDIT4,DNA-damage-inducible transcript 4,DDIT4
+217148_x_at,0.008605599967494142,IGLC1 /// IGLJ3 /// IGLV2-14 /// IGLV@,immunoglobulin lambda constant 1 (Mcg marker) /// immunoglobulin lambda joining 3 ///  /// immunoglobulin lambda variable cluster,IGLC1
+204187_at,0.008632618897549495,GMPR,guanosine monophosphate reductase,GMPR
+243602_at,0.008658588067051533,MGC40069,uncharacterized protein MGC40069,MGC40069
+203115_at,0.008780685166772061,FECH,ferrochelatase,FECH
+235982_at,0.0088058772705188,FCRL1,Fc receptor-like 1,FCRL1
+205919_at,0.0088581164045543,HBE1,"hemoglobin, epsilon 1",HBE1
+216853_x_at,0.009056951827183196,IGLJ3 /// IGLV3-19 /// IGLV3-19,immunoglobulin lambda joining 3 /// immunoglobulin lambda variable 3-19 ///,IGLJ3
+221478_at,0.009115719760516795,BNIP3L,BCL2/adenovirus E1B 19kDa interacting protein 3-like,BNIP3L
+220807_at,0.009188156838285496,HBQ1,"hemoglobin, theta 1",HBQ1
+205099_s_at,0.009203423947113753,CCR1,chemokine (C-C motif) receptor 1,CCR1
+215332_s_at,0.009264634815473068,CD8B /// LOC100996919,CD8b molecule /// putative T-cell surface glycoprotein CD8 beta-2 chain-like,CD8B
+229513_at,0.009488381559679052,STRBP,spermatid perinuclear RNA binding protein,STRBP
+221237_s_at,0.009656223782146025,OSBP2,oxysterol binding protein 2,OSBP2
+206937_at,0.009785105965877446,SPTA1,"spectrin, alpha, erythrocytic 1",SPTA1
+211644_x_at,0.009862270606077021,IGK /// IGKC,immunoglobulin kappa locus /// immunoglobulin kappa constant,IGK
+218418_s_at,0.010064647625977727,KANK2,KN motif and ankyrin repeat domains 2,KANK2
+210854_x_at,0.010301741748990222,SLC6A8,"solute carrier family 6 (neurotransmitter transporter), member 8",SLC6A8
+224829_at,0.010387823397217723,CPEB4,cytoplasmic polyadenylation element binding protein 4,CPEB4
+207087_x_at,0.010475476492494614,ANK1,"ankyrin 1, erythrocytic",ANK1
+219700_at,0.010523230136296883,PLXDC1,plexin domain containing 1,PLXDC1
+223952_x_at,0.01069727556656682,DHRS9,dehydrogenase/reductase (SDR family) member 9,DHRS9
+202130_at,0.010774648484177122,RIOK3,RIO kinase 3,RIOK3
+216063_at,0.010949279865984382,HBBP1,"hemoglobin, beta pseudogene 1",HBBP1
+1556820_a_at,0.011113969713614988,DLEU2,deleted in lymphocytic leukemia 2 (non-protein coding),DLEU2
+210586_x_at,0.011120740102170821,RHD,"Rh blood group, D antigen",RHD
+202201_at,0.01118921336107685,BLVRB,biliverdin reductase B (flavin reductase (NADPH)),BLVRB
+215819_s_at,0.011551016567709094,RHCE /// RHD,"Rh blood group, CcEe antigens /// Rh blood group, D antigen",RHCE
+216925_s_at,0.01171885619717995,TAL1,T-cell acute lymphocytic leukemia 1,TAL1
+209138_x_at,0.01185397337705401,IGLC1,immunoglobulin lambda constant 1 (Mcg marker),IGLC1
+216317_x_at,0.012059510589866297,RHCE /// RHD,"Rh blood group, CcEe antigens /// Rh blood group, D antigen",RHCE
+224009_x_at,0.012211979929676079,DHRS9,dehydrogenase/reductase (SDR family) member 9,DHRS9
+217227_x_at,0.012379926357098328,IGLV1-44,immunoglobulin lambda variable 1-44,IGLV1-44
+201042_at,0.012502657934425088,TGM2,transglutaminase 2,TGM2
+205544_s_at,0.012723787893643776,CR2,complement component (3d/Epstein Barr virus) receptor 2,CR2
+202131_s_at,0.012805008801945579,RIOK3,RIO kinase 3,RIOK3
+205837_s_at,0.013050487265717774,GYPA,glycophorin A (MNS blood group),GYPA
+208353_x_at,0.013269651926916176,ANK1,"ankyrin 1, erythrocytic",ANK1
+1566040_at,0.013325796005226763,,,
+217422_s_at,0.0133666987236352,CD22,CD22 molecule,CD22
+235683_at,0.01358571322459316,SESN3,sestrin 3,SESN3
+203845_at,0.013679887507851199,KAT2B,K(lysine) acetyltransferase 2B,KAT2B
+206108_s_at,0.013819322748745907,SRSF6,serine/arginine-rich splicing factor 6,SRSF6
+226319_s_at,0.013940281230555369,ALYREF,Aly/REF export factor,ALYREF
+216557_x_at,0.014075326429962542,IGHA1 /// IGHD /// IGHG1 /// IGHG3 /// IGHM /// IGHV4-31,immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant delta /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 4-31,IGHA1
+244579_at,0.014225266209750195,,,
+203661_s_at,0.014243045472888212,TMOD1,tropomodulin 1,TMOD1
+217202_s_at,0.014306994168360294,GLUL,glutamate-ammonia ligase,GLUL
+1552806_a_at,0.014528798204096707,SIGLEC10,sialic acid binding Ig-like lectin 10,SIGLEC10
+232286_at,0.01457766769851638,,,
+217790_s_at,0.01490222697129311,SSR3,"signal sequence receptor, gamma (translocon-associated protein gamma)",SSR3
+227722_at,0.014998171775203833,RPS23,ribosomal protein S23,RPS23
+227959_at,0.015109975130726523,ANKRD9,ankyrin repeat domain 9,ANKRD9
+218141_at,0.015143039502006227,UBE2O,ubiquitin-conjugating enzyme E2O,UBE2O
+204457_s_at,0.015174839613950653,GAS1,growth arrest-specific 1,GAS1
+210504_at,0.015209617932449399,KLF1,Kruppel-like factor 1 (erythroid),KLF1
+221627_at,0.015382249745710232,TRIM10,tripartite motif containing 10,TRIM10
+238712_at,0.01545151444500699,,,
+204533_at,0.015454431421938298,CXCL10,chemokine (C-X-C motif) ligand 10,CXCL10
+232112_at,0.015554191591603655,RALGPS2,Ral GEF with PH domain and SH3 binding motif 2,RALGPS2
+205495_s_at,0.015814775638762057,GNLY,granulysin,GNLY
+224404_s_at,0.01592665345701323,FCRL5,Fc receptor-like 5,FCRL5
+215438_x_at,0.015978817687292476,GSPT1,G1 to S phase transition 1,GSPT1
+235684_s_at,0.016005296521304793,SESN3,sestrin 3,SESN3
+225167_at,0.016102909987035462,FRMD4A,FERM domain containing 4A,FRMD4A
+221747_at,0.016235587380073205,TNS1,tensin 1,TNS1
+221479_s_at,0.01636050626223243,BNIP3L,BCL2/adenovirus E1B 19kDa interacting protein 3-like,BNIP3L
+1554423_a_at,0.01638680672568061,FBXO7,F-box protein 7,FBXO7
+205838_at,0.016388192205378797,GYPA,glycophorin A (MNS blood group),GYPA
+223649_s_at,0.01648926496812598,SLC25A39,"solute carrier family 25, member 39",SLC25A39
+202974_at,0.01658720992702775,MPP1,"membrane protein, palmitoylated 1, 55kDa",MPP1
+207801_s_at,0.01723543643700157,RNF10,ring finger protein 10,RNF10
+214677_x_at,0.01735483180054363,IGLC1,immunoglobulin lambda constant 1 (Mcg marker),IGLC1
+223669_at,0.017580490553840932,HEMGN,hemogen,HEMGN
+201912_s_at,0.01763014029458162,GSPT1,G1 to S phase transition 1,GSPT1
+202124_s_at,0.01771142726601315,TRAK2,"trafficking protein, kinesin binding 2",TRAK2
+225767_at,0.01786609502254028,RNA45S5,"RNA, 45S pre-ribosomal 5",RNA45S5
+204505_s_at,0.017890456793898377,DMTN,dematin actin binding protein,DMTN
+239205_s_at,0.018043562622351753,CR1 /// CR1L,complement component (3b/4b) receptor 1 (Knops blood group) /// complement component (3b/4b) receptor 1-like,CR1
+218864_at,0.018084081483826408,TNS1,tensin 1,TNS1
+230886_at,0.018187416073265513,RP11-182L21.5,,RP11-182L21.5
+234849_at,0.018497875071455904,TCR-alpha /// TRAV12-3 /// TRAV12-3 /// YME1L1,SubName: Full=V-alpha; Flags: Fragment; /// T cell receptor alpha variable 12-3 ///  /// YME1-like 1 ATPase,TCR-alpha
+222420_s_at,0.01855184705957714,UBE2H,ubiquitin-conjugating enzyme E2H,UBE2H
+202219_at,0.018697315552996013,SLC6A8,"solute carrier family 6 (neurotransmitter transporter), member 8",SLC6A8
+206196_s_at,0.018747523730609252,RUNDC3A,RUN domain containing 3A,RUNDC3A
+217799_x_at,0.018821664337156433,UBE2H,ubiquitin-conjugating enzyme E2H,UBE2H
+214768_x_at,0.0189075502866011,IGKC /// IGKV2-28 /// IGKV2-28 /// IGKV2D-28 /// IGKV2D-28,immunoglobulin kappa constant /// immunoglobulin kappa variable 2-28 ///  /// immunoglobulin kappa variable 2D-28 ///,IGKC
+215037_s_at,0.019169790542118616,BCL2L1,BCL2-like 1,BCL2L1
+205900_at,0.01918015926538965,KRT1,keratin 1,KRT1
+206698_at,0.01958468332757573,XK,X-linked Kx blood group,XK
+1568934_at,0.01962905132359432,CX3CR1,chemokine (C-X3-C motif) receptor 1,CX3CR1
+230563_at,0.019804215801737676,RASGEF1A,"RasGEF domain family, member 1A",RASGEF1A
+242458_at,0.01987563398471967,RALGPS2,Ral GEF with PH domain and SH3 binding motif 2,RALGPS2
+222668_at,0.019944478206488057,KCTD15,potassium channel tetramerization domain containing 15,KCTD15
+203757_s_at,0.020426081745033377,CEACAM6,carcinoembryonic antigen-related cell adhesion molecule 6 (non-specific cross reacting antigen),CEACAM6
+1557797_a_at,0.020432014981412436,,,
+241916_at,0.020554096942057544,,,
+242277_at,0.02060706368479115,,,
+1559190_s_at,0.021000404284168207,RDH13,retinol dehydrogenase 13 (all-trans/9-cis),RDH13
+219529_at,0.021036457222311268,CLIC3,chloride intracellular channel 3,CLIC3
+201285_at,0.021037208597804453,MKRN1,makorin ring finger protein 1,MKRN1
+1558688_at,0.021047759181910916,LOC441461,uncharacterized LOC441461,LOC441461
+232034_at,0.021200413210799355,LINC00537,long intergenic non-protein coding RNA 537,LINC00537
+201041_s_at,0.021977008491721288,DUSP1,dual specificity phosphatase 1,DUSP1
+204858_s_at,0.022004010406798037,TYMP,thymidine phosphorylase,TYMP
+231874_at,0.02232850847375767,FAM126B,"family with sequence similarity 126, member B",FAM126B
+227497_at,0.022588553718376998,SOX6,SRY (sex determining region Y)-box 6,SOX6
+210163_at,0.022617327526700013,CXCL11,chemokine (C-X-C motif) ligand 11,CXCL11
+229151_at,0.022663909879720733,SLC14A1,"solute carrier family 14 (urea transporter), member 1 (Kidd blood group)",SLC14A1
+236218_at,0.022734378991559834,PHOSPHO1,"phosphatase, orphan 1",PHOSPHO1
+208416_s_at,0.02277552816159904,SPTB,"spectrin, beta, erythrocytic",SPTB
+217281_x_at,0.022899452713014253,IGH /// IGHA1 /// IGHA2 /// IGHG1 /// IGHG2 /// IGHG3 /// IGHM /// IGHV4-31 /// LOC102725526,immunoglobulin heavy locus /// immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant alpha 2 (A2m marker) /// immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 2 (G2m marker) /// immunoglobulin heavy constant gamma 3 (G3m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 4-31 /// uncharacterized LOC102725526,IGH
+213274_s_at,0.022938892872127078,CTSB,cathepsin B,CTSB
+208451_s_at,0.022969283302154968,C4A /// C4B /// C4B_2,"complement component 4A (Rodgers blood group) /// complement component 4B (Chido blood group) /// complement component 4B (Chido blood group), copy 2",C4A
+209735_at,0.023191018645059062,ABCG2,"ATP-binding cassette, sub-family G (WHITE), member 2",ABCG2
+1556352_at,0.023212065597570206,,,
+210495_x_at,0.02321571213012922,FN1,fibronectin 1,FN1
+206759_at,0.023244791206800453,FCER2,"Fc fragment of IgE, low affinity II, receptor for (CD23)",FCER2
+204019_s_at,0.023292235263029773,SH3YL1,SH3 and SYLF domain containing 1,SH3YL1
+240861_at,0.023346454425062408,,,
+1555503_a_at,0.023639558992276245,TMCC2,transmembrane and coiled-coil domain family 2,TMCC2
+205391_x_at,0.02393023257350774,ANK1,"ankyrin 1, erythrocytic",ANK1
+210112_at,0.024167361552450018,HPS1,Hermansky-Pudlak syndrome 1,HPS1
+234980_at,0.024665261635039116,TMEM56,transmembrane protein 56,TMEM56
+219093_at,0.024839103648390388,PID1,phosphotyrosine interaction domain containing 1,PID1
+244023_at,0.025308392837034493,SYK,spleen tyrosine kinase,SYK
+213327_s_at,0.025516781002052957,USP12,ubiquitin specific peptidase 12,USP12
+200930_s_at,0.02582264066083905,VCL,vinculin,VCL
+207072_at,0.025974937395559613,IL18RAP,interleukin 18 receptor accessory protein,IL18RAP
+228439_at,0.02608349669605779,BATF2,"basic leucine zipper transcription factor, ATF-like 2",BATF2
+204036_at,0.02609913251342806,LPAR1,lysophosphatidic acid receptor 1,LPAR1
+201195_s_at,0.026347116854826373,SLC7A5,"solute carrier family 7 (amino acid transporter light chain, L system), member 5",SLC7A5
+203949_at,0.0264524539417356,MPO,myeloperoxidase,MPO
+203289_s_at,0.026511331458569615,NPRL3,nitrogen permease regulator-like 3 (S. cerevisiae),NPRL3
+239296_at,0.026631681644672316,,,
+218583_s_at,0.027123969102173146,DCUN1D1,"DCN1, defective in cullin neddylation 1, domain containing 1",DCUN1D1
+203113_s_at,0.02748842124478142,EEF1D,eukaryotic translation elongation factor 1 delta (guanine nucleotide exchange protein),EEF1D
+243589_at,0.02784401742107208,KANSL1,KAT8 regulatory NSL complex subunit 1,KANSL1
+201161_s_at,0.027851195002208704,YBX3,Y box binding protein 3,YBX3
+40850_at,0.027894634766294477,FKBP8,"FK506 binding protein 8, 38kDa",FKBP8
+237299_at,0.027986488581148886,NARF,nuclear prelamin A recognition factor,NARF
+219714_s_at,0.0280306047359463,CACNA2D3,"calcium channel, voltage-dependent, alpha 2/delta subunit 3",CACNA2D3
+207815_at,0.028036010716596435,PF4V1,platelet factor 4 variant 1,PF4V1
+216598_s_at,0.02931444620735932,CCL2,chemokine (C-C motif) ligand 2,CCL2
+230793_at,0.029328717885906554,LRRC16A,leucine rich repeat containing 16A,LRRC16A
+236081_at,0.029340021952992804,SNCA,"synuclein, alpha (non A4 component of amyloid precursor)",SNCA
+239196_at,0.029364945781212935,ANKRD22,ankyrin repeat domain 22,ANKRD22
+227400_at,0.029403914625487505,NFIX,nuclear factor I/X (CCAAT-binding transcription factor),NFIX
+242770_at,0.02944854168614509,LOC642236,FSHD region gene 1 pseudogene,LOC642236
+234427_at,0.02949473735027685,AV2S1A1 /// TRAV12-2 /// TRAV12-2 /// YME1L1,"Homo sapiens mRNA for T cell receptor alpha variable 12, partial cds, clone: SEB 117-2. /// T cell receptor alpha variable 12-2 ///  /// YME1-like 1 ATPase",AV2S1A1
+200648_s_at,0.029628671083051186,GLUL,glutamate-ammonia ligase,GLUL
+219458_s_at,0.0298035837426494,NSUN3,"NOP2/Sun domain family, member 3",NSUN3
+216207_x_at,0.030124308656463462,IGKC,immunoglobulin kappa constant,IGKC
+207269_at,0.03014160702631116,DEFA4,"defensin, alpha 4, corticostatin",DEFA4
+235278_at,0.03019991541458592,MACROD2,MACRO domain containing 2,MACROD2
+230180_at,0.03046629714375018,DDX17,DEAD (Asp-Glu-Ala-Asp) box helicase 17,DDX17
+210172_at,0.030839273355921255,SF1,splicing factor 1,SF1
+217378_x_at,0.030879027378422998,IGKV1OR2-108 /// IGKV1OR2-108,immunoglobulin kappa variable 1/OR2-108 (non-functional) ///,IGKV1OR2-108
+212509_s_at,0.031029588220498852,MXRA7,matrix-remodelling associated 7,MXRA7
+205692_s_at,0.03145631939614444,CD38,CD38 molecule,CD38
+236395_at,0.03160086041569224,,,
+37145_at,0.031682378236281686,GNLY,granulysin,GNLY
+217748_at,0.0316886475539574,ADIPOR1,adiponectin receptor 1,ADIPOR1
+226388_at,0.03175064457483674,TCEA3,"transcription elongation factor A (SII), 3",TCEA3
+202129_s_at,0.03175216908547336,RIOK3,RIO kinase 3,RIOK3
+228214_at,0.03187980833150435,SOX6,SRY (sex determining region Y)-box 6,SOX6
+202234_s_at,0.0321511258231781,SLC16A1,"solute carrier family 16 (monocarboxylate transporter), member 1",SLC16A1
+201178_at,0.03217647296783892,FBXO7,F-box protein 7,FBXO7
+241929_at,0.03273040465820127,,,
+205570_at,0.03293977560705864,PIP4K2A,"phosphatidylinositol-5-phosphate 4-kinase, type II, alpha",PIP4K2A
+213415_at,0.03301628907153246,CLIC2,chloride intracellular channel 2,CLIC2
+202242_at,0.03336564387980598,TSPAN7,tetraspanin 7,TSPAN7
+206494_s_at,0.03386046755473207,ITGA2B,"integrin, alpha 2b (platelet glycoprotein IIb of IIb/IIIa complex, antigen CD41)",ITGA2B
+215498_s_at,0.03423228276148704,LOC100996792 /// MAP2K3,dual specificity mitogen-activated protein kinase kinase 3-like /// mitogen-activated protein kinase kinase 3,LOC100996792
+207610_s_at,0.03433545200529323,EMR2,"egf-like module containing, mucin-like, hormone receptor-like 2",EMR2
+231798_at,0.03434794157300838,NOG,noggin,NOG
+224897_at,0.034438008469467755,WDR26,WD repeat domain 26,WDR26
+209845_at,0.03445426586041994,MKRN1,makorin ring finger protein 1,MKRN1
+205489_at,0.03484515814615406,CRYM,"crystallin, mu",CRYM
+213310_at,0.03492103492871682,AGO2 /// CASC7 /// CASC7 /// DQ574852,"argonaute RISC catalytic component 2 /// cancer susceptibility candidate 7 (non-protein coding) ///  /// Homo sapiens cDNA FLJ38845 fis, clone MESAN2003709.",AGO2
+228834_at,0.03514912711057029,,,
+208352_x_at,0.03523377317870168,ANK1,"ankyrin 1, erythrocytic",ANK1
+224364_s_at,0.035381086928284754,PPIL3,peptidylprolyl isomerase (cyclophilin)-like 3,PPIL3
+240141_at,0.03556416148512414,,,
+204749_at,0.035682496974670075,NAP1L3,nucleosome assembly protein 1-like 3,NAP1L3
+211719_x_at,0.035689554315119706,FN1,fibronectin 1,FN1
+55705_at,0.03578022732013548,R3HDM4,R3H domain containing 4,R3HDM4
+231997_at,0.035923517642411834,TBCEL,tubulin folding cofactor E-like,TBCEL
+231340_at,0.036082951743088024,,,
+210430_x_at,0.036201332492776454,RHD,"Rh blood group, D antigen",RHD
+230972_at,0.036273091769629055,ANKRD9,ankyrin repeat domain 9,ANKRD9
+1557733_a_at,0.0362876100466367,CHRM3-AS2,CHRM3 antisense RNA 2,CHRM3-AS2
+223670_s_at,0.03638210058787668,HEMGN,hemogen,HEMGN
+215449_at,0.036589928986696454,TSPO2,translocator protein 2,TSPO2
+234013_at,0.03713932392192161,TRAV12-1 /// TRAV12-1 /// TRAV12-1 /// YME1L1,"Homo sapiens mRNA for T cell receptor alpha variable 12, partial cds, clone: SEB 232. /// T cell receptor alpha variable 12-1 ///  /// YME1-like 1 ATPase",TRAV12-1
+225388_at,0.03766938665785559,TSPAN5,tetraspanin 5,TSPAN5
+242563_at,0.03792928948934128,,,
+211645_x_at,0.03794735189107755,IGKV1-17 /// IGKV1-17,immunoglobulin kappa variable 1-17 ///,IGKV1-17
+224898_at,0.0382603916114988,WDR26,WD repeat domain 26,WDR26
+237746_at,0.03850078660770154,,,
+229498_at,0.03862518023530937,MBNL3,muscleblind-like splicing regulator 3,MBNL3
+206715_at,0.03896504705077938,TFEC,transcription factor EC,TFEC
+229696_at,0.03902168466305339,FECH,ferrochelatase,FECH
+225119_at,0.03903263050199341,CHMP4B,charged multivesicular body protein 4B,CHMP4B
+228568_at,0.03904660728431429,MYZAP,myocardial zonula adherens protein,MYZAP
+204131_s_at,0.03919545944275587,FOXO3,forkhead box O3,FOXO3
+202286_s_at,0.03966675909288906,TACSTD2,tumor-associated calcium signal transducer 2,TACSTD2
+240652_at,0.04001714645744669,,,
+204992_s_at,0.040225512493709065,PFN2,profilin 2,PFN2
+211122_s_at,0.040271604438086174,CXCL11,chemokine (C-X-C motif) ligand 11,CXCL11
+211781_x_at,0.04042526283809788,,,
+206385_s_at,0.040446551667519634,ANK3,"ankyrin 3, node of Ranvier (ankyrin G)",ANK3
+230337_at,0.04059379701218516,SOS1,son of sevenless homolog 1 (Drosophila),SOS1
+206492_at,0.04093730701528273,FHIT,fragile histidine triad,FHIT
+224889_at,0.04105105270777186,FOXO3,forkhead box O3,FOXO3
+201824_at,0.04123413916124806,RNF14,ring finger protein 14,RNF14
+205856_at,0.04124830290134055,SLC14A1,"solute carrier family 14 (urea transporter), member 1 (Kidd blood group)",SLC14A1
+232752_at,0.041376111111011166,LOXL1-AS1,LOXL1 antisense RNA 1,LOXL1-AS1
+221239_s_at,0.04149234945904799,FCRL2,Fc receptor-like 2,FCRL2
+201333_s_at,0.041557113904956026,ARHGEF12,Rho guanine nucleotide exchange factor (GEF) 12,ARHGEF12
+201335_s_at,0.04159711586079384,ARHGEF12,Rho guanine nucleotide exchange factor (GEF) 12,ARHGEF12
+213288_at,0.04179363439750142,MBOAT2,membrane bound O-acyltransferase domain containing 2,MBOAT2
+231647_s_at,0.04180843878015827,FCRL5,Fc receptor-like 5,FCRL5
+232579_at,0.0420016299108367,JHDM1D-AS1,JHDM1D antisense RNA 1 (head to head),JHDM1D-AS1
+230967_s_at,0.04206067454155355,USP7,ubiquitin specific peptidase 7 (herpes virus-associated),USP7
+229893_at,0.04218640348453541,FRMD3,FERM domain containing 3,FRMD3
+210724_at,0.04254567711813775,EMR3,"egf-like module containing, mucin-like, hormone receptor-like 3",EMR3
+207854_at,0.042706367252649334,GYPE,glycophorin E (MNS blood group),GYPE
+223939_at,0.04272072647199312,SUCNR1,succinate receptor 1,SUCNR1
+228802_at,0.042977850008067135,RBPMS2,RNA binding protein with multiple splicing 2,RBPMS2
+212340_at,0.04305519553001584,YIPF6,"Yip1 domain family, member 6",YIPF6
+221962_s_at,0.043310332909972646,UBE2H,ubiquitin-conjugating enzyme E2H,UBE2H
+242407_at,0.04334376548626324,,,
+229963_at,0.0435214852280804,BEX5,"brain expressed, X-linked 5",BEX5
+210910_s_at,0.04352564038136982,POMZP3,POM121 and ZP3 fusion,POMZP3
+225352_at,0.04394079645591986,SEC62,SEC62 homolog (S. cerevisiae),SEC62
+211209_x_at,0.044024636719246196,SH2D1A,SH2 domain containing 1A,SH2D1A
+206871_at,0.04428882650670609,ELANE,"elastase, neutrophil expressed",ELANE
+207246_at,0.04471816845988662,ZFY,"zinc finger protein, Y-linked",ZFY
+210219_at,0.04471885907846527,SP100,SP100 nuclear antigen,SP100
+214560_at,0.04492896167021902,FPR3,formyl peptide receptor 3,FPR3
+219269_at,0.045067682385550645,HMBOX1,homeobox containing 1,HMBOX1
+216133_at,0.0452769090876264,TCRA /// TRAV21 /// TRAV21 /// YME1L1,"Homo sapiens mRNA for T cell receptor alpha variable 13, partial cds, clone: SEB 7. /// T cell receptor alpha variable 21 ///  /// YME1-like 1 ATPase",TCRA
+202581_at,0.04541704875293391,HSPA1A /// HSPA1B,heat shock 70kDa protein 1A /// heat shock 70kDa protein 1B,HSPA1A
+221932_s_at,0.04578531838648547,GLRX5,glutaredoxin 5,GLRX5
+232628_at,0.04601250327207399,,,
+212531_at,0.04603224268764369,LCN2,lipocalin 2,LCN2
+1556543_at,0.04606200120552693,,,
+1570360_s_at,0.04639296828251598,DDX3Y,"DEAD (Asp-Glu-Ala-Asp) box helicase 3, Y-linked",DDX3Y
+205020_s_at,0.04666375415660635,ARL4A,ADP-ribosylation factor-like 4A,ARL4A
+215017_s_at,0.04693091338480208,FNBP1L,formin binding protein 1-like,FNBP1L
+209890_at,0.04704384861773246,TSPAN5,tetraspanin 5,TSPAN5
+202869_at,0.0472764737632509,OAS1,"2'-5'-oligoadenylate synthetase 1, 40/46kDa",OAS1
+217497_at,0.04775934548347875,TYMP,thymidine phosphorylase,TYMP
+203485_at,0.047955638343854405,RTN1,reticulon 1,RTN1
+219814_at,0.04826634319761237,MBNL3,muscleblind-like splicing regulator 3,MBNL3
+203946_s_at,0.04828102875741004,ARG2,arginase 2,ARG2
+224901_at,0.04841572878967974,SCD5,stearoyl-CoA desaturase 5,SCD5
+210690_at,0.048516615430859125,KLRC4,"killer cell lectin-like receptor subfamily C, member 4",KLRC4
+202235_at,0.048563668116491134,SLC16A1,"solute carrier family 16 (monocarboxylate transporter), member 1",SLC16A1
+224828_at,0.04882414535721201,CPEB4,cytoplasmic polyadenylation element binding protein 4,CPEB4
+203911_at,0.0491227657557012,RAP1GAP,RAP1 GTPase activating protein,RAP1GAP
+207509_s_at,0.04917788453175318,LAIR2,leukocyte-associated immunoglobulin-like receptor 2,LAIR2
+227498_at,0.0492186296079707,SOX6,SRY (sex determining region Y)-box 6,SOX6
+234819_at,0.04935113671434994,AV4S1 /// TRAV26-2 /// TRAV26-2,"Homo sapiens mRNA for T cell receptor alpha variable 26, partial cds, clone: SEB 320. /// T cell receptor alpha variable 26-2 ///",AV4S1
+215176_x_at,0.049561725965941696,IGK /// IGKC,immunoglobulin kappa locus /// immunoglobulin kappa constant,IGK
+1555338_s_at,0.04962167590919805,AQP10,aquaporin 10,AQP10
+212464_s_at,0.050146302166813976,FN1,fibronectin 1,FN1
+202456_s_at,0.050649789112972764,ZER1,"zyg-11 related, cell cycle regulator",ZER1
+239292_at,0.05085149226011492,,,
+205048_s_at,0.050976968893226594,PSPH,phosphoserine phosphatase,PSPH
+1557624_at,0.051987900323424964,,,
+213005_s_at,0.05214167577338236,KANK1,KN motif and ankyrin repeat domains 1,KANK1
+231274_s_at,0.05227763009413275,,,
+228256_s_at,0.052670408561395855,EPB41L4A,erythrocyte membrane protein band 4.1 like 4A,EPB41L4A
+223124_s_at,0.05314112164493076,PITHD1,PITH (C-terminal proteasome-interacting domain of thioredoxin-like) domain containing 1,PITHD1
+202364_at,0.05317959801260519,MXI1,"MAX interactor 1, dimerization protein",MXI1
+242601_at,0.05327058067820257,HEPACAM2,HEPACAM family member 2,HEPACAM2
+226928_x_at,0.05379109784810904,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+215796_at,0.05402178262917409,AV8S2 /// TRAV13-2 /// TRAV13-2,"Homo sapiens mRNA for T cell receptor alpha variable 13, partial cds, clone: SEB 7. /// T cell receptor alpha variable 13-2 ///",AV8S2
+223620_at,0.05451316953501074,GPR34,G protein-coupled receptor 34,GPR34
+242600_at,0.054541071365806576,FRMD3,FERM domain containing 3,FRMD3
+225051_at,0.05473011267438167,EPB41,erythrocyte membrane protein band 4.1,EPB41
+242300_at,0.0551060552701519,,,
+1557688_at,0.055107961150703114,,,
+240165_at,0.05536654305838484,,,
+201058_s_at,0.05538504515861973,MYL9,"myosin, light chain 9, regulatory",MYL9
+213439_x_at,0.055617585746567264,RUNDC3A,RUN domain containing 3A,RUNDC3A
+212430_at,0.05568056555027597,RBM38,RNA binding motif protein 38,RBM38
+214575_s_at,0.05579502674724645,AZU1,azurocidin 1,AZU1
+224905_at,0.056473646078865555,WDR26,WD repeat domain 26,WDR26
+224891_at,0.05673433705014582,FOXO3,forkhead box O3,FOXO3
+201668_x_at,0.05685680054453235,MARCKS,myristoylated alanine-rich protein kinase C substrate,MARCKS
+220231_at,0.0570289589866542,PPP1R17,"protein phosphatase 1, regulatory subunit 17",PPP1R17
+203040_s_at,0.05707287699529581,HMBS,hydroxymethylbilane synthase,HMBS
+236595_at,0.05761266016206852,LOC101928152,uncharacterized LOC101928152,LOC101928152
+204614_at,0.05764229162058044,SERPINB2,"serpin peptidase inhibitor, clade B (ovalbumin), member 2",SERPINB2
+228634_s_at,0.057716715019519076,YBX3,Y box binding protein 3,YBX3
+242787_at,0.05831875175526,,,
+211657_at,0.058668151969506484,CEACAM6,carcinoembryonic antigen-related cell adhesion molecule 6 (non-specific cross reacting antigen),CEACAM6
+239206_at,0.058836349447628465,CR1L,complement component (3b/4b) receptor 1-like,CR1L
+206254_at,0.0588509449837983,EGF,epidermal growth factor,EGF
+218978_s_at,0.059223484908633515,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+219179_at,0.05926803815745141,DACT1,dishevelled-binding antagonist of beta-catenin 1,DACT1
+235535_x_at,0.060759971512561205,FRG1 /// FRG1B /// LOC100134091 /// LOC100289097 /// LOC101930278 /// LOC101930531 /// LOC102724923,"FSHD region gene 1 /// FSHD region gene 1 family, member B /// protein FRG1B-like /// protein FRG1-like /// uncharacterized LOC101930278 /// protein FRG1-like /// protein FRG1B-like",FRG1
+205653_at,0.06085860290450357,CTSG,cathepsin G,CTSG
+225239_at,0.060931310776248276,MIR612 /// NEAT1,microRNA 612 /// nuclear paraspeckle assembly transcript 1 (non-protein coding),MIR612
+239069_s_at,0.06093207581243155,,,
+209900_s_at,0.06094418529425296,SLC16A1,"solute carrier family 16 (monocarboxylate transporter), member 1",SLC16A1
+227001_at,0.0610801121034676,NIPAL2,NIPA-like domain containing 2,NIPAL2
+220532_s_at,0.06108771484669254,TMEM176B,transmembrane protein 176B,TMEM176B
+206493_at,0.061166362146587085,ITGA2B,"integrin, alpha 2b (platelet glycoprotein IIb of IIb/IIIa complex, antigen CD41)",ITGA2B
+217022_s_at,0.06158142502425841,IGH /// IGHA1 /// IGHA2,immunoglobulin heavy locus /// immunoglobulin heavy constant alpha 1 /// immunoglobulin heavy constant alpha 2 (A2m marker),IGH
+225062_at,0.061911572687199934,LOC102724441 /// LOC102724951 /// LOC389831,uncharacterized LOC102724441 /// uncharacterized LOC102724951 /// uncharacterized LOC389831,LOC102724441
+216894_x_at,0.0621507031125636,CDKN1C,"cyclin-dependent kinase inhibitor 1C (p57, Kip2)",CDKN1C
+204148_s_at,0.062233433056336274,POMZP3 /// ZP3,POM121 and ZP3 fusion /// zona pellucida glycoprotein 3 (sperm receptor),POMZP3
+215886_x_at,0.062952379760955,USP12,ubiquitin specific peptidase 12,USP12
+241881_at,0.06301126765772616,TRIM58,tripartite motif containing 58,TRIM58
+229736_at,0.06310960148955962,TMEM86B,transmembrane protein 86B,TMEM86B
+228658_at,0.06332793237770962,MIAT,myocardial infarction associated transcript (non-protein coding),MIAT
+1562852_at,0.0635893884490144,,,
+233969_at,0.06409772841395359,IGLC1 /// IGLV9-49 /// IGLV9-49,immunoglobulin lambda constant 1 (Mcg marker) /// immunoglobulin lambda variable 9-49 ///,IGLC1
+240405_at,0.06425889857856532,,,
+216956_s_at,0.06464017806009896,ITGA2B,"integrin, alpha 2b (platelet glycoprotein IIb of IIb/IIIa complex, antigen CD41)",ITGA2B
+215242_at,0.06466440522626439,PIGC,"phosphatidylinositol glycan anchor biosynthesis, class C",PIGC
+205221_at,0.0657935743650071,HGD,"homogentisate 1,2-dioxygenase",HGD
+203589_s_at,0.06585156608183354,TFDP2,transcription factor Dp-2 (E2F dimerization partner 2),TFDP2
+216834_at,0.06595499442319717,RGS1,regulator of G-protein signaling 1,RGS1
+1556493_a_at,0.06627733099821732,KDM4C,lysine (K)-specific demethylase 4C,KDM4C
+203948_s_at,0.0664367883932862,MPO,myeloperoxidase,MPO
+203662_s_at,0.0665724038249655,TMOD1,tropomodulin 1,TMOD1
+1554481_a_at,0.06680098077379765,EPB41,erythrocyte membrane protein band 4.1,EPB41
+221063_x_at,0.06686411406429228,RNF123,ring finger protein 123,RNF123
+223122_s_at,0.06703630439682766,SFRP2,secreted frizzled-related protein 2,SFRP2
+244548_at,0.06730330533639711,,,
+201334_s_at,0.06772222960335962,ARHGEF12,Rho guanine nucleotide exchange factor (GEF) 12,ARHGEF12
+207795_s_at,0.06805675208169308,KLRD1,"killer cell lectin-like receptor subfamily D, member 1",KLRD1
+1556283_s_at,0.06810862917646403,FGFR1OP2,FGFR1 oncogene partner 2,FGFR1OP2
+223816_at,0.06881487299726541,SLC46A2,"solute carrier family 46, member 2",SLC46A2
+205003_at,0.06892496319524412,DOCK4,dedicator of cytokinesis 4,DOCK4
+212698_s_at,0.07019770270200541,SEPT10,septin 10,SEPT10
+205352_at,0.07026148096330713,SERPINI1,"serpin peptidase inhibitor, clade I (neuroserpin), member 1",SERPINI1
+232315_at,0.07040146387186873,ZNF880,zinc finger protein 880,ZNF880
+218943_s_at,0.07076365402825395,DDX58,DEAD (Asp-Glu-Ala-Asp) box polypeptide 58,DDX58
+237009_at,0.07078202756965005,,,
+214777_at,0.07082612525642396,abParts /// IGKC /// IGKV4-1 /// IGKV4-1,"Parts of antibodies, mostly variable regions. /// immunoglobulin kappa constant /// immunoglobulin kappa variable 4-1 ///",abParts
+225259_at,0.0710438037180497,RAB6B,"RAB6B, member RAS oncogene family",RAB6B
+218847_at,0.071091239045972,IGF2BP2,insulin-like growth factor 2 mRNA binding protein 2,IGF2BP2
+201044_x_at,0.07118564599933383,DUSP1,dual specificity phosphatase 1,DUSP1
+1557543_at,0.0722536929251097,,,
+225353_s_at,0.07240786578699628,C1QC,"complement component 1, q subcomponent, C chain",C1QC
+239853_at,0.07259118349522983,KLC3,kinesin light chain 3,KLC3
+209569_x_at,0.07306379788034789,NSG1,neuron specific gene family member 1,NSG1
+209189_at,0.07311991423508153,FOS,FBJ murine osteosarcoma viral oncogene homolog,FOS
+216442_x_at,0.07345319403992859,FN1,fibronectin 1,FN1
+239210_at,0.07387487036153166,LOC102724387,uncharacterized LOC102724387,LOC102724387
+1562194_at,0.07403162521110981,,,
+233555_s_at,0.07403728786874758,SULF2,sulfatase 2,SULF2
+206785_s_at,0.07410927345512507,KLRC1 /// KLRC2,"killer cell lectin-like receptor subfamily C, member 1 /// killer cell lectin-like receptor subfamily C, member 2",KLRC1
+226022_at,0.07413728772773327,SASH1,SAM and SH3 domain containing 1,SASH1
+228483_s_at,0.07422985052071447,TAF9B,"TAF9B RNA polymerase II, TATA box binding protein (TBP)-associated factor, 31kDa",TAF9B
+1555068_at,0.07492727489599744,WNK1,WNK lysine deficient protein kinase 1,WNK1
+225074_at,0.07499942685834664,RAB2B,"RAB2B, member RAS oncogene family",RAB2B
+237104_at,0.07507340750779706,,,
+221805_at,0.07509248994882123,NEFL,"neurofilament, light polypeptide",NEFL
+220496_at,0.07564503550898613,CLEC1B,"C-type lectin domain family 1, member B",CLEC1B
+205390_s_at,0.07594582574664997,ANK1,"ankyrin 1, erythrocytic",ANK1
+207793_s_at,0.07629171339662105,EPB41,erythrocyte membrane protein band 4.1,EPB41
+215214_at,0.07630964960337054,IGLC1 /// IGLV3-25 /// IGLV3-25,immunoglobulin lambda constant 1 (Mcg marker) /// immunoglobulin lambda variable 3-25 ///,IGLC1
+205896_at,0.07668525482371936,SLC22A4,"solute carrier family 22 (organic cation/zwitterion transporter), member 4",SLC22A4
+1562831_a_at,0.07863835083102678,WDR11-AS1,WDR11 antisense RNA 1,WDR11-AS1
+210321_at,0.07874028923032295,GZMH,"granzyme H (cathepsin G-like 2, protein h-CCPX)",GZMH
+232210_at,0.07958880586708621,,,
+230026_at,0.07999915989321355,MRPL43,mitochondrial ribosomal protein L43,MRPL43
+234964_at,0.0801777567141537,TCRA /// TCRA /// TRA /// TRAV17 /// TRAV17 /// TRD /// YME1L1,"Homo sapiens mRNA for T cell receptor alpha variable 16, partial cds, clone: un 96. /// Homo sapiens mRNA for T cell receptor alpha variable 17, partial cds, clone: SEB 28. /// Homo sapiens TRA mRNA for T cell receptor alpha chain, partial cds, allele:TRAV19*01+TRAJ53*01. /// T cell receptor alpha variable 17 ///  /// Homo sapiens TRD mRNA for T cell receptor alpha chain, partial cds, allele:TRDV1.1 and TRAJ54*01. /// YME1-like 1 ATPase",TCRA
+228527_s_at,0.08054060154528143,SLC25A37,"solute carrier family 25 (mitochondrial iron transporter), member 37",SLC25A37
+243827_at,0.08131987619555399,,,
+232618_at,0.08174493354010792,TXLNGY,"taxilin gamma pseudogene, Y-linked",TXLNGY
+1556590_s_at,0.0824473633472525,,,
+243030_at,0.08249767444497046,,,
+228949_at,0.08259025393075359,WLS,wntless Wnt ligand secretion mediator,WLS
+1554948_at,0.0827786288530665,,,
+232555_at,0.08283475229309561,CREB5,cAMP responsive element binding protein 5,CREB5
+229858_at,0.08365402241958837,,,
+201681_s_at,0.08473339254772592,DLG5,"discs, large homolog 5 (Drosophila)",DLG5
+216511_s_at,0.08486598553523647,TCF7L2,"transcription factor 7-like 2 (T-cell specific, HMG-box)",TCF7L2
+230781_at,0.08500048791606557,LINC01088,long intergenic non-protein coding RNA 1088,LINC01088
+213908_at,0.08530053374145888,WHAMMP2 /// WHAMMP3,"WAS protein homolog associated with actin, golgi membranes and microtubules pseudogene 2 /// WAS protein homolog associated with actin, golgi membranes and microtubules pseudogene 3",WHAMMP2
+210987_x_at,0.08530232995429528,TPM1,tropomyosin 1 (alpha),TPM1
+1555989_at,0.08548366487212229,DAAM1,dishevelled associated activator of morphogenesis 1,DAAM1
+225525_at,0.0868200594978165,KIAA1671,KIAA1671,KIAA1671
+204132_s_at,0.0868937256679857,FOXO3 /// FOXO3B,forkhead box O3 /// forkhead box O3B pseudogene,FOXO3
+1554676_at,0.08690118698448844,SRGN,serglycin,SRGN
+231819_at,0.08697142360968871,CEBPZOS,CEBPZ opposite strand,CEBPZOS
+229713_at,0.08702996266140459,PIP4K2A,"phosphatidylinositol-5-phosphate 4-kinase, type II, alpha",PIP4K2A
+227952_at,0.08768816477747626,ZNF595,zinc finger protein 595,ZNF595
+242695_at,0.08769064114516484,,,
+244413_at,0.08844085478801983,CLECL1,C-type lectin-like 1,CLECL1
+239571_at,0.08862476580895334,,,
+226637_at,0.0887413209868928,UBE2H,ubiquitin-conjugating enzyme E2H,UBE2H
+225046_at,0.0888378525808637,LOC102724441 /// LOC102724951 /// LOC389831,uncharacterized LOC102724441 /// uncharacterized LOC102724951 /// uncharacterized LOC389831,LOC102724441
+224495_at,0.09009987630768278,TMEM107,transmembrane protein 107,TMEM107
+203504_s_at,0.09030987117453433,ABCA1,"ATP-binding cassette, sub-family A (ABC1), member 1",ABCA1
+206303_s_at,0.0903982850524945,NUDT4 /// NUDT4P1 /// NUDT4P2,nudix (nucleoside diphosphate linked moiety X)-type motif 4 /// nudix (nucleoside diphosphate linked moiety X)-type motif 4 pseudogene 1 /// nudix (nucleoside diphosphate linked moiety X)-type motif 4 pseudogene 2,NUDT4
+224567_x_at,0.09044510903904904,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+225387_at,0.09102954614789785,TSPAN5,tetraspanin 5,TSPAN5
+239597_at,0.09110827272457557,,,
+212741_at,0.09145198190882436,MAOA,monoamine oxidase A,MAOA
+1566959_at,0.0914701655449531,,,
+231576_at,0.09155448455847488,,,
+1556821_x_at,0.09171920382634713,DLEU2,deleted in lymphocytic leukemia 2 (non-protein coding),DLEU2
+231592_at,0.09178567397960892,TSIX,"TSIX transcript, XIST antisense RNA",TSIX
+240439_at,0.09183801878468234,RP11-420K14.2,,RP11-420K14.2
+238581_at,0.09216936500196835,GBP5,guanylate binding protein 5,GBP5
+206310_at,0.09270859837224564,SPINK2,"serine peptidase inhibitor, Kazal type 2 (acrosin-trypsin inhibitor)",SPINK2
+1569181_x_at,0.0928748353246988,,,
+207341_at,0.09306286197261668,PRTN3,proteinase 3,PRTN3
+212096_s_at,0.094134280872996,MTUS1,microtubule associated tumor suppressor 1,MTUS1
+227935_s_at,0.09473974663220977,PCGF5,polycomb group ring finger 5,PCGF5
+231513_at,0.0948787512832841,,,
+224690_at,0.09498745810190255,FAM210B,"family with sequence similarity 210, member B",FAM210B
+215101_s_at,0.09537767190577194,CXCL5,chemokine (C-X-C motif) ligand 5,CXCL5
+206513_at,0.09544292451499614,AIM2,absent in melanoma 2,AIM2
+217554_at,0.09555969172324526,,,
+231484_at,0.09557378322092917,,,
+224693_at,0.09564155707271896,FAM210B,"family with sequence similarity 210, member B",FAM210B
+1558015_s_at,0.09672371604310984,ACTR2,ARP2 actin-related protein 2 homolog (yeast),ACTR2
+214973_x_at,0.09687693232392446,IGHD,immunoglobulin heavy constant delta,IGHD
+224342_x_at,0.09700877083846422,BMS1P20,BMS1 pseudogene 20,BMS1P20
+223645_s_at,0.0972395516929102,TXLNGY,"taxilin gamma pseudogene, Y-linked",TXLNGY
+222886_at,0.09788611163139287,NSUN3,"NOP2/Sun domain family, member 3",NSUN3
+1566557_at,0.09866570560077104,BAIAP2-AS1,BAIAP2 antisense RNA 1 (head to head),BAIAP2-AS1
+204059_s_at,0.09956428721802975,ME1,"malic enzyme 1, NADP(+)-dependent, cytosolic",ME1
+204154_at,0.0999934506597724,CDO1,cysteine dioxygenase type 1,CDO1
+232636_at,0.10088867666752228,SLITRK4,"SLIT and NTRK-like family, member 4",SLITRK4
+228170_at,0.10107887006441461,OLIG1,oligodendrocyte transcription factor 1,OLIG1
+210606_x_at,0.1016600370187213,KLRD1,"killer cell lectin-like receptor subfamily D, member 1",KLRD1
+244357_at,0.10194284181417769,,,
+234370_at,0.10209963900473414,VSIG1,V-set and immunoglobulin domain containing 1,VSIG1
+1562062_at,0.10226718322461893,,,
+220112_at,0.10248559449020526,ANKRD55,ankyrin repeat domain 55,ANKRD55
+216050_at,0.10270422856973918,,,
+221764_at,0.10307837332538766,R3HDM4,R3H domain containing 4,R3HDM4
+219534_x_at,0.10315986875902275,CDKN1C,"cyclin-dependent kinase inhibitor 1C (p57, Kip2)",CDKN1C
+230645_at,0.10362174594134593,FRMD3,FERM domain containing 3,FRMD3
+205513_at,0.10368947340573872,TCN1,"transcobalamin I (vitamin B12 binding protein, R binder family)",TCN1
+242234_at,0.10375052990799181,XAF1,XIAP associated factor 1,XAF1
+230332_at,0.10400867569688019,ZCCHC7,"zinc finger, CCHC domain containing 7",ZCCHC7
+206641_at,0.1043390623740352,TNFRSF17,"tumor necrosis factor receptor superfamily, member 17",TNFRSF17
+239274_at,0.10440213899827536,,,
+1555659_a_at,0.10485285270600743,TREML1,triggering receptor expressed on myeloid cells-like 1,TREML1
+222830_at,0.1049401431236193,GRHL1,grainyhead-like 1 (Drosophila),GRHL1
+208198_x_at,0.10572379022031575,KIR2DS1,"killer cell immunoglobulin-like receptor, two domains, short cytoplasmic tail, 1",KIR2DS1
+227893_at,0.10572478263133245,LINC00476 /// LOC101930476,long intergenic non-protein coding RNA 476 /// uncharacterized LOC101930476,LINC00476
+226689_at,0.10600070419952026,CISD2,CDGSH iron sulfur domain 2,CISD2
+221618_s_at,0.10645438096394705,TAF9B,"TAF9B RNA polymerase II, TATA box binding protein (TBP)-associated factor, 31kDa",TAF9B
+213182_x_at,0.10650939717946768,CDKN1C,"cyclin-dependent kinase inhibitor 1C (p57, Kip2)",CDKN1C
+213348_at,0.10652256171999797,CDKN1C,"cyclin-dependent kinase inhibitor 1C (p57, Kip2)",CDKN1C
+240154_at,0.10660524198296062,,,
+201909_at,0.10683516429480934,RPS4Y1,"ribosomal protein S4, Y-linked 1",RPS4Y1
+222678_s_at,0.10694725825798952,DCUN1D1,"DCN1, defective in cullin neddylation 1, domain containing 1",DCUN1D1
+205033_s_at,0.10696992363033113,DEFA1 /// DEFA1B /// DEFA3,"defensin, alpha 1 /// defensin, alpha 1B /// defensin, alpha 3, neutrophil-specific",DEFA1
+206647_at,0.10729299256155575,HBZ,"hemoglobin, zeta",HBZ
+1569004_at,0.10739049051388735,LOC100505812,uncharacterized LOC100505812,LOC100505812
+211861_x_at,0.10742459210835321,CD28,CD28 molecule,CD28
+201798_s_at,0.10748713842653264,MYOF,myoferlin,MYOF
+236985_at,0.10806466259737299,,,
+222862_s_at,0.10837372491934075,AK5,adenylate kinase 5,AK5
+214472_at,0.10884659874588465,HIST1H2AD /// HIST1H3A /// HIST1H3B /// HIST1H3C /// HIST1H3D /// HIST1H3E /// HIST1H3F /// HIST1H3G /// HIST1H3H /// HIST1H3I /// HIST1H3J,"histone cluster 1, H2ad /// histone cluster 1, H3a /// histone cluster 1, H3b /// histone cluster 1, H3c /// histone cluster 1, H3d /// histone cluster 1, H3e /// histone cluster 1, H3f /// histone cluster 1, H3g /// histone cluster 1, H3h /// histone cluster 1, H3i /// histone cluster 1, H3j",HIST1H2AD
+202600_s_at,0.10901446721494645,NRIP1,nuclear receptor interacting protein 1,NRIP1
+207993_s_at,0.10917142826710637,CHP1,calcineurin-like EF-hand protein 1,CHP1
+210986_s_at,0.10926559157957566,TPM1,tropomyosin 1 (alpha),TPM1
+231205_at,0.11009478887614346,,,
+232094_at,0.11035417450489741,KATNBL1,katanin p80 subunit B-like 1,KATNBL1
+1557261_at,0.11035575727320543,WHAMMP2 /// WHAMMP3,"WAS protein homolog associated with actin, golgi membranes and microtubules pseudogene 2 /// WAS protein homolog associated with actin, golgi membranes and microtubules pseudogene 3",WHAMMP2
+206700_s_at,0.11186025871928491,KDM5D,lysine (K)-specific demethylase 5D,KDM5D
+206825_at,0.11214499138655482,OXTR,oxytocin receptor,OXTR
+233867_at,0.11262340406333461,,,
+244187_at,0.11294925180341849,,,
+234032_at,0.11327209262557868,,,
+241036_at,0.11330119800828252,,,
+206757_at,0.11398522531043398,PDE5A,"phosphodiesterase 5A, cGMP-specific",PDE5A
+201425_at,0.11428570174494121,ALDH2,aldehyde dehydrogenase 2 family (mitochondrial),ALDH2
+227449_at,0.11437036593492624,EPHA4,EPH receptor A4,EPHA4
+231152_at,0.11552031746919773,INO80D,INO80 complex subunit D,INO80D
+1552787_at,0.1158329872387271,HELB,helicase (DNA) B,HELB
+205000_at,0.11607331675344296,DDX3Y,"DEAD (Asp-Glu-Ala-Asp) box helicase 3, Y-linked",DDX3Y
+225155_at,0.11622979994561729,SNHG5 /// SNORD50A /// SNORD50B,"small nucleolar RNA host gene 5 (non-protein coding) /// small nucleolar RNA, C/D box 50A /// small nucleolar RNA, C/D box 50B",SNHG5
+238695_s_at,0.1171221824456026,RAB39B,"RAB39B, member RAS oncogene family",RAB39B
+217179_x_at,0.11723039972183603,,,
+234284_at,0.11725984396141592,GNG8,"guanine nucleotide binding protein (G protein), gamma 8",GNG8
+220751_s_at,0.11734252487492479,FAXDC2,fatty acid hydroxylase domain containing 2,FAXDC2
+210042_s_at,0.11780044600682646,CTSZ,cathepsin Z,CTSZ
+203021_at,0.11828441405266224,SLPI,secretory leukocyte peptidase inhibitor,SLPI
+1558322_a_at,0.1186512509984308,PAQR9,progestin and adipoQ receptor family member IX,PAQR9
+207667_s_at,0.11867427046030915,LOC100996792 /// MAP2K3,dual specificity mitogen-activated protein kinase kinase 3-like /// mitogen-activated protein kinase kinase 3,LOC100996792
+214428_x_at,0.11892964190642367,C4A /// C4B /// C4B_2,"complement component 4A (Rodgers blood group) /// complement component 4B (Chido blood group) /// complement component 4B (Chido blood group), copy 2",C4A
+235843_at,0.11915884568141509,,,
+235549_at,0.11928573739622132,RNF144B,ring finger protein 144B,RNF144B
+229510_at,0.12001949309464763,MS4A14,"membrane-spanning 4-domains, subfamily A, member 14",MS4A14
+207796_x_at,0.12032381801657137,KLRD1,"killer cell lectin-like receptor subfamily D, member 1",KLRD1
+236694_at,0.12110835956713549,TXLNGY,"taxilin gamma pseudogene, Y-linked",TXLNGY
+211992_at,0.12207294341928486,WNK1,WNK lysine deficient protein kinase 1,WNK1
+205922_at,0.12249924397815609,VNN2,vanin 2,VNN2
+210215_at,0.12251309786380794,TFR2,transferrin receptor 2,TFR2
+230422_at,0.12265865725328057,FPR3,formyl peptide receptor 3,FPR3
+238919_at,0.12361277474752022,PCDH9,protocadherin 9,PCDH9
+242865_at,0.12369451243920229,,,
+206302_s_at,0.12406366496872741,NUDT4 /// NUDT4P1 /// NUDT4P2,nudix (nucleoside diphosphate linked moiety X)-type motif 4 /// nudix (nucleoside diphosphate linked moiety X)-type motif 4 pseudogene 1 /// nudix (nucleoside diphosphate linked moiety X)-type motif 4 pseudogene 2,NUDT4
+222315_at,0.12444137151033899,LOC100996756,uncharacterized LOC100996756,LOC100996756
+1569180_at,0.12456796101153947,,,
+224917_at,0.1252097923218128,MIR21 /// VMP1,microRNA 21 /// vacuole membrane protein 1,MIR21
+227259_at,0.12538972529908282,CD47,CD47 molecule,CD47
+242906_at,0.12548151216849557,SESN3,sestrin 3,SESN3
+213201_s_at,0.1255712194953969,TNNT1,"troponin T type 1 (skeletal, slow)",TNNT1
+212540_at,0.12575434621437898,CDC34,cell division cycle 34,CDC34
+206204_at,0.12674780868981453,GRB14,growth factor receptor-bound protein 14,GRB14
+217771_at,0.12694252938669656,GOLM1,golgi membrane protein 1,GOLM1
+221417_x_at,0.12759798689506424,S1PR5,sphingosine-1-phosphate receptor 5,S1PR5
+228492_at,0.12769282177939859,USP9Y,"ubiquitin specific peptidase 9, Y-linked",USP9Y
+230659_at,0.1278143589869872,,,
+229309_at,0.12796216002433097,ADRB1,adrenoceptor beta 1,ADRB1
+216037_x_at,0.12797198880154476,TCF7L2,"transcription factor 7-like 2 (T-cell specific, HMG-box)",TCF7L2
+1553176_at,0.12800170244266923,SH2D1B,SH2 domain containing 1B,SH2D1B
+203608_at,0.1289647518986509,ALDH5A1,"aldehyde dehydrogenase 5 family, member A1",ALDH5A1
+223777_at,0.1291208993625204,DDX11L2,DEAD/H (Asp-Glu-Ala-Asp/His) box helicase 11 like 2,DDX11L2
+201061_s_at,0.12914933445357618,STOM,stomatin,STOM
+205389_s_at,0.12944661514803696,ANK1,"ankyrin 1, erythrocytic",ANK1
+208677_s_at,0.12960305978394074,BSG,basigin (Ok blood group),BSG
+224406_s_at,0.13033663278996668,FCRL5,Fc receptor-like 5,FCRL5
+230333_at,0.1309318389661477,,,
+229019_at,0.13098525080164936,ZNF385B,zinc finger protein 385B,ZNF385B
+220757_s_at,0.13112038877327656,MIR4746 /// UBXN6,microRNA 4746 /// UBX domain protein 6,MIR4746
+206116_s_at,0.13140358590787396,TPM1,tropomyosin 1 (alpha),TPM1
+241824_at,0.13168049395435963,RP11-373D23.2,,RP11-373D23.2
+215275_at,0.1317775385521482,TRAF3IP3,TRAF3 interacting protein 3,TRAF3IP3
+230113_at,0.13181088096872978,MBNL3,muscleblind-like splicing regulator 3,MBNL3
+216733_s_at,0.13217485184267058,GATM,glycine amidinotransferase (L-arginine:glycine amidinotransferase),GATM
+240413_at,0.13226819031135775,PYHIN1,"pyrin and HIN domain family, member 1",PYHIN1
+204720_s_at,0.13288710852385707,DNAJC6,"DnaJ (Hsp40) homolog, subfamily C, member 6",DNAJC6
+206624_at,0.13459618899925158,USP9Y,"ubiquitin specific peptidase 9, Y-linked",USP9Y
+225142_at,0.1346832327642547,KDM7A,lysine (K)-specific demethylase 7A,KDM7A
+209841_s_at,0.13473982473996987,LRRN3,leucine rich repeat neuronal 3,LRRN3
+215894_at,0.13522120857257575,PTGDR,prostaglandin D2 receptor (DP),PTGDR
+240383_at,0.13612575053642895,UBE2D3,ubiquitin-conjugating enzyme E2D 3,UBE2D3
+228153_at,0.1361649921313585,RNF144B,ring finger protein 144B,RNF144B
+229070_at,0.1363260743237035,ADTRP,androgen-dependent TFPI-regulating protein,ADTRP
+207735_at,0.13663546311755057,RNF125,"ring finger protein 125, E3 ubiquitin protein ligase",RNF125
+237456_at,0.13711254316555058,,,
+226444_at,0.1374816153163017,,,
+215123_at,0.1375889273562684,LOC101929910 /// LOC613037 /// NPIPA5 /// NPIPB3 /// NPIPB4 /// NPIPB5,"nuclear pore complex-interacting protein family member B4-like /// nuclear pore complex interacting protein pseudogene /// nuclear pore complex interacting protein family, member A5 /// nuclear pore complex interacting protein family, member B3 /// nuclear pore complex interacting protein family, member B4 /// nuclear pore complex interacting protein family, member B5",LOC101929910
+230378_at,0.13765176102295204,SCGB3A1,"secretoglobin, family 3A, member 1",SCGB3A1
+229480_at,0.137820632934273,MAGI2-AS3,MAGI2 antisense RNA 3,MAGI2-AS3
+208792_s_at,0.13806232440607064,CLU,clusterin,CLU
+205238_at,0.13853143305440258,TRMT2B,tRNA methyltransferase 2 homolog B (S. cerevisiae),TRMT2B
+243286_at,0.13893662982572685,,,
+226188_at,0.1389821758422486,LGALSL,"lectin, galactoside-binding-like",LGALSL
+202609_at,0.14112344618431658,EPS8,epidermal growth factor receptor pathway substrate 8,EPS8
+219304_s_at,0.14116108679994174,PDGFD,platelet derived growth factor D,PDGFD
+240146_at,0.14160126075527119,,,
+226303_at,0.14253437214443745,PGM5,phosphoglucomutase 5,PGM5
+211993_at,0.14260462627302337,WNK1,WNK lysine deficient protein kinase 1,WNK1
+219864_s_at,0.14307624463341628,RCAN3,RCAN family member 3,RCAN3
+1556658_a_at,0.14312379838300934,,,
+203151_at,0.14355639051162075,MAP1A,microtubule-associated protein 1A,MAP1A
+204365_s_at,0.143960556136809,REEP1,receptor accessory protein 1,REEP1
+225163_at,0.14405886574188917,FRMD4A,FERM domain containing 4A,FRMD4A
+242471_at,0.14500626579854994,,,
+231982_at,0.14511558531760388,SMIM24,small integral membrane protein 24,SMIM24
+224589_at,0.14550831972740852,XIST,X inactive specific transcript (non-protein coding),XIST
+223646_s_at,0.14561119516096532,TXLNGY,"taxilin gamma pseudogene, Y-linked",TXLNGY
+235274_at,0.14564449140470623,GABPB1-AS1,GABPB1 antisense RNA 1,GABPB1-AS1
+204438_at,0.14573418210947647,MRC1,"mannose receptor, C type 1",MRC1
+236000_s_at,0.14649602129847586,,,
+235057_at,0.1465095618027946,ITCH,itchy E3 ubiquitin protein ligase,ITCH
+1553861_at,0.1466455744711601,TCP11L2,"t-complex 11, testis-specific-like 2",TCP11L2
+210387_at,0.14703824892163206,HIST1H2BG /// HIST1H2BJ,"histone cluster 1, H2bg /// histone cluster 1, H2bj",HIST1H2BG
+205098_at,0.14873850254255597,CCR1,chemokine (C-C motif) receptor 1,CCR1
+209264_s_at,0.14947727710473596,TSPAN4,tetraspanin 4,TSPAN4
+212761_at,0.14955011398795592,TCF7L2,"transcription factor 7-like 2 (T-cell specific, HMG-box)",TCF7L2
+210732_s_at,0.14971503010976586,LGALS8,"lectin, galactoside-binding, soluble, 8",LGALS8
+209823_x_at,0.15015541205297217,HLA-DQB1 /// LOC101060835,"major histocompatibility complex, class II, DQ beta 1 /// HLA class II histocompatibility antigen, DQ beta 1 chain-like",HLA-DQB1
+206465_at,0.150191150725856,ACSBG1,acyl-CoA synthetase bubblegum family member 1,ACSBG1
+227554_at,0.1506399931689567,MAGI2-AS3,MAGI2 antisense RNA 3,MAGI2-AS3
+235446_at,0.15173667646296382,,,
+235818_at,0.15197742250324764,VSTM1,V-set and transmembrane domain containing 1,VSTM1
+209570_s_at,0.1520853006996663,NSG1,neuron specific gene family member 1,NSG1
+205001_s_at,0.15237280167564976,DDX3Y,"DEAD (Asp-Glu-Ala-Asp) box helicase 3, Y-linked",DDX3Y
+202435_s_at,0.15306323827049786,CYP1B1,"cytochrome P450, family 1, subfamily B, polypeptide 1",CYP1B1
+212070_at,0.15328270817313971,GPR56,G protein-coupled receptor 56,GPR56
+215684_s_at,0.15377132505716137,ASCC2,activating signal cointegrator 1 complex subunit 2,ASCC2
+243882_at,0.15398814787468634,,,
+204141_at,0.15443654133045523,TUBB2A,"tubulin, beta 2A class IIa",TUBB2A
+232383_at,0.1546380433379538,TFEC,transcription factor EC,TFEC
+210655_s_at,0.15732671465123133,FOXO3 /// FOXO3B,forkhead box O3 /// forkhead box O3B pseudogene,FOXO3
+206279_at,0.15743018696821737,PRKY,"protein kinase, Y-linked, pseudogene",PRKY
+239175_at,0.157620769232289,,,
+212592_at,0.15787477460117097,IGJ,"immunoglobulin J polypeptide, linker protein for immunoglobulin alpha and mu polypeptides",IGJ
+231771_at,0.15816069060860416,GJB6,"gap junction protein, beta 6, 30kDa",GJB6
+217399_s_at,0.1596915571179877,FOXO3 /// FOXO3B,forkhead box O3 /// forkhead box O3B pseudogene,FOXO3
+201324_at,0.15974850346841,EMP1,epithelial membrane protein 1,EMP1
+232614_at,0.16040361675366335,,,
+206177_s_at,0.16058710260619102,ARG1,arginase 1,ARG1
+219666_at,0.16106487144477652,MS4A6A,"membrane-spanning 4-domains, subfamily A, member 6A",MS4A6A
+211864_s_at,0.16195214217263468,MYOF,myoferlin,MYOF
+235059_at,0.16266689861251438,RAB12,"RAB12, member RAS oncogene family",RAB12
+224173_s_at,0.16296360320081196,MRPL30,mitochondrial ribosomal protein L30,MRPL30
+1563357_at,0.1630154432596261,,,
+230778_at,0.16337287437045953,,,
+227451_s_at,0.16351077114663423,MCUR1,mitochondrial calcium uniporter regulator 1,MCUR1
+208632_at,0.16351748307648714,RNF10,ring finger protein 10,RNF10
+230720_at,0.16353242101376883,RNF182,ring finger protein 182,RNF182
+204256_at,0.16356443362102843,ELOVL6,ELOVL fatty acid elongase 6,ELOVL6
+221728_x_at,0.1644040222297154,XIST,X inactive specific transcript (non-protein coding),XIST
+219201_s_at,0.16445561127490002,TWSG1,twisted gastrulation BMP signaling modulator 1,TWSG1
+225168_at,0.16534737492130994,FRMD4A,FERM domain containing 4A,FRMD4A
+238547_at,0.1662726441669999,HEXIM2,hexamethylene bis-acetamide inducible 2,HEXIM2
+207723_s_at,0.16728710358180277,KLRC3,"killer cell lectin-like receptor subfamily C, member 3",KLRC3
+243981_at,0.1673018842288598,STK4,serine/threonine kinase 4,STK4
+211000_s_at,0.16827088428067577,IL6ST,interleukin 6 signal transducer,IL6ST
+223374_s_at,0.16942290665746634,B3GALNT1,"beta-1,3-N-acetylgalactosaminyltransferase 1 (globoside blood group)",B3GALNT1
+243495_s_at,0.17044772554864002,ZNF652,zinc finger protein 652,ZNF652
+211207_s_at,0.1710249324307136,ACSL6,acyl-CoA synthetase long-chain family member 6,ACSL6
+207808_s_at,0.17213806709320353,PROS1,protein S (alpha),PROS1
+244845_at,0.17223667551931268,,,
+242963_at,0.17279760553138365,SGMS2,sphingomyelin synthase 2,SGMS2
+239144_at,0.17558886329412537,B3GAT2,"beta-1,3-glucuronyltransferase 2 (glucuronosyltransferase S)",B3GAT2
+243109_at,0.17582933941862292,MCTP2,"multiple C2 domains, transmembrane 2",MCTP2
+224590_at,0.1774497299781047,XIST,X inactive specific transcript (non-protein coding),XIST
+1568870_at,0.17846319526152435,SLC24A4,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 4",SLC24A4
+243303_at,0.17910205207903235,,,
+229635_at,0.1796155374338337,LINC01094,long intergenic non-protein coding RNA 1094,LINC01094
+212657_s_at,0.18055341642702435,IL1RN,interleukin 1 receptor antagonist,IL1RN
+211379_x_at,0.1807363464541423,B3GALNT1,"beta-1,3-N-acetylgalactosaminyltransferase 1 (globoside blood group)",B3GALNT1
+205798_at,0.1817056759302751,IL7R,interleukin 7 receptor,IL7R
+230760_at,0.18190575706012532,ZFY,"zinc finger protein, Y-linked",ZFY
+1557081_at,0.18201258802209747,RBM25,RNA binding motif protein 25,RBM25
+1559477_s_at,0.18223150359630416,MEIS1,Meis homeobox 1,MEIS1
+242558_at,0.18232574455060252,,,
+244774_at,0.1826544158331362,PHACTR2,phosphatase and actin regulator 2,PHACTR2
+215204_at,0.18268535042112705,,,
+204589_at,0.18312614992071813,NUAK1,"NUAK family, SNF1-like kinase, 1",NUAK1
+243952_at,0.18331209407166563,TPTEP1,transmembrane phosphatase with tensin homology pseudogene 1,TPTEP1
+201850_at,0.18338407249723523,CAPG,"capping protein (actin filament), gelsolin-like",CAPG
+205557_at,0.18438570254462136,BPI /// LOC149684,bactericidal/permeability-increasing protein /// uncharacterized LOC149684,BPI
+36711_at,0.18440201950888022,MAFF,v-maf avian musculoaponeurotic fibrosarcoma oncogene homolog F,MAFF
+227088_at,0.1851117142295754,PDE5A,"phosphodiesterase 5A, cGMP-specific",PDE5A
+225369_at,0.18549526240190692,ESAM,endothelial cell adhesion molecule,ESAM
+214218_s_at,0.1855179743068155,XIST,X inactive specific transcript (non-protein coding),XIST
+202988_s_at,0.18588174840694013,RGS1,regulator of G-protein signaling 1,RGS1
+242362_at,0.18625842254327407,,,
+224496_s_at,0.1864861442263513,TMEM107,transmembrane protein 107,TMEM107
+227671_at,0.1869454274498521,XIST,X inactive specific transcript (non-protein coding),XIST
+208470_s_at,0.18699935359877518,HP /// HPR,haptoglobin /// haptoglobin-related protein,HP
+209651_at,0.18707842272958408,TGFB1I1,transforming growth factor beta 1 induced transcript 1,TGFB1I1
+AFFX-r2-Bs-phe-5_at,0.18768485895285567,,,
+216627_s_at,0.18864534501805083,B4GALT1,"UDP-Gal:betaGlcNAc beta 1,4- galactosyltransferase, polypeptide 1",B4GALT1
+205730_s_at,0.1886949758486565,ABLIM3,"actin binding LIM protein family, member 3",ABLIM3
+204103_at,0.19010708393119038,CCL4,chemokine (C-C motif) ligand 4,CCL4
+202468_s_at,0.19019161849934949,CTNNAL1,"catenin (cadherin-associated protein), alpha-like 1",CTNNAL1
+232164_s_at,0.1918738226040285,EPPK1,epiplakin 1,EPPK1
+53987_at,0.19219091749659842,RANBP10,RAN binding protein 10,RANBP10
+1552621_at,0.19239231168849588,POLR2J /// POLR2J2 /// POLR2J3 /// UPK3BL,"polymerase (RNA) II (DNA directed) polypeptide J, 13.3kDa /// polymerase (RNA) II (DNA directed) polypeptide J2 /// polymerase (RNA) II (DNA directed) polypeptide J3 /// uroplakin 3B-like",POLR2J
+204058_at,0.1925954683565971,ME1,"malic enzyme 1, NADP(+)-dependent, cytosolic",ME1
+219935_at,0.19265216907173752,ADAMTS5,"ADAM metallopeptidase with thrombospondin type 1 motif, 5",ADAMTS5
+223565_at,0.19395288942072259,MZB1,marginal zone B and B1 cell-specific protein,MZB1
+203562_at,0.19491358364352643,FEZ1,fasciculation and elongation protein zeta 1 (zygin I),FEZ1
+202888_s_at,0.19517204807193392,ANPEP,alanyl (membrane) aminopeptidase,ANPEP
+242920_at,0.19537000712176503,,,
+212472_at,0.1955710748600216,MICAL2,"microtubule associated monooxygenase, calponin and LIM domain containing 2",MICAL2
+223836_at,0.196008395857274,FGFBP2,fibroblast growth factor binding protein 2,FGFBP2
+234723_x_at,0.1977536830956999,,,
+230741_at,0.19776958019008928,P2RX7,"purinergic receptor P2X, ligand-gated ion channel, 7",P2RX7
+200665_s_at,0.19778473597698482,SPARC,"secreted protein, acidic, cysteine-rich (osteonectin)",SPARC
+221916_at,0.19794658047901934,NEFL,"neurofilament, light polypeptide",NEFL
+217080_s_at,0.1981350440208419,HOMER2,homer homolog 2 (Drosophila),HOMER2
+207194_s_at,0.1990601900821509,ICAM4,intercellular adhesion molecule 4 (Landsteiner-Wiener blood group),ICAM4
+201963_at,0.19972025401385268,ACSL1,acyl-CoA synthetase long-chain family member 1,ACSL1
+227074_at,0.19989625581089157,LOC100131564,uncharacterized LOC100131564,LOC100131564
+210299_s_at,0.2000174684374013,FHL1,four and a half LIM domains 1,FHL1
+206380_s_at,0.20015072042936013,CFP,complement factor properdin,CFP
+242405_at,0.20029830786859712,,,
+213183_s_at,0.20059919713555505,,,
+1558795_at,0.20060381655392917,RP3-525N10.2,,RP3-525N10.2
+227835_at,0.2011112161576161,LOC389831,uncharacterized LOC389831,LOC389831
+1559910_at,0.2016295355377972,,,
+205931_s_at,0.20294243640694454,CREB5 /// LOC401317,cAMP responsive element binding protein 5 /// uncharacterized LOC401317,CREB5
+206964_at,0.20295373791865914,NAT8B,"N-acetyltransferase 8B (GCN5-related, putative, gene/pseudogene)",NAT8B
+210004_at,0.2047689499529244,OLR1,oxidized low density lipoprotein (lectin-like) receptor 1,OLR1
+221425_s_at,0.20711814507911078,ISCA1,iron-sulfur cluster assembly 1,ISCA1
+229530_at,0.20712367887754168,GUCY1A3,"guanylate cyclase 1, soluble, alpha 3",GUCY1A3
+217412_at,0.20740276191030865,T-Cell Receptor V-alpha region /// TRAV9-2 /// TRAV9-2,SubName: Full=V-alpha 22; Flags: Precursor; Fragment; /// T cell receptor alpha variable 9-2 ///,T-Cell Receptor V-alpha region
+231127_at,0.20825022198160176,,,
+232829_at,0.20828328641378038,OR52K3P,"olfactory receptor, family 52, subfamily K, member 3 pseudogene",OR52K3P
+244461_at,0.2083171323869379,SPECC1,sperm antigen with calponin homology and coiled-coil domains 1,SPECC1
+241906_at,0.2087398155530144,,,
+206676_at,0.20923924674025307,CEACAM8,carcinoembryonic antigen-related cell adhesion molecule 8,CEACAM8
+214907_at,0.20970937445796695,CEACAM21,carcinoembryonic antigen-related cell adhesion molecule 21,CEACAM21
+213131_at,0.21003277337412457,OLFM1,olfactomedin 1,OLFM1
+215049_x_at,0.21082260339923783,CD163,CD163 molecule,CD163
+1556055_at,0.2109752221907521,,,
+1558678_s_at,0.21133810915991416,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+236307_at,0.211765804277341,,,
+232396_at,0.21199630023334287,,,
+206145_at,0.21237200678535292,RHAG,Rh-associated glycoprotein,RHAG
+1553976_a_at,0.21373766052827978,DPCD,deleted in primary ciliary dyskinesia homolog (mouse),DPCD
+221690_s_at,0.21404047329760684,NLRP2,"NLR family, pyrin domain containing 2",NLRP2
+224533_s_at,0.21487421754779515,TRAC /// TRAV23DV6 /// TRAV23DV6,RecName: Full=T-cell receptor alpha chain C region; /// T cell receptor alpha variable 23/delta variable 6 ///,TRAC
+210734_x_at,0.21558993500727758,MAX,MYC associated factor X,MAX
+214182_at,0.21627127275941838,,,
+202083_s_at,0.21629731659604315,SEC14L1,SEC14-like 1 (S. cerevisiae),SEC14L1
+1557455_s_at,0.21741827306442238,MOSPD1,motile sperm domain containing 1,MOSPD1
+214183_s_at,0.2175350230111893,TKTL1,transketolase-like 1,TKTL1
+226517_at,0.21755626652658858,BCAT1,"branched chain amino-acid transaminase 1, cytosolic",BCAT1
+216035_x_at,0.21760929173567878,TCF7L2,"transcription factor 7-like 2 (T-cell specific, HMG-box)",TCF7L2
+207329_at,0.2177154901346202,MMP8,matrix metallopeptidase 8 (neutrophil collagenase),MMP8
+231688_at,0.21867171229312693,MMP8,matrix metallopeptidase 8 (neutrophil collagenase),MMP8
+243611_at,0.21875973377023034,MICALCL,MICAL C-terminal like,MICALCL
+204409_s_at,0.2188406317463536,EIF1AY,"eukaryotic translation initiation factor 1A, Y-linked",EIF1AY
+238534_at,0.22010699978274825,LRRFIP1,leucine rich repeat (in FLII) interacting protein 1,LRRFIP1
+205819_at,0.22047760682923864,MARCO,macrophage receptor with collagenous structure,MARCO
+235879_at,0.22174055605911513,,,
+228770_at,0.22312666088586972,GPR146,G protein-coupled receptor 146,GPR146
+204006_s_at,0.22336098022254974,FCGR3A /// FCGR3B,"Fc fragment of IgG, low affinity IIIa, receptor (CD16a) /// Fc fragment of IgG, low affinity IIIb, receptor (CD16b)",FCGR3A
+241869_at,0.223447768664663,APOL6,"apolipoprotein L, 6",APOL6
+56256_at,0.22443145343467244,SIDT2,"SID1 transmembrane family, member 2",SIDT2
+239287_at,0.22516507214941073,AC079767.4,,AC079767.4
+1554892_a_at,0.22559519632975397,MS4A3,"membrane-spanning 4-domains, subfamily A, member 3 (hematopoietic cell-specific)",MS4A3
+239555_at,0.22581236576077887,,,
+203304_at,0.2262012633366625,BAMBI,BMP and activin membrane-bound inhibitor,BAMBI
+204627_s_at,0.2262171425584795,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+217176_s_at,0.2264366418497105,ZFX,"zinc finger protein, X-linked",ZFX
+239975_at,0.22670109529493918,HLA-DPB2,"major histocompatibility complex, class II, DP beta 2 (pseudogene)",HLA-DPB2
+223597_at,0.22683928594805297,ITLN1,intelectin 1 (galactofuranose binding),ITLN1
+231169_at,0.22708505555405603,,,
+204410_at,0.22740697237037313,EIF1AY,"eukaryotic translation initiation factor 1A, Y-linked",EIF1AY
+210254_at,0.22764824071914042,MS4A3,"membrane-spanning 4-domains, subfamily A, member 3 (hematopoietic cell-specific)",MS4A3
+224588_at,0.22775370088004018,XIST,X inactive specific transcript (non-protein coding),XIST
+229553_at,0.2278489802574932,PGM2L1,phosphoglucomutase 2-like 1,PGM2L1
+237919_at,0.228047634737898,RFFL,ring finger and FYVE-like domain containing E3 ubiquitin protein ligase,RFFL
+203615_x_at,0.22827413100718544,SULT1A1,"sulfotransferase family, cytosolic, 1A, phenol-preferring, member 1",SULT1A1
+203695_s_at,0.22852413132948093,DFNA5,"deafness, autosomal dominant 5",DFNA5
+244798_at,0.22878273783297637,RP11-664D1.1,,RP11-664D1.1
+211688_x_at,0.22914257005309646,KIR3DL1 /// KIR3DL2,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 1 /// killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 2",KIR3DL1
+216552_x_at,0.22961247174115845,KIR2DS4,"killer cell immunoglobulin-like receptor, two domains, short cytoplasmic tail, 4",KIR2DS4
+1565913_at,0.22972851053025958,,,
+221345_at,0.23038770436348427,FFAR2,free fatty acid receptor 2,FFAR2
+206343_s_at,0.2303999567204899,NRG1,neuregulin 1,NRG1
+1561167_at,0.23052135713407404,,,
+205403_at,0.23074073312483948,IL1R2,"interleukin 1 receptor, type II",IL1R2
+201540_at,0.23101617935171287,FHL1,four and a half LIM domains 1,FHL1
+220591_s_at,0.23118785139301853,EFHC2,EF-hand domain (C-terminal) containing 2,EFHC2
+240314_at,0.23251773826386224,,,
+235847_at,0.23274258249039004,,,
+207802_at,0.23352690991291747,CRISP3,cysteine-rich secretory protein 3,CRISP3
+214530_x_at,0.233650398510337,EPB41,erythrocyte membrane protein band 4.1,EPB41
+209840_s_at,0.2339902088385438,LRRN3,leucine rich repeat neuronal 3,LRRN3
+244631_at,0.2355853284094427,LOC389834,ankyrin repeat domain 57 pseudogene,LOC389834
+219630_at,0.2359928063328893,PDZK1IP1,PDZK1 interacting protein 1,PDZK1IP1
+225166_at,0.23733287840727774,ARHGAP18,Rho GTPase activating protein 18,ARHGAP18
+214481_at,0.23832304306577795,HIST1H2AM,"histone cluster 1, H2am",HIST1H2AM
+225207_at,0.2396739293498493,PDK4,"pyruvate dehydrogenase kinase, isozyme 4",PDK4
+205041_s_at,0.2399192384222526,ORM1 /// ORM2,orosomucoid 1 /// orosomucoid 2,ORM1
+243824_at,0.23999906778225044,LINC01410,long intergenic non-protein coding RNA 1410,LINC01410
+202437_s_at,0.2413774595081111,CYP1B1,"cytochrome P450, family 1, subfamily B, polypeptide 1",CYP1B1
+240757_at,0.24185682425583788,CLASP1,cytoplasmic linker associated protein 1,CLASP1
+237673_at,0.2421367271952115,,,
+236561_at,0.24217507012117104,TGFBR1,"transforming growth factor, beta receptor 1",TGFBR1
+235987_at,0.24244889667862643,PRKXP1,"protein kinase, X-linked, pseudogene 1",PRKXP1
+226018_at,0.2433514713831541,MTURN,"maturin, neural progenitor differentiation regulator homolog (Xenopus)",MTURN
+212762_s_at,0.24506276109654915,TCF7L2,"transcription factor 7-like 2 (T-cell specific, HMG-box)",TCF7L2
+1557626_at,0.24568668036449937,,,
+226675_s_at,0.2457694310763868,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+214307_at,0.2481052358200936,HGD,"homogentisate 1,2-dioxygenase",HGD
+222848_at,0.24827651879865686,CENPK,centromere protein K,CENPK
+1569207_s_at,0.24850970427681726,TCP11L2,"t-complex 11, testis-specific-like 2",TCP11L2
+227432_s_at,0.24851107394801641,,,
+203645_s_at,0.2498441921811616,CD163,CD163 molecule,CD163
+226478_at,0.25002391209687846,TM7SF3,transmembrane 7 superfamily member 3,TM7SF3
+1559397_s_at,0.250338444282426,PRR14,proline rich 14,PRR14
+206697_s_at,0.2505284355920222,HP,haptoglobin,HP
+209273_s_at,0.2511070350104287,ISCA1,iron-sulfur cluster assembly 1,ISCA1
+223343_at,0.2513749526312249,MS4A7,"membrane-spanning 4-domains, subfamily A, member 7",MS4A7
+227576_at,0.2514121304709054,,,
+221809_at,0.2514893426397907,RANBP10,RAN binding protein 10,RANBP10
+203939_at,0.25413926706810963,NT5E,"5'-nucleotidase, ecto (CD73)",NT5E
+220173_at,0.25471814418573047,CCDC176,coiled-coil domain containing 176,CCDC176
+211856_x_at,0.2548583758262408,CD28,CD28 molecule,CD28
+1558078_at,0.2553344065119873,BC041025,Homo sapiens cDNA clone IMAGE:3959993.,BC041025
+216915_s_at,0.2554032886851954,PTPN12,"protein tyrosine phosphatase, non-receptor type 12",PTPN12
+1558937_s_at,0.2556379445935603,,,
+226279_at,0.2561470740066669,PRSS23,"protease, serine, 23",PRSS23
+200606_at,0.25663414624342157,DSP,desmoplakin,DSP
+209398_at,0.2571327455899337,HIST1H1C,"histone cluster 1, H1c",HIST1H1C
+233300_at,0.2579312639708634,,,
+232726_at,0.2579603835500163,,,
+232725_s_at,0.25853371863305513,MS4A6A,"membrane-spanning 4-domains, subfamily A, member 6A",MS4A6A
+239448_at,0.2586836490182635,,,
+244414_at,0.2593151398225808,,,
+218345_at,0.26019661045101755,TMEM176A,transmembrane protein 176A,TMEM176A
+205321_at,0.2603018408663832,EIF2S3,"eukaryotic translation initiation factor 2, subunit 3 gamma, 52kDa",EIF2S3
+217963_s_at,0.26047641758874507,NGFRAP1,nerve growth factor receptor (TNFRSF16) associated protein 1,NGFRAP1
+224102_at,0.2615528146302196,P2RY12,"purinergic receptor P2Y, G-protein coupled, 12",P2RY12
+206565_x_at,0.2624892403307428,SMA4,"glucuronidase, beta pseudogene",SMA4
+226152_at,0.262567812719739,TTC7B,tetratricopeptide repeat domain 7B,TTC7B
+217482_at,0.26389238966472606,,,
+213534_s_at,0.26445526184831214,PASK,PAS domain containing serine/threonine kinase,PASK
+212999_x_at,0.2649995598224139,HLA-DQB1 /// LOC101060835,"major histocompatibility complex, class II, DQ beta 1 /// HLA class II histocompatibility antigen, DQ beta 1 chain-like",HLA-DQB1
+225060_at,0.26549565831154,LRP11,low density lipoprotein receptor-related protein 11,LRP11
+1569607_s_at,0.2656455428807219,ANKRD20A1 /// ANKRD20A11P /// ANKRD20A2 /// ANKRD20A3 /// ANKRD20A4 /// ANKRD20A5P /// ANKRD20A9P /// LOC102723891 /// LOC102725051,"ankyrin repeat domain 20 family, member A1 /// ankyrin repeat domain 20 family, member A11, pseudogene /// ankyrin repeat domain 20 family, member A2 /// ankyrin repeat domain 20 family, member A3 /// ankyrin repeat domain 20 family, member A4 /// ankyrin repeat domain 20 family, member A5, pseudogene /// ankyrin repeat domain 20 family, member A9, pseudogene /// uncharacterized LOC102723891 /// uncharacterized LOC102725051",ANKRD20A1
+1562529_s_at,0.26603736922826643,,,
+211655_at,0.2661382020363427,IGLC1,immunoglobulin lambda constant 1 (Mcg marker),IGLC1
+232489_at,0.2661546891144952,TRMT13,tRNA methyltransferase 13 homolog (S. cerevisiae),TRMT13
+235916_at,0.2664228188640768,YPEL4,yippee-like 4 (Drosophila),YPEL4
+237383_at,0.26748162112594126,,,
+234989_at,0.2679070186822314,MIR612 /// NEAT1,microRNA 612 /// nuclear paraspeckle assembly transcript 1 (non-protein coding),MIR612
+202620_s_at,0.2682830927659721,PLOD2,"procollagen-lysine, 2-oxoglutarate 5-dioxygenase 2",PLOD2
+220387_s_at,0.2683526999371684,HHLA3,HERV-H LTR-associating 3,HHLA3
+211333_s_at,0.26864773046760476,FASLG,"Fas ligand (TNF superfamily, member 6)",FASLG
+205229_s_at,0.26999018049297,COCH,cochlin,COCH
+203305_at,0.27089416135886984,F13A1,"coagulation factor XIII, A1 polypeptide",F13A1
+216676_x_at,0.27286207754210334,KIR3DL3,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 3",KIR3DL3
+232653_at,0.27347864849560427,,,
+242598_at,0.2747134333882924,,,
+213998_s_at,0.2747583165075376,DDX17,DEAD (Asp-Glu-Ala-Asp) box helicase 17,DDX17
+214290_s_at,0.275347707921136,HIST2H2AA3 /// HIST2H2AA4,"histone cluster 2, H2aa3 /// histone cluster 2, H2aa4",HIST2H2AA3
+227717_at,0.2758193124035621,ARHGEF37,Rho guanine nucleotide exchange factor (GEF) 37,ARHGEF37
+207223_s_at,0.2764387868337855,PTBP3,polypyrimidine tract binding protein 3,PTBP3
+209480_at,0.27693985678043986,HLA-DQB1,"major histocompatibility complex, class II, DQ beta 1",HLA-DQB1
+225496_s_at,0.2771359687092993,SYTL2,synaptotagmin-like 2,SYTL2
+236621_at,0.27778507137063935,RPS27,ribosomal protein S27,RPS27
+1554663_a_at,0.2790720216835967,NUMA1,nuclear mitotic apparatus protein 1,NUMA1
+213089_at,0.27993699725763804,LOC100272216,uncharacterized LOC100272216,LOC100272216
+217394_at,0.2801267092186542,TCR-alpha /// TRAV13-1 /// TRAV13-1,"Homo sapiens mRNA for T cell receptor alpha variable 13, partial cds, clone: SEB 85. /// T cell receptor alpha variable 13-1 ///",TCR-alpha
+241681_at,0.2803660015557716,,,
+207314_x_at,0.2805810964262681,KIR3DL1 /// KIR3DL2,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 1 /// killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 2",KIR3DL1
+238415_at,0.2808461510148446,,,
+240759_at,0.28195197007607664,,,
+235417_at,0.28285188905583314,SPOCD1,SPOC domain containing 1,SPOCD1
+243993_at,0.2837720840815427,,,
+215779_s_at,0.28397028746091363,HIST1H2BG /// HIST1H2BJ,"histone cluster 1, H2bg /// histone cluster 1, H2bj",HIST1H2BG
+235868_at,0.2846904973833591,MGEA5,meningioma expressed antigen 5 (hyaluronidase),MGEA5
+212190_at,0.2850260732494769,SERPINE2,"serpin peptidase inhibitor, clade E (nexin, plasminogen activator inhibitor type 1), member 2",SERPINE2
+219090_at,0.2858944369872469,SLC24A3,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 3",SLC24A3
+224215_s_at,0.2883462708117109,DLL1,delta-like 1 (Drosophila),DLL1
+202367_at,0.29007011110488856,CUX1,cut-like homeobox 1,CUX1
+243003_at,0.2903496408963935,,,
+230923_at,0.29036212787107296,FAM19A1,"family with sequence similarity 19 (chemokine (C-C motif)-like), member A1",FAM19A1
+240666_at,0.29078135810438016,,,
+240486_at,0.29149471501448565,HELZ,helicase with zinc finger,HELZ
+241837_at,0.29165933964107765,,,
+204069_at,0.2924412151428073,MEIS1,Meis homeobox 1,MEIS1
+1569206_at,0.29287400998414403,TCP11L2,"t-complex 11, testis-specific-like 2",TCP11L2
+242842_at,0.29385368584642685,,,
+211965_at,0.2941359040830758,ZFP36L1,ZFP36 ring finger protein-like 1,ZFP36L1
+208122_x_at,0.29445700814461606,KIR2DS3,"killer cell immunoglobulin-like receptor, two domains, short cytoplasmic tail, 3",KIR2DS3
+218863_s_at,0.2958105118747206,TNS1,tensin 1,TNS1
+228623_at,0.2959158109222634,,,
+1558569_at,0.29640178827575103,LOC100131541,uncharacterized LOC100131541,LOC100131541
+41469_at,0.29665343302352853,PI3,"peptidase inhibitor 3, skin-derived",PI3
+214131_at,0.29680892477567905,TXLNGY,"taxilin gamma pseudogene, Y-linked",TXLNGY
+211149_at,0.2973900524668602,UTY,"ubiquitously transcribed tetratricopeptide repeat containing, Y-linked",UTY
+214974_x_at,0.2978698593802991,CXCL5,chemokine (C-X-C motif) ligand 5,CXCL5
+227006_at,0.2978699578462036,PPP1R14A,"protein phosphatase 1, regulatory (inhibitor) subunit 14A",PPP1R14A
+231644_at,0.2987069966487331,,,
+241891_at,0.3000794193025174,,,
+214450_at,0.30048659101194963,CTSW,cathepsin W,CTSW
+211532_x_at,0.3019386365240593,KIR2DS2,"killer cell immunoglobulin-like receptor, two domains, short cytoplasmic tail, 2",KIR2DS2
+235104_at,0.3021172670591796,ERAP2,endoplasmic reticulum aminopeptidase 2,ERAP2
+238558_at,0.3027893123513874,,,
+210890_x_at,0.3032865107197473,KIR2DL1,"killer cell immunoglobulin-like receptor, two domains, long cytoplasmic tail, 1",KIR2DL1
+232173_at,0.30330106117228756,CLEC2L,"C-type lectin domain family 2, member L",CLEC2L
+203820_s_at,0.30343959963028094,IGF2BP3,insulin-like growth factor 2 mRNA binding protein 3,IGF2BP3
+238883_at,0.3042974972764929,,,
+221802_s_at,0.30444300501199445,KIAA1598,KIAA1598,KIAA1598
+206371_at,0.3052962901940862,FOLR3,folate receptor 3 (gamma),FOLR3
+207275_s_at,0.3055180019298961,ACSL1,acyl-CoA synthetase long-chain family member 1,ACSL1
+215118_s_at,0.30566510947220116,AL928768.3 /// Ig alpha 1-[alpha]2m /// IGH,"/// Ig alpha 1- alpha 2m=immunoglobulin A1-A2 lambda hybrid GAU heavy chain {membrane exon} [human, myeloma, mRNA Partial, 360 nt]. /// immunoglobulin heavy locus",AL928768.3
+1556158_at,0.30571387833638136,FAM154B,"family with sequence similarity 154, member B",FAM154B
+201694_s_at,0.3057614121907439,EGR1,early growth response 1,EGR1
+202953_at,0.3074781613589745,C1QB,"complement component 1, q subcomponent, B chain",C1QB
+218332_at,0.3086572645998768,BEX1,"brain expressed, X-linked 1",BEX1
+243465_at,0.30950034997720993,,,
+204836_at,0.30959306891558436,GLDC,glycine dehydrogenase (decarboxylating),GLDC
+210152_at,0.3103717408483228,LILRB4,"leukocyte immunoglobulin-like receptor, subfamily B (with TM and ITIM domains), member 4",LILRB4
+205826_at,0.311440080884032,MYOM2,myomesin 2,MYOM2
+222043_at,0.3131590516444369,CLU,clusterin,CLU
+233749_at,0.314427097785192,MSN,moesin,MSN
+1565818_s_at,0.3157661405577908,IKZF1,IKAROS family zinc finger 1 (Ikaros),IKZF1
+208719_s_at,0.3171043864999073,DDX17,DEAD (Asp-Glu-Ala-Asp) box helicase 17,DDX17
+221634_at,0.3188731984330475,CENPBD1P1 /// RPL23AP7,CENPBD1 pseudogene 1 /// ribosomal protein L23a pseudogene 7,CENPBD1P1
+211372_s_at,0.31972229407698843,IL1R2,"interleukin 1 receptor, type II",IL1R2
+211389_x_at,0.32131737230504137,KIR3DS1,"killer cell immunoglobulin-like receptor, three domains, short cytoplasmic tail, 1",KIR3DS1
+76897_s_at,0.32230793288372983,FKBP15,"FK506 binding protein 15, 133kDa",FKBP15
+223828_s_at,0.3227721450533427,LGALS12,"lectin, galactoside-binding, soluble, 12",LGALS12
+238438_at,0.32316510408819354,CNOT6L,"CCR4-NOT transcription complex, subunit 6-like",CNOT6L
+227235_at,0.3258594105178149,GUCY1A3,"guanylate cyclase 1, soluble, alpha 3",GUCY1A3
+239946_at,0.3261077502784004,,,
+219759_at,0.32628480025497464,ERAP2,endoplasmic reticulum aminopeptidase 2,ERAP2
+1554273_a_at,0.3272064141738027,ERAP2,endoplasmic reticulum aminopeptidase 2,ERAP2
+220494_s_at,0.3277332970730786,,,
+208450_at,0.3277750304919388,LGALS2,"lectin, galactoside-binding, soluble, 2",LGALS2
+224358_s_at,0.32844093341661645,MS4A7,"membrane-spanning 4-domains, subfamily A, member 7",MS4A7
+202068_s_at,0.3286447770843726,LDLR,low density lipoprotein receptor,LDLR
+209774_x_at,0.32886519649570295,CXCL2,chemokine (C-X-C motif) ligand 2,CXCL2
+213524_s_at,0.32886975717351524,G0S2,G0/G1 switch 2,G0S2
+242859_at,0.3298763193772266,,,
+214447_at,0.33163941172264283,ETS1,v-ets avian erythroblastosis virus E26 oncogene homolog 1,ETS1
+203126_at,0.33261478796027283,IMPA2,inositol(myo)-1(or 4)-monophosphatase 2,IMPA2
+236937_at,0.3334141185954606,VPS8,vacuolar protein sorting 8 homolog (S. cerevisiae),VPS8
+242827_x_at,0.3334326461268719,,,
+235036_at,0.33351770920883994,LIX1L,Lix1 homolog (mouse)-like,LIX1L
+207018_s_at,0.33367618658681697,RAB27B,"RAB27B, member RAS oncogene family",RAB27B
+1556769_a_at,0.33370670444402983,RP11-874J12.4,,RP11-874J12.4
+220187_at,0.33398068818341525,STEAP4,STEAP family member 4,STEAP4
+201005_at,0.33492889333907894,CD9,CD9 molecule,CD9
+218963_s_at,0.3355883182598553,KRT23,keratin 23 (histone deacetylase inducible),KRT23
+202912_at,0.33563633068201537,ADM,adrenomedullin,ADM
+242008_at,0.337270338586351,,,
+1555728_a_at,0.3379150575625985,MS4A4A,"membrane-spanning 4-domains, subfamily A, member 4A",MS4A4A
+230464_at,0.338393188827038,S1PR5,sphingosine-1-phosphate receptor 5,S1PR5
+235751_s_at,0.34037102715628886,VMO1,vitelline membrane outer layer 1 homolog (chicken),VMO1
+242110_at,0.34045260879917766,,,
+212151_at,0.34070606302903467,PBX1,pre-B-cell leukemia homeobox 1,PBX1
+217967_s_at,0.34125998181509926,FAM129A,"family with sequence similarity 129, member A",FAM129A
+203060_s_at,0.3422361874776212,PAPSS2,3'-phosphoadenosine 5'-phosphosulfate synthase 2,PAPSS2
+202708_s_at,0.3427088259942719,HIST2H2BE,"histone cluster 2, H2be",HIST2H2BE
+232500_at,0.3439514878934616,RALGAPA2,"Ral GTPase activating protein, alpha subunit 2 (catalytic)",RALGAPA2
+211748_x_at,0.3439680927925302,PTGDS,prostaglandin D2 synthase 21kDa (brain),PTGDS
+219434_at,0.3440210600589727,TREM1,triggering receptor expressed on myeloid cells 1,TREM1
+216684_s_at,0.3448216429307597,SS18,"synovial sarcoma translocation, chromosome 18",SS18
+202018_s_at,0.34595837675441754,LTF,lactotransferrin,LTF
+230970_at,0.3464001389981756,,,
+208791_at,0.34800987763295754,CLU,clusterin,CLU
+220646_s_at,0.34802734084701203,KLRF1,"killer cell lectin-like receptor subfamily F, member 1",KLRF1
+218280_x_at,0.34829951495466427,HIST2H2AA3 /// HIST2H2AA4,"histone cluster 2, H2aa3 /// histone cluster 2, H2aa4",HIST2H2AA3
+240798_at,0.34887105360300347,,,
+202434_s_at,0.349192878036705,CYP1B1,"cytochrome P450, family 1, subfamily B, polypeptide 1",CYP1B1
+236012_at,0.3495352888529697,PSMF1,"proteasome (prosome, macropain) inhibitor subunit 1 (PI31)",PSMF1
+234396_at,0.3498304827138213,TCRAVN1 /// TRAV25 /// TRAV25,"Homo sapiens mRNA for T cell receptor alpha variable 25, partial cds, clone: SEB 340. /// T cell receptor alpha variable 25 ///",TCRAVN1
+219588_s_at,0.35144755801553823,NCAPG2,"non-SMC condensin II complex, subunit G2",NCAPG2
+201108_s_at,0.35179134005290486,THBS1,thrombospondin 1,THBS1
+203290_at,0.3527294425702081,HLA-DQA1,"major histocompatibility complex, class II, DQ alpha 1",HLA-DQA1
+212570_at,0.35321395997370336,ENDOD1,endonuclease domain containing 1,ENDOD1
+1559391_s_at,0.3541333992235806,,,
+205508_at,0.3542587813426917,SCN1B,"sodium channel, voltage-gated, type I, beta subunit",SCN1B
+209369_at,0.35526475481406006,ANXA3,annexin A3,ANXA3
+205122_at,0.3569637843351814,MSANTD3-TMEFF1 /// TMEFF1,MSANTD3-TMEFF1 readthrough /// transmembrane protein with EGF-like and two follistatin-like domains 1,MSANTD3-TMEFF1
+210244_at,0.35707593567233137,CAMP,cathelicidin antimicrobial peptide,CAMP
+201123_s_at,0.3573601756199387,EIF5A,eukaryotic translation initiation factor 5A,EIF5A
+236545_at,0.3600574299939908,,,
+216560_x_at,0.36050966453383815,IGLC1 /// IGLV3-10 /// IGLV3-10,immunoglobulin lambda constant 1 (Mcg marker) /// immunoglobulin lambda variable 3-10 ///,IGLC1
+244341_at,0.36124416808018867,,,
+230206_at,0.3614923988650267,DOCK5,dedicator of cytokinesis 5,DOCK5
+205158_at,0.36182652608695226,RNASE4,"ribonuclease, RNase A family, 4",RNASE4
+214567_s_at,0.3627533727269097,XCL1 /// XCL2,chemokine (C motif) ligand 1 /// chemokine (C motif) ligand 2,XCL1
+232307_at,0.36394604370531924,,,
+232423_at,0.364067879690484,ARSD,arylsulfatase D,ARSD
+208151_x_at,0.3643437397829261,DDX17,DEAD (Asp-Glu-Ala-Asp) box helicase 17,DDX17
+1557444_at,0.3647206015939978,TREML3P,"triggering receptor expressed on myeloid cells-like 3, pseudogene",TREML3P
+240458_at,0.365110549849653,,,
+229389_at,0.36692567031737283,ATG16L2,autophagy related 16-like 2 (S. cerevisiae),ATG16L2
+37966_at,0.36714775764540036,PARVB,"parvin, beta",PARVB
+232068_s_at,0.3675450431068914,TLR4,toll-like receptor 4,TLR4
+206632_s_at,0.36846738971775966,APOBEC3B,"apolipoprotein B mRNA editing enzyme, catalytic polypeptide-like 3B",APOBEC3B
+210664_s_at,0.36853304249858815,TFPI,tissue factor pathway inhibitor (lipoprotein-associated coagulation inhibitor),TFPI
+210127_at,0.36919815768431374,RAB6B,"RAB6B, member RAS oncogene family",RAB6B
+223344_s_at,0.3697501185833907,MS4A7,"membrane-spanning 4-domains, subfamily A, member 7",MS4A7
+219386_s_at,0.3702421477121959,SLAMF8,SLAM family member 8,SLAMF8
+203058_s_at,0.37055151986870744,PAPSS2,3'-phosphoadenosine 5'-phosphosulfate synthase 2,PAPSS2
+203819_s_at,0.3720277965341205,IGF2BP3,insulin-like growth factor 2 mRNA binding protein 3,IGF2BP3
+236379_at,0.37233872212772456,,,
+224559_at,0.3725741085810592,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+209722_s_at,0.3735158032702482,SERPINB9,"serpin peptidase inhibitor, clade B (ovalbumin), member 9",SERPINB9
+243149_at,0.373806296386544,,,
+234852_at,0.373841806328029,TCRA /// TCRVA13 /// TRAV22 /// TRAV22,"Homo sapiens mRNA for T cell receptor alpha variable 22, partial cds, clone: SEB 209. /// Homo sapiens mRNA for T cell receptor alpha variable 22, partial cds, clone: SEB 110. /// T cell receptor alpha variable 22 ///",TCRA
+213397_x_at,0.3746040314800793,RNASE4,"ribonuclease, RNase A family, 4",RNASE4
+1555565_s_at,0.37667488048836356,TAPBP,TAP binding protein (tapasin),TAPBP
+208406_s_at,0.3771035657214378,GRAP2,GRB2-related adaptor protein 2,GRAP2
+211397_x_at,0.37716373944763315,KIR2DL2,"killer cell immunoglobulin-like receptor, two domains, long cytoplasmic tail, 2",KIR2DL2
+227462_at,0.37732370463498377,ERAP2,endoplasmic reticulum aminopeptidase 2,ERAP2
+201438_at,0.3776663382215975,COL6A3,"collagen, type VI, alpha 3",COL6A3
+241617_x_at,0.37841915352428046,,,
+214502_at,0.37854647673331127,HIST1H2BJ,"histone cluster 1, H2bj",HIST1H2BJ
+1554574_a_at,0.37875153111894044,CYB5R3,cytochrome b5 reductase 3,CYB5R3
+210843_s_at,0.3799713904347232,LOC101928198 /// MFAP3L,uncharacterized LOC101928198 /// microfibrillar-associated protein 3-like,LOC101928198
+242352_at,0.38012426378651487,NIPBL,Nipped-B homolog (Drosophila),NIPBL
+205119_s_at,0.38022136147830665,FPR1,formyl peptide receptor 1,FPR1
+206751_s_at,0.3802236159583307,PCYT1B,"phosphate cytidylyltransferase 1, choline, beta",PCYT1B
+228425_at,0.3802548858413919,PAX8-AS1,PAX8 antisense RNA 1,PAX8-AS1
+203088_at,0.38123366873229464,FBLN5,fibulin 5,FBLN5
+201163_s_at,0.38175937263773124,IGFBP7,insulin-like growth factor binding protein 7,IGFBP7
+57588_at,0.38179470763532347,SLC24A3,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 3",SLC24A3
+235547_at,0.3818567083878239,N4BP2L2,NEDD4 binding protein 2-like 2,N4BP2L2
+1553177_at,0.38229809610555165,SH2D1B,SH2 domain containing 1B,SH2D1B
+1559883_s_at,0.3827816732911902,SAMHD1,SAM domain and HD domain 1,SAMHD1
+212473_s_at,0.38306168134278507,MICAL2,"microtubule associated monooxygenase, calponin and LIM domain containing 2",MICAL2
+227062_at,0.38650993535811257,MIR612 /// NEAT1,microRNA 612 /// nuclear paraspeckle assembly transcript 1 (non-protein coding),MIR612
+232528_at,0.38700228415692395,,,
+229778_at,0.3871538836999361,SPX,spexin hormone,SPX
+222371_at,0.38736831165366886,,,
+232974_at,0.38764631651603093,,,
+236978_at,0.38798288302540374,,,
+241254_at,0.3888176328664034,,,
+244485_at,0.3889558213971727,HLA-DPB1,"major histocompatibility complex, class II, DP beta 1",HLA-DPB1
+213194_at,0.3896299528850626,ROBO1,"roundabout, axon guidance receptor, homolog 1 (Drosophila)",ROBO1
+1560199_x_at,0.390615217188952,,,
+237515_at,0.39264180027130274,TMEM56,transmembrane protein 56,TMEM56
+218610_s_at,0.393433645158581,CPPED1,calcineurin-like phosphoesterase domain containing 1,CPPED1
+226583_at,0.3934441198219083,C12orf76,chromosome 12 open reading frame 76,C12orf76
+242903_at,0.3947095422004746,IFNGR1,interferon gamma receptor 1,IFNGR1
+1556209_at,0.3949132475810168,CLEC2B,"C-type lectin domain family 2, member B",CLEC2B
+204864_s_at,0.39526947814757035,IL6ST,interleukin 6 signal transducer,IL6ST
+240600_at,0.39616750304604054,,,
+235811_at,0.3971802562058555,,,
+212183_at,0.3974346270270931,NUDT4 /// NUDT4P1,nudix (nucleoside diphosphate linked moiety X)-type motif 4 /// nudix (nucleoside diphosphate linked moiety X)-type motif 4 pseudogene 1,NUDT4
+200952_s_at,0.3978446445989009,CCND2,cyclin D2,CCND2
+204629_at,0.3982273103310569,PARVB,"parvin, beta",PARVB
+201647_s_at,0.3983954676903137,SCARB2,"scavenger receptor class B, member 2",SCARB2
+1553589_a_at,0.3994847970630808,PDZK1IP1,PDZK1 interacting protein 1,PDZK1IP1
+228487_s_at,0.3995713020336878,,,
+244061_at,0.3998996162299394,,,
+202203_s_at,0.40006257019142555,AMFR,"autocrine motility factor receptor, E3 ubiquitin protein ligase",AMFR
+202859_x_at,0.40008845850444946,CXCL8,chemokine (C-X-C motif) ligand 8,CXCL8
+227458_at,0.40010518678680784,CD274,CD274 molecule,CD274
+227038_at,0.40039471897739265,SGMS2,sphingomyelin synthase 2,SGMS2
+207094_at,0.40092895914957327,CXCR1,chemokine (C-X-C motif) receptor 1,CXCR1
+1555639_a_at,0.4010267817603286,RBM14,RNA binding motif protein 14,RBM14
+216261_at,0.40134601185636626,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+1552449_a_at,0.404592976233187,LOC653486 /// SCGB1C1,"secretoglobin, family 1C, member 1-like /// secretoglobin, family 1C, member 1",LOC653486
+236203_at,0.4050830898481815,HLA-DQA1 /// LOC100509457,"major histocompatibility complex, class II, DQ alpha 1 /// HLA class II histocompatibility antigen, DQ alpha 1 chain-like",HLA-DQA1
+236244_at,0.40531524568178273,,,
+1560263_at,0.40582489894973894,,,
+209728_at,0.40618176639467835,HLA-DRB4,"major histocompatibility complex, class II, DR beta 4",HLA-DRB4
+227556_at,0.40620517341741813,NME7,NME/NM23 family member 7,NME7
+1557987_at,0.40640021251809444,,,
+212224_at,0.406528571256567,ALDH1A1,"aldehyde dehydrogenase 1 family, member A1",ALDH1A1
+208304_at,0.4069785779206691,CCR3,chemokine (C-C motif) receptor 3,CCR3
+228245_s_at,0.40752630280962954,LOC100509445 /// LOC728715 /// OVOS /// OVOS2,uncharacterized LOC100509445 /// ovostatin homolog 2-like /// ovostatin /// ovostatin 2,LOC100509445
+210164_at,0.40757367820228113,GZMB,"granzyme B (granzyme 2, cytotoxic T-lymphocyte-associated serine esterase 1)",GZMB
+37965_at,0.4083726874893818,PARVB,"parvin, beta",PARVB
+214074_s_at,0.40920096640317216,CTTN,cortactin,CTTN
+228758_at,0.4110380719282448,BCL6,B-cell CLL/lymphoma 6,BCL6
+241928_at,0.41273576214675917,,,
+208179_x_at,0.41312685878413247,KIR2DL3,"killer cell immunoglobulin-like receptor, two domains, long cytoplasmic tail, 3",KIR2DL3
+227492_at,0.41387443079093333,OCLN,occludin,OCLN
+201539_s_at,0.41459379493556414,FHL1,four and a half LIM domains 1,FHL1
+232174_at,0.4146781023852555,AK025288,Homo sapiens clone 24838 mRNA sequence.,AK025288
+211687_x_at,0.4151991814791856,KIR3DL1,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 1",KIR3DL1
+232889_at,0.4156530738011105,,,
+238513_at,0.4188764738484423,PRRG4,proline rich Gla (G-carboxyglutamic acid) 4 (transmembrane),PRRG4
+236455_at,0.42081307294505266,,,
+233011_at,0.42201362072679116,ANXA1,annexin A1,ANXA1
+1553150_at,0.42436993104022336,KDM1B,lysine (K)-specific demethylase 1B,KDM1B
+243527_at,0.4248301755721493,,,
+213831_at,0.42508385269396565,HLA-DQA1 /// LOC100509457,"major histocompatibility complex, class II, DQ alpha 1 /// HLA class II histocompatibility antigen, DQ alpha 1 chain-like",HLA-DQA1
+205844_at,0.42552206050833435,VNN1,vanin 1,VNN1
+206100_at,0.42673728184426235,CPM,carboxypeptidase M,CPM
+202718_at,0.4274426572767015,IGFBP2,"insulin-like growth factor binding protein 2, 36kDa",IGFBP2
+223484_at,0.4286105788886799,C15orf48,chromosome 15 open reading frame 48,C15orf48
+203961_at,0.4315231908672042,NEBL,nebulette,NEBL
+228996_at,0.4321299315688558,RC3H1,ring finger and CCCH-type domains 1,RC3H1
+208782_at,0.4329025020433006,FSTL1,follistatin-like 1,FSTL1
+216253_s_at,0.4333995567258155,PARVB,"parvin, beta",PARVB
+1555745_a_at,0.4342697448980275,LYZ,lysozyme,LYZ
+204626_s_at,0.43461838672734954,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+241661_at,0.4350088853578294,JMJD1C,jumonji domain containing 1C,JMJD1C
+221092_at,0.43540840529535985,IKZF3,IKAROS family zinc finger 3 (Aiolos),IKZF3
+223204_at,0.43554187491492463,FAM198B,"family with sequence similarity 198, member B",FAM198B
+1569519_at,0.43609727914007235,LOC102724250 /// NBPF1 /// NBPF10 /// NBPF11 /// NBPF12 /// NBPF14 /// NBPF15 /// NBPF26 /// NBPF8 /// NBPF9,"neuroblastoma breakpoint family member 1-like /// neuroblastoma breakpoint family, member 1 /// neuroblastoma breakpoint family, member 10 /// neuroblastoma breakpoint family, member 11 /// neuroblastoma breakpoint family, member 12 /// neuroblastoma breakpoint family, member 14 /// neuroblastoma breakpoint family, member 15 /// neuroblastoma breakpoint family, member 26 /// neuroblastoma breakpoint family, member 8 /// neuroblastoma breakpoint family, member 9",LOC102724250
+206283_s_at,0.43643514179633314,TAL1,T-cell acute lymphocytic leukemia 1,TAL1
+205128_x_at,0.43647191833186544,PTGS1,prostaglandin-endoperoxide synthase 1 (prostaglandin G/H synthase and cyclooxygenase),PTGS1
+1555214_a_at,0.43684562610065536,CLEC7A,"C-type lectin domain family 7, member A",CLEC7A
+232333_at,0.43719786839537106,,,
+235281_x_at,0.4373459607253629,AHNAK,AHNAK nucleoprotein,AHNAK
+238320_at,0.4389208962659094,MIR612 /// NEAT1,microRNA 612 /// nuclear paraspeckle assembly transcript 1 (non-protein coding),MIR612
+210790_s_at,0.4403394167491097,SAR1A,"secretion associated, Ras related GTPase 1A",SAR1A
+238900_at,0.4406599609700603,HLA-DRB1 /// HLA-DRB3 /// HLA-DRB4 /// HLA-DRB5 /// LOC100996809,"major histocompatibility complex, class II, DR beta 1 /// major histocompatibility complex, class II, DR beta 3 /// major histocompatibility complex, class II, DR beta 4 /// major histocompatibility complex, class II, DR beta 5 /// HLA class II histocompatibility antigen, DRB1-10 beta chain-like",HLA-DRB1
+228618_at,0.4406811057336867,PEAR1,platelet endothelial aggregation receptor 1,PEAR1
+237442_at,0.44085704960202976,,,
+236419_at,0.44095051431648286,,,
+213757_at,0.44141203574270504,,,
+213979_s_at,0.4469783717150382,,,
+1569003_at,0.44786557156002954,VMP1,vacuole membrane protein 1,VMP1
+1556172_at,0.4480557810785981,,,
+207206_s_at,0.4480665194625031,ALOX12,arachidonate 12-lipoxygenase,ALOX12
+205960_at,0.4483548000855787,PDK4,"pyruvate dehydrogenase kinase, isozyme 4",PDK4
+202949_s_at,0.4490792768715248,FHL2,four and a half LIM domains 2,FHL2
+205547_s_at,0.4500446656966318,TAGLN,transgelin,TAGLN
+205127_at,0.45028067931123533,PTGS1,prostaglandin-endoperoxide synthase 1 (prostaglandin G/H synthase and cyclooxygenase),PTGS1
+204475_at,0.45037811564262425,MMP1,matrix metallopeptidase 1 (interstitial collagenase),MMP1
+229748_x_at,0.45260255040703523,LOC100233156 /// MAFIP /// TEKT4P2,tektin 4 pseudogene /// MAFF interacting protein (pseudogene) /// tektin 4 pseudogene 2,LOC100233156
+1564164_at,0.45401094190479263,DENND1B,DENN/MADD domain containing 1B,DENND1B
+208576_s_at,0.4542844129484877,HIST1H3B,"histone cluster 1, H3b",HIST1H3B
+242363_at,0.45438944235487366,DYNC1I2,"dynein, cytoplasmic 1, intermediate chain 2",DYNC1I2
+211430_s_at,0.4548539236941024,IGHG1 /// IGHG2 /// IGHM /// IGHV4-31 /// MIR8071-1 /// MIR8071-2,immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant gamma 2 (G2m marker) /// immunoglobulin heavy constant mu /// immunoglobulin heavy variable 4-31 /// microRNA 8071-1 /// microRNA 8071-2,IGHG1
+220302_at,0.45558087387204044,MAK,male germ cell-associated kinase,MAK
+211555_s_at,0.45578068728063764,GUCY1B3,"guanylate cyclase 1, soluble, beta 3",GUCY1B3
+204787_at,0.4565479389728982,VSIG4,V-set and immunoglobulin domain containing 4,VSIG4
+238013_at,0.45727797461135866,PLEKHA2,"pleckstrin homology domain containing, family A (phosphoinositide binding specific) member 2",PLEKHA2
+228795_at,0.4576604095513162,PRKCB,"protein kinase C, beta",PRKCB
+221491_x_at,0.4578997874689719,HLA-DQB1 /// HLA-DRB1 /// HLA-DRB3 /// HLA-DRB4 /// HLA-DRB5 /// HLA-DRB6 /// LOC100996809 /// LOC101060835,"major histocompatibility complex, class II, DQ beta 1 /// major histocompatibility complex, class II, DR beta 1 /// major histocompatibility complex, class II, DR beta 3 /// major histocompatibility complex, class II, DR beta 4 /// major histocompatibility complex, class II, DR beta 5 /// major histocompatibility complex, class II, DR beta 6 (pseudogene) /// HLA class II histocompatibility antigen, DRB1-10 beta chain-like /// HLA class II histocompatibility antigen, DQ beta 1 chain-like",HLA-DQB1
+1553158_at,0.45826197814724173,CEP19,centrosomal protein 19kDa,CEP19
+238536_at,0.4597295210783999,,,
+AFFX-r2-Bs-thr-3_s_at,0.4625188140691676,,,
+233573_s_at,0.46315482736887603,WDR6,WD repeat domain 6,WDR6
+228195_at,0.4633578542963997,C2orf88,chromosome 2 open reading frame 88,C2orf88
+209290_s_at,0.4634846097627043,NFIB,nuclear factor I/B,NFIB
+210484_s_at,0.4634853010733802,LOC254896 /// TNFRSF10C,"uncharacterized LOC254896 /// tumor necrosis factor receptor superfamily, member 10c, decoy without an intracellular domain",LOC254896
+231259_s_at,0.46393548101201343,CCND2,cyclin D2,CCND2
+206148_at,0.4642862221566275,IL3RA,"interleukin 3 receptor, alpha (low affinity)",IL3RA
+215831_at,0.46773215970730153,,,
+213986_s_at,0.4679416476113198,TMEM259,transmembrane protein 259,TMEM259
+234398_at,0.4688005959014837,TCR-alpha /// TRAV24 /// TRAV24,SubName: Full=cDNA FLJ59026; /// T cell receptor alpha variable 24 ///,TCR-alpha
+232553_at,0.46952041886200624,PCYT1B,"phosphate cytidylyltransferase 1, choline, beta",PCYT1B
+225188_at,0.47042082397675444,RAPH1,Ras association (RalGDS/AF-6) and pleckstrin homology domains 1,RAPH1
+214073_at,0.47100021683915166,CTTN,cortactin,CTTN
+209094_at,0.4738032808187028,DDAH1,dimethylarginine dimethylaminohydrolase 1,DDAH1
+226064_s_at,0.47418430980854676,DGAT2,diacylglycerol O-acyltransferase 2,DGAT2
+240061_at,0.4745710937003551,,,
+235412_at,0.4747390332538597,ARHGEF7,Rho guanine nucleotide exchange factor (GEF) 7,ARHGEF7
+235138_at,0.47557403215205346,,,
+208501_at,0.4761543809209697,GFI1B,growth factor independent 1B transcription repressor,GFI1B
+228791_at,0.47621679450119025,ARPIN,actin-related protein 2/3 complex inhibitor,ARPIN
+1552552_s_at,0.47694945271061207,CLEC4C,"C-type lectin domain family 4, member C",CLEC4C
+1553575_at,0.47761506039201734,ND6,"NADH dehydrogenase, subunit 6 (complex I)",ND6
+228950_s_at,0.47872267671530583,WLS,wntless Wnt ligand secretion mediator,WLS
+1554503_a_at,0.479870721329206,OSCAR,"osteoclast associated, immunoglobulin-like receptor",OSCAR
+1565525_a_at,0.48205458826477376,TCP11L2,"t-complex 11, testis-specific-like 2",TCP11L2
+AFFX-ThrX-M_at,0.4821057968420254,,,
+206214_at,0.4823755390312135,PLA2G7,"phospholipase A2, group VII (platelet-activating factor acetylhydrolase, plasma)",PLA2G7
+212651_at,0.4824221597180334,RHOBTB1,Rho-related BTB domain containing 1,RHOBTB1
+206049_at,0.48251921758999294,SELP,"selectin P (granule membrane protein 140kDa, antigen CD62)",SELP
+242467_at,0.4825939053995867,,,
+235030_at,0.4843145327141675,NXPE3,"neurexophilin and PC-esterase domain family, member 3",NXPE3
+243170_at,0.4845766742380675,AC092620.2,,AC092620.2
+242268_at,0.48470946729823317,CELF2,"CUGBP, Elav-like family member 2",CELF2
+235693_at,0.48573203108824825,,,
+207414_s_at,0.48887056684607355,LOC100507472 /// PCSK6,uncharacterized LOC100507472 /// proprotein convertase subtilisin/kexin type 6,LOC100507472
+207872_s_at,0.48890047435535605,LILRA1,"leukocyte immunoglobulin-like receptor, subfamily A (with TM domain), member 1",LILRA1
+AFFX-PheX-5_at,0.4894893269453289,,,
+226558_at,0.4898671386261151,LOC389834 /// MAFIP /// TEKT4P2,ankyrin repeat domain 57 pseudogene /// MAFF interacting protein (pseudogene) /// tektin 4 pseudogene 2,LOC389834
+214977_at,0.4899876573413213,,,
+212797_at,0.4905019363006511,SORT1,sortilin 1,SORT1
+210912_x_at,0.4908307952498674,GSTM4,glutathione S-transferase mu 4,GSTM4
+235167_at,0.4918232947623417,LOC100190986,uncharacterized LOC100190986,LOC100190986
+205159_at,0.4919808568398162,CSF2RB,"colony stimulating factor 2 receptor, beta, low-affinity (granulocyte-macrophage)",CSF2RB
+222816_s_at,0.4927682579803317,ZCCHC2,"zinc finger, CCHC domain containing 2",ZCCHC2
+206743_s_at,0.4929666568448324,ASGR1,asialoglycoprotein receptor 1,ASGR1
+214505_s_at,0.4945613047234711,FHL1,four and a half LIM domains 1,FHL1
+201367_s_at,0.49465420483040334,ZFP36L2,ZFP36 ring finger protein-like 2,ZFP36L2
+220945_x_at,0.4950487410203775,MANSC1,MANSC domain containing 1,MANSC1
+236769_at,0.4952851915910187,LOC158402,uncharacterized LOC158402,LOC158402
+209301_at,0.4957349216092992,CA2,carbonic anhydrase II,CA2
+1552696_at,0.4958567626236701,NIPA1,non imprinted in Prader-Willi/Angelman syndrome 1,NIPA1
+215392_at,0.4963525822646246,,,
+229483_at,0.49793492383084825,,,
+1557240_a_at,0.49829016760225137,,,
+1555878_at,0.4994802705731558,RPS24,ribosomal protein S24,RPS24
+AFFX-ThrX-5_at,0.49968800839172667,,,
+242288_s_at,0.499798539023996,EMILIN2,elastin microfibril interfacer 2,EMILIN2
+210432_s_at,0.5003711550323643,SCN3A,"sodium channel, voltage-gated, type III, alpha subunit",SCN3A
+234440_at,0.5008180998194113,TRDV3,T cell receptor delta variable 3,TRDV3
+221210_s_at,0.5022182758523714,NPL,N-acetylneuraminate pyruvate lyase (dihydrodipicolinate synthase),NPL
+212575_at,0.5022954099341554,TMEM259,transmembrane protein 259,TMEM259
+217097_s_at,0.5025548617517646,PHTF2,putative homeodomain transcription factor 2,PHTF2
+212187_x_at,0.5028220345224206,PTGDS,prostaglandin D2 synthase 21kDa (brain),PTGDS
+238408_at,0.5032634726359527,,,
+AFFX-LysX-5_at,0.5037094255297592,,,
+201095_at,0.5042843550040456,DAP,death-associated protein,DAP
+205118_at,0.5054855949882946,FPR1,formyl peptide receptor 1,FPR1
+223631_s_at,0.5056962333969229,C19orf33,chromosome 19 open reading frame 33,C19orf33
+205308_at,0.5061914517094661,ZC2HC1A,"zinc finger, C2HC-type containing 1A",ZC2HC1A
+230942_at,0.5068568087100442,CMTM5,CKLF-like MARVEL transmembrane domain containing 5,CMTM5
+209906_at,0.5072913559147225,C3AR1,complement component 3a receptor 1,C3AR1
+232882_at,0.508203592388223,,,
+227461_at,0.508804476310479,STON2,stonin 2,STON2
+238293_at,0.5090731161473502,,,
+1556783_a_at,0.5147936800976659,,,
+210429_at,0.51557910324771,RHD,"Rh blood group, D antigen",RHD
+208022_s_at,0.5164173986897609,CDC14B,cell division cycle 14B,CDC14B
+219983_at,0.5166983847538356,HRASLS,HRAS-like suppressor,HRASLS
+239131_at,0.5175501453712659,,,
+226322_at,0.5206317450959187,TMTC1,transmembrane and tetratricopeptide repeat containing 1,TMTC1
+232028_at,0.521054919511391,ZNF678,zinc finger protein 678,ZNF678
+242693_at,0.5218436510696962,,,
+AFFX-r2-Bs-lys-M_at,0.5222609003919493,,,
+202436_s_at,0.5235146513490637,CYP1B1,"cytochrome P450, family 1, subfamily B, polypeptide 1",CYP1B1
+227803_at,0.5243620231964878,ENPP5,ectonucleotide pyrophosphatase/phosphodiesterase 5 (putative),ENPP5
+206655_s_at,0.5249358647217164,GP1BB /// SEPT5 /// SEPT5-GP1BB,"glycoprotein Ib (platelet), beta polypeptide /// septin 5 /// SEPT5-GP1BB readthrough",GP1BB
+214388_at,0.5274946206669785,,,
+AFFX-PheX-M_at,0.5280462043040502,,,
+211413_s_at,0.5280592543974878,PADI4,"peptidyl arginine deiminase, type IV",PADI4
+1561166_a_at,0.5280738404342822,,,
+224918_x_at,0.5288109629115774,MGST1,microsomal glutathione S-transferase 1,MGST1
+215813_s_at,0.5310907697153797,PTGS1,prostaglandin-endoperoxide synthase 1 (prostaglandin G/H synthase and cyclooxygenase),PTGS1
+206366_x_at,0.5312862589901415,XCL1,chemokine (C motif) ligand 1,XCL1
+235798_at,0.5329071682672204,TMEM170B,transmembrane protein 170B,TMEM170B
+206025_s_at,0.5334723038715036,TNFAIP6,"tumor necrosis factor, alpha-induced protein 6",TNFAIP6
+232304_at,0.5335676469082062,AK026714 /// PELI1,"Homo sapiens cDNA: FLJ23061 fis, clone LNG04647. /// pellino E3 ubiquitin protein ligase 1",AK026714
+213817_at,0.5337939457104804,IRAK3,interleukin-1 receptor-associated kinase 3,IRAK3
+1554152_a_at,0.5341947642301003,OGDH,oxoglutarate (alpha-ketoglutarate) dehydrogenase (lipoamide),OGDH
+207686_s_at,0.5360233593818494,CASP8,"caspase 8, apoptosis-related cysteine peptidase",CASP8
+227697_at,0.5365326279813788,SOCS3,suppressor of cytokine signaling 3,SOCS3
+218656_s_at,0.5377904796876108,LHFP,lipoma HMGIC fusion partner,LHFP
+207313_x_at,0.5380387930520811,KIR3DL1 /// KIR3DL2,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 1 /// killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 2",KIR3DL1
+244425_at,0.5383888000837543,,,
+215838_at,0.5390508129928632,LILRA5,"leukocyte immunoglobulin-like receptor, subfamily A (with TM domain), member 5",LILRA5
+239757_at,0.5422054106028236,ZFAND6,"zinc finger, AN1-type domain 6",ZFAND6
+1562836_at,0.5425097250722807,DDX6,DEAD (Asp-Glu-Ala-Asp) box helicase 6,DDX6
+206157_at,0.5426338214952882,PTX3,"pentraxin 3, long",PTX3
+203323_at,0.5431679040945552,CAV2,caveolin 2,CAV2
+229026_at,0.5439188672547525,,,
+241844_x_at,0.5440264227424645,TMEM156,transmembrane protein 156,TMEM156
+217889_s_at,0.5441784744218056,CYBRD1,cytochrome b reductase 1,CYBRD1
+217452_s_at,0.5448837223522709,B3GALT2,"UDP-Gal:betaGlcNAc beta 1,3-galactosyltransferase, polypeptide 2",B3GALT2
+1565162_s_at,0.5450607376992171,MGST1,microsomal glutathione S-transferase 1,MGST1
+1558371_a_at,0.5450723277799426,ERICH1,glutamate-rich 1,ERICH1
+206877_at,0.5455218208476121,MXD1,MAX dimerization protein 1,MXD1
+216907_x_at,0.5461023597789275,KIR3DL1 /// KIR3DL2,"killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 1 /// killer cell immunoglobulin-like receptor, three domains, long cytoplasmic tail, 2",KIR3DL1
+1552554_a_at,0.546303305350992,NLRC4,"NLR family, CARD domain containing 4",NLRC4
+209911_x_at,0.5466776473862416,HIST1H2BD,"histone cluster 1, H2bd",HIST1H2BD
+225285_at,0.5467478113280181,BCAT1,"branched chain amino-acid transaminase 1, cytosolic",BCAT1
+241955_at,0.5492825799369176,HECTD1,HECT domain containing E3 ubiquitin protein ligase 1,HECTD1
+1556173_a_at,0.5496164766641669,,,
+236313_at,0.5497022527273687,CDKN2B,"cyclin-dependent kinase inhibitor 2B (p15, inhibits CDK4)",CDKN2B
+243928_s_at,0.5501169507074831,ABCC4,"ATP-binding cassette, sub-family C (CFTR/MRP), member 4",ABCC4
+218164_at,0.5505045368931266,SPATA20,spermatogenesis associated 20,SPATA20
+215043_s_at,0.5510238603458989,GUSBP3 /// SMA4 /// SMA5,"glucuronidase, beta pseudogene 3 /// glucuronidase, beta pseudogene /// glucuronidase, beta pseudogene",GUSBP3
+221342_at,0.5516319829787498,C6orf25,chromosome 6 open reading frame 25,C6orf25
+1553723_at,0.552349718567113,GPR97,G protein-coupled receptor 97,GPR97
+205220_at,0.5527302956040074,HCAR3,hydroxycarboxylic acid receptor 3,HCAR3
+236229_at,0.5530032562254602,,,
+203815_at,0.5534099654985521,GSTT1,glutathione S-transferase theta 1,GSTT1
+238669_at,0.5535973431116663,PTGS1,prostaglandin-endoperoxide synthase 1 (prostaglandin G/H synthase and cyclooxygenase),PTGS1
+223551_at,0.5536604802099069,PKIB,"protein kinase (cAMP-dependent, catalytic) inhibitor beta",PKIB
+233217_at,0.5537918483419022,CTC-510F12.4,,CTC-510F12.4
+227330_x_at,0.5539345984448475,LOC100233156 /// MAFIP /// TEKT4P2,tektin 4 pseudogene /// MAFF interacting protein (pseudogene) /// tektin 4 pseudogene 2,LOC100233156
+204860_s_at,0.5545817099625244,NAIP,"NLR family, apoptosis inhibitory protein",NAIP
+221556_at,0.5546843819023687,CDC14B,cell division cycle 14B,CDC14B
+204625_s_at,0.5547691568811451,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+243233_at,0.5549457809033869,,,
+232720_at,0.5551909532803442,LINGO2,leucine rich repeat and Ig domain containing 2,LINGO2
+205573_s_at,0.5562377355880207,SNX7,sorting nexin 7,SNX7
+204351_at,0.5565109826726022,S100P,S100 calcium binding protein P,S100P
+202729_s_at,0.5574083587211405,LTBP1,latent transforming growth factor beta binding protein 1,LTBP1
+202619_s_at,0.5577108786207368,PLOD2,"procollagen-lysine, 2-oxoglutarate 5-dioxygenase 2",PLOD2
+234897_s_at,0.5578187920660294,LY6G6D /// LY6G6F,"lymphocyte antigen 6 complex, locus G6D /// lymphocyte antigen 6 complex, locus G6F",LY6G6D
+AFFX-r2-Bs-thr-M_s_at,0.5585110977942666,,,
+216191_s_at,0.5586287820097148,TRDV3,T cell receptor delta variable 3,TRDV3
+209791_at,0.5586511749802517,PADI2,"peptidyl arginine deiminase, type II",PADI2
+206222_at,0.5587860989086085,TNFRSF10C,"tumor necrosis factor receptor superfamily, member 10c, decoy without an intracellular domain",TNFRSF10C
+224327_s_at,0.5593970651922872,DGAT2,diacylglycerol O-acyltransferase 2,DGAT2
+231199_at,0.5601634630936836,RP11-271C24.3,,RP11-271C24.3
+225973_at,0.5601675189585995,TAP2,"transporter 2, ATP-binding cassette, sub-family B (MDR/TAP)",TAP2
+202728_s_at,0.5603557108909891,LTBP1,latent transforming growth factor beta binding protein 1,LTBP1
+1558549_s_at,0.561529986116378,VNN1,vanin 1,VNN1
+242714_at,0.5618013014422312,LOC101928429,uncharacterized LOC101928429,LOC101928429
+228176_at,0.5619964534127259,S1PR3,sphingosine-1-phosphate receptor 3,S1PR3
+1556545_at,0.5627943476891154,,,
+227341_at,0.5637301218653448,BEND7,BEN domain containing 7,BEND7
+229740_at,0.5641691761355134,SMIM5,small integral membrane protein 5,SMIM5
+215240_at,0.5643421997321633,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+237597_at,0.5645046757169755,,,
+205249_at,0.5646386727565605,EGR2,early growth response 2,EGR2
+212148_at,0.5654179712873462,PBX1,pre-B-cell leukemia homeobox 1,PBX1
+207156_at,0.5656468986829438,HIST1H2AG /// HIST1H2AH /// HIST1H2AI /// HIST1H2AK /// HIST1H2AL /// HIST1H2AM,"histone cluster 1, H2ag /// histone cluster 1, H2ah /// histone cluster 1, H2ai /// histone cluster 1, H2ak /// histone cluster 1, H2al /// histone cluster 1, H2am",HIST1H2AG
+AFFX-r2-Bs-thr-5_s_at,0.5656958513532749,,,
+214012_at,0.5662489103012122,ERAP1,endoplasmic reticulum aminopeptidase 1,ERAP1
+230673_at,0.5681852869354956,PKHD1L1,polycystic kidney and hepatic disease 1 (autosomal recessive)-like 1,PKHD1L1
+209395_at,0.5682719923185818,CHI3L1,chitinase 3-like 1 (cartilage glycoprotein-39),CHI3L1
+202007_at,0.5683255123827528,NID1,nidogen 1,NID1
+226184_at,0.568663479780005,FMNL2,formin-like 2,FMNL2
+243819_at,0.5689093541098599,,,
+221211_s_at,0.5700945903075879,MAP3K7CL,MAP3K7 C-terminal like,MAP3K7CL
+201280_s_at,0.5705691295175649,DAB2 /// LOC101926921,"Dab, mitogen-responsive phosphoprotein, homolog 2 (Drosophila) /// uncharacterized LOC101926921",DAB2
+1558438_a_at,0.5707199775718278,IGH /// IGHE /// IGHE /// IGHE,immunoglobulin heavy locus /// RecName: Full=Ig epsilon chain C region; /// immunoglobulin heavy constant epsilon ///,IGH
+210220_at,0.5709021334848019,FZD2,frizzled class receptor 2,FZD2
+81737_at,0.5709910491636607,LOC100505915,uncharacterized LOC100505915,LOC100505915
+219890_at,0.571387973492118,CLEC5A,"C-type lectin domain family 5, member A",CLEC5A
+213506_at,0.5714044153220402,F2RL1,coagulation factor II (thrombin) receptor-like 1,F2RL1
+214336_s_at,0.5718144373372557,COPA,"coatomer protein complex, subunit alpha",COPA
+235852_at,0.5719549119540798,STON2,stonin 2,STON2
+205174_s_at,0.5722595882964229,QPCT,glutaminyl-peptide cyclotransferase,QPCT
+227260_at,0.5724247584363142,,,
+204149_s_at,0.5725985708064705,GSTM4,glutathione S-transferase mu 4,GSTM4
+203940_s_at,0.5733195923929273,VASH1,vasohibin 1,VASH1
+210298_x_at,0.5735891655469703,FHL1,four and a half LIM domains 1,FHL1
+207384_at,0.5758840823278473,PGLYRP1,peptidoglycan recognition protein 1,PGLYRP1
+204861_s_at,0.5770520453295636,NAIP,"NLR family, apoptosis inhibitory protein",NAIP
+AFFX-HUMRGE/M10098_5_at,0.5772883364966245,,,
+212843_at,0.5778906819288662,NCAM1,neural cell adhesion molecule 1,NCAM1
+231108_at,0.5796103482619874,FUS,FUS RNA binding protein,FUS
+206272_at,0.580500876238225,RAB4A /// SPHAR,"RAB4A, member RAS oncogene family /// S-phase response (cyclin related)",RAB4A
+206110_at,0.5805762190689336,HIST1H3A /// HIST1H3B /// HIST1H3C /// HIST1H3D /// HIST1H3E /// HIST1H3F /// HIST1H3G /// HIST1H3H /// HIST1H3I /// HIST1H3J,"histone cluster 1, H3a /// histone cluster 1, H3b /// histone cluster 1, H3c /// histone cluster 1, H3d /// histone cluster 1, H3e /// histone cluster 1, H3f /// histone cluster 1, H3g /// histone cluster 1, H3h /// histone cluster 1, H3i /// histone cluster 1, H3j",HIST1H3A
+214085_x_at,0.5821125389225065,GLIPR1,GLI pathogenesis-related 1,GLIPR1
+205655_at,0.5866933911159858,MDM4,"MDM4, p53 regulator",MDM4
+226817_at,0.5869235445423548,DSC2,desmocollin 2,DSC2
+1555819_s_at,0.5880015613366105,SAMD14,sterile alpha motif domain containing 14,SAMD14
+214452_at,0.5884882890789401,BCAT1,"branched chain amino-acid transaminase 1, cytosolic",BCAT1
+209839_at,0.5887363713277067,DNM3,dynamin 3,DNM3
+225354_s_at,0.5888126726549751,SH3BGRL2,SH3 domain binding glutamate-rich protein like 2,SH3BGRL2
+215175_at,0.5890343033550343,PCNX,pecanex homolog (Drosophila),PCNX
+211571_s_at,0.5897442054111222,VCAN,versican,VCAN
+201059_at,0.5906718200124986,CTTN,cortactin,CTTN
+215191_at,0.5916232181496571,,,
+240050_s_at,0.5920001101621755,PPM1K,"protein phosphatase, Mg2+/Mn2+ dependent, 1K",PPM1K
+AFFX-ThrX-3_at,0.5922649351067937,,,
+215388_s_at,0.5930655854764507,CFH /// CFHR1,complement factor H /// complement factor H-related 1,CFH
+205067_at,0.5943944976268518,IL1B,"interleukin 1, beta",IL1B
+211734_s_at,0.5946949528161882,FCER1A,"Fc fragment of IgE, high affinity I, receptor for; alpha polypeptide",FCER1A
+238774_at,0.5954336256394838,,,
+232490_s_at,0.5958724742613278,PRUNE,prune exopolyphosphatase,PRUNE
+241133_at,0.5960934287571954,TRBV27,T cell receptor beta variable 27,TRBV27
+209750_at,0.597141337521491,NR1D2,"nuclear receptor subfamily 1, group D, member 2",NR1D2
+209727_at,0.5971812671229637,GM2A,GM2 ganglioside activator,GM2A
+228846_at,0.5974078041601572,MXD1,MAX dimerization protein 1,MXD1
+AFFX-r2-Bs-dap-3_at,0.5989267095312291,,,
+229694_at,0.5998607118398456,WDR11,WD repeat domain 11,WDR11
+1552622_s_at,0.6019450444896046,LOC441259 /// POLR2J /// POLR2J2 /// POLR2J3 /// UPK3BL,"postmeiotic segregation increased 2 pseudogene /// polymerase (RNA) II (DNA directed) polypeptide J, 13.3kDa /// polymerase (RNA) II (DNA directed) polypeptide J2 /// polymerase (RNA) II (DNA directed) polypeptide J3 /// uroplakin 3B-like",LOC441259
+242094_at,0.6024751040957345,,,
+AFFX-r2-Bs-phe-M_at,0.6046591058641149,,,
+226837_at,0.6049881384977684,SPRED1,"sprouty-related, EVH1 domain containing 1",SPRED1
+231597_x_at,0.6068177047733343,,,
+201109_s_at,0.6081218015590955,THBS1,thrombospondin 1,THBS1
+214455_at,0.6092017322560342,HIST1H2BC /// HIST1H2BE /// HIST1H2BF /// HIST1H2BG /// HIST1H2BI,"histone cluster 1, H2bc /// histone cluster 1, H2be /// histone cluster 1, H2bf /// histone cluster 1, H2bg /// histone cluster 1, H2bi",HIST1H2BC
+210145_at,0.6095361491083214,PLA2G4A,"phospholipase A2, group IVA (cytosolic, calcium-dependent)",PLA2G4A
+204748_at,0.6103961661513195,PTGS2,prostaglandin-endoperoxide synthase 2 (prostaglandin G/H synthase and cyclooxygenase),PTGS2
+208050_s_at,0.6103993653737795,CASP2,"caspase 2, apoptosis-related cysteine peptidase",CASP2
+243999_at,0.6114688677216636,SLFN5,schlafen family member 5,SLFN5
+204628_s_at,0.6118673596045032,ITGB3,"integrin, beta 3 (platelet glycoprotein IIIa, antigen CD61)",ITGB3
+242121_at,0.6123937485430354,,,
+243198_at,0.6145731486638814,TEX9,testis expressed 9,TEX9
+212105_s_at,0.6151930053814113,DHX9,DEAH (Asp-Glu-Ala-His) box helicase 9,DHX9
+223276_at,0.6169553383088718,SMIM3,small integral membrane protein 3,SMIM3
+239285_at,0.6184960094339379,,,
+239751_at,0.6186296623038917,AC016831.7,,AC016831.7
+33646_g_at,0.6199225376667572,GM2A,GM2 ganglioside activator,GM2A
+242961_x_at,0.6221214447419219,DDX58,DEAD (Asp-Glu-Ala-Asp) box polypeptide 58,DDX58
+226802_s_at,0.6224098642488893,BMS1P20,BMS1 pseudogene 20,BMS1P20
+223578_x_at,0.6226274856058652,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+215784_at,0.6227354247870435,CD1E,CD1e molecule,CD1E
+229002_at,0.6232530943613838,FAM69B,"family with sequence similarity 69, member B",FAM69B
+219872_at,0.6237635281900088,FAM198B,"family with sequence similarity 198, member B",FAM198B
+235060_at,0.6255139098727459,LOC100190986,uncharacterized LOC100190986,LOC100190986
+235993_at,0.626414331589419,PSMF1,"proteasome (prosome, macropain) inhibitor subunit 1 (PI31)",PSMF1
+228285_at,0.6267605835880719,TDRD9,tudor domain containing 9,TDRD9
+236778_at,0.6281276092715408,,,
+227703_s_at,0.628497461001292,SYTL4,synaptotagmin-like 4,SYTL4
+209456_s_at,0.6288928074412926,FBXW11,F-box and WD repeat domain containing 11,FBXW11
+232232_s_at,0.6294401873438878,SLC22A16,"solute carrier family 22 (organic cation/carnitine transporter), member 16",SLC22A16
+219955_at,0.6310241693430335,L1TD1,LINE-1 type transposase domain containing 1,L1TD1
+231181_at,0.6341509990726047,,,
+230903_s_at,0.6353948469863753,TDRP,testis development related protein,TDRP
+229249_at,0.6355828813310427,,,
+227798_at,0.6364012140682207,SMAD1,SMAD family member 1,SMAD1
+1556842_at,0.6367120714425059,LOC286087,uncharacterized LOC286087,LOC286087
+206765_at,0.6380675416360061,KCNJ2,"potassium inwardly-rectifying channel, subfamily J, member 2",KCNJ2
+221621_at,0.6387837268096875,MIR6516 /// SCARNA16 /// SNHG20,microRNA 6516 /// small Cajal body-specific RNA 16 /// small nucleolar RNA host gene 20 (non-protein coding),MIR6516
+243658_at,0.639055284959564,,,
+238341_at,0.6393666651651337,,,
+1554411_at,0.6399063037399193,CTNNB1,"catenin (cadherin-associated protein), beta 1, 88kDa",CTNNB1
+1565811_at,0.6408326043385185,,,
+201693_s_at,0.6408615099817733,EGR1,early growth response 1,EGR1
+1559425_at,0.6416160645760475,,,
+207554_x_at,0.642884500736571,TBXA2R,thromboxane A2 receptor,TBXA2R
+210493_s_at,0.644379229061008,LOC101928198 /// MFAP3L,uncharacterized LOC101928198 /// microfibrillar-associated protein 3-like,LOC101928198
+206026_s_at,0.6462627984874616,TNFAIP6,"tumor necrosis factor, alpha-induced protein 6",TNFAIP6
+219607_s_at,0.6464605063626705,MS4A4A,"membrane-spanning 4-domains, subfamily A, member 4A",MS4A4A
+209535_s_at,0.6482449622198384,,,
+238619_at,0.6489111140306827,RP11-138A9.1,,RP11-138A9.1
+213924_at,0.6507995145128957,GNAL,"guanine nucleotide binding protein (G protein), alpha activating activity polypeptide, olfactory type",GNAL
+241860_at,0.6508168947565782,,,
+203962_s_at,0.6509675267567397,NEBL,nebulette,NEBL
+AFFX-DapX-3_at,0.6544524804451145,,,
+243768_at,0.6562687717608393,,,
+203574_at,0.6564008322997978,NFIL3,"nuclear factor, interleukin 3 regulated",NFIL3
+241610_x_at,0.6577321787428567,,,
+1552398_a_at,0.6579523148774187,CLEC12A,"C-type lectin domain family 12, member A",CLEC12A
+239624_at,0.6585500219558859,LOC102724689,uncharacterized LOC102724689,LOC102724689
+201617_x_at,0.6590942361384269,CALD1,caldesmon 1,CALD1
+203691_at,0.6599276993418878,PI3,"peptidase inhibitor 3, skin-derived",PI3
+236193_at,0.6611103689980916,HIST1H2BC,"histone cluster 1, H2bc",HIST1H2BC
+228582_x_at,0.6614229197795274,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+210757_x_at,0.6615436775537047,DAB2 /// LOC101926921,"Dab, mitogen-responsive phosphoprotein, homolog 2 (Drosophila) /// uncharacterized LOC101926921",DAB2
+205568_at,0.6615963890195833,AQP9,aquaporin 9,AQP9
+AFFX-HUMRGE/M10098_3_at,0.6648524917354959,,,
+227301_at,0.6650526111948312,CCT6P1 /// CCT6P3,"chaperonin containing TCP1, subunit 6 (zeta) pseudogene 1 /// chaperonin containing TCP1, subunit 6 (zeta) pseudogene 3",CCT6P1
+205442_at,0.6653276839098664,LOC101928198 /// MFAP3L,uncharacterized LOC101928198 /// microfibrillar-associated protein 3-like,LOC101928198
+1557446_x_at,0.6656741058923642,TREML3P,"triggering receptor expressed on myeloid cells-like 3, pseudogene",TREML3P
+1558048_x_at,0.6668519102875664,,,
+220094_s_at,0.6669857546559527,MCUR1,mitochondrial calcium uniporter regulator 1,MCUR1
+235860_at,0.668754156107768,,,
+1555594_a_at,0.6737065896335963,MBNL1,muscleblind-like splicing regulator 1,MBNL1
+210904_s_at,0.6756557069734782,IL13RA1,"interleukin 13 receptor, alpha 1",IL13RA1
+229067_at,0.6756725222817017,,,
+223674_s_at,0.6771918755313097,CDC42SE1,CDC42 small effector 1,CDC42SE1
+AFFX-DapX-5_at,0.6772455022256589,,,
+241616_at,0.6779387595682587,,,
+209170_s_at,0.6780986791142213,GPM6B,glycoprotein M6B,GPM6B
+AFFX-r2-Bs-dap-5_at,0.6802187915608926,,,
+208203_x_at,0.6804373118055592,KIR2DS5,"killer cell immunoglobulin-like receptor, two domains, short cytoplasmic tail, 5",KIR2DS5
+1555643_s_at,0.6812461520873194,LILRA5,"leukocyte immunoglobulin-like receptor, subfamily A (with TM domain), member 5",LILRA5
+208524_at,0.6817417194859802,GPR15,G protein-coupled receptor 15,GPR15
+239331_at,0.6822179854600223,,,
+209396_s_at,0.6829397350836148,CHI3L1,chitinase 3-like 1 (cartilage glycoprotein-39),CHI3L1
+AFFX-r2-Bs-lys-5_at,0.6836157826057616,,,
+227889_at,0.6845526365702448,LPCAT2,lysophosphatidylcholine acyltransferase 2,LPCAT2
+236931_at,0.6847228064092138,,,
+205016_at,0.6856147342792706,TGFA,"transforming growth factor, alpha",TGFA
+231828_at,0.6869733017178702,PSMD5-AS1,PSMD5 antisense RNA 1 (head to head),PSMD5-AS1
+216901_s_at,0.6873836409074222,IKZF1,IKAROS family zinc finger 1 (Ikaros),IKZF1
+1552670_a_at,0.6881093225045077,PPP1R3B,"protein phosphatase 1, regulatory subunit 3B",PPP1R3B
+208546_x_at,0.6883090583530105,HIST1H2BH,"histone cluster 1, H2bh",HIST1H2BH
+206682_at,0.6894107015898501,CLEC10A,"C-type lectin domain family 10, member A",CLEC10A
+220785_at,0.6894252216611199,UTS2,urotensin 2,UTS2
+236495_at,0.6894950611625675,,,
+231721_at,0.6896226598470755,JAM3,junctional adhesion molecule 3,JAM3
+209160_at,0.6896309653952695,AKR1C3,"aldo-keto reductase family 1, member C3",AKR1C3
+211506_s_at,0.6905503389270478,CXCL8,chemokine (C-X-C motif) ligand 8,CXCL8
+235102_x_at,0.6907302372910555,SNORD3A /// SNORD3B-1 /// SNORD3B-2 /// SNORD3C /// SNORD3D,"small nucleolar RNA, C/D box 3A /// small nucleolar RNA, C/D box 3B-1 /// small nucleolar RNA, C/D box 3B-2 /// small nucleolar RNA, C/D box 3C /// small nucleolar RNA, C/D box 3D",SNORD3A
+219403_s_at,0.691185549024876,HPSE,heparanase,HPSE
+228518_at,0.6911950238661134,IGHG1 /// IGHM /// LOC102725426 /// MIR8071-1 /// MIR8071-2,immunoglobulin heavy constant gamma 1 (G1m marker) /// immunoglobulin heavy constant mu /// uncharacterized LOC102725426 /// microRNA 8071-1 /// microRNA 8071-2,IGHG1
+227474_at,0.6915761970346369,PAX8-AS1,PAX8 antisense RNA 1,PAX8-AS1
+1554726_at,0.6945721560719822,ZNF655,zinc finger protein 655,ZNF655
+212077_at,0.6945792453590613,CALD1,caldesmon 1,CALD1
+AFFX-HUMRGE/M10098_M_at,0.6954061140279901,,,
+204838_s_at,0.6968054178245321,MLH3,mutL homolog 3,MLH3
+1553514_a_at,0.6969589874989651,VNN3,vanin 3,VNN3
+209729_at,0.6974995275166267,GAS2L1,growth arrest-specific 2 like 1,GAS2L1
+243969_at,0.6981319781591601,SLC24A4,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 4",SLC24A4
+208601_s_at,0.698545103916512,TUBB1,"tubulin, beta 1 class VI",TUBB1
+221958_s_at,0.6999893700064598,WLS,wntless Wnt ligand secretion mediator,WLS
+215990_s_at,0.7009627102719203,BCL6,B-cell CLL/lymphoma 6,BCL6
+214077_x_at,0.7027800742917623,MEIS3P1,Meis homeobox 3 pseudogene 1,MEIS3P1
+231736_x_at,0.7028196609317976,MGST1,microsomal glutathione S-transferase 1,MGST1
+217216_x_at,0.7038325031013306,MLH3,mutL homolog 3,MLH3
+1563397_at,0.7046977989380758,AC114752.3,,AC114752.3
+212667_at,0.7058333105145539,SPARC,"secreted protein, acidic, cysteine-rich (osteonectin)",SPARC
+244482_at,0.7064365061289799,,,
+235028_at,0.7066990478690705,,,
+1558075_at,0.7075971074696753,,,
+231979_at,0.7081331989390501,GABPB1-AS1,GABPB1 antisense RNA 1,GABPB1-AS1
+236462_at,0.7087297819269076,,,
+243561_at,0.708782298377547,,,
+AFFX-PheX-3_at,0.7100500472937468,,,
+235016_at,0.7103657952763083,REEP3,receptor accessory protein 3,REEP3
+242755_at,0.7110796679171973,,,
+223767_at,0.7116537459561919,GPR84,G protein-coupled receptor 84,GPR84
+1562289_at,0.7145704747238779,,,
+236439_at,0.7148346542224646,,,
+202503_s_at,0.7152048299792588,KIAA0101,KIAA0101,KIAA0101
+210073_at,0.7160797272383018,ST8SIA1,"ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 1",ST8SIA1
+221477_s_at,0.7161172507305281,LOC100129518 /// SOD2,"uncharacterized LOC100129518 /// superoxide dismutase 2, mitochondrial",LOC100129518
+229238_at,0.7162266408706157,C17orf97,chromosome 17 open reading frame 97,C17orf97
+203817_at,0.7166447326848903,GUCY1B3,"guanylate cyclase 1, soluble, beta 3",GUCY1B3
+234994_at,0.7169054925798511,TMEM200A,transmembrane protein 200A,TMEM200A
+1557749_at,0.7173482779035844,EHBP1L1,EH domain binding protein 1-like 1,EHBP1L1
+239203_at,0.7184701309384648,LSMEM1,leucine-rich single-pass membrane protein 1,LSMEM1
+1552812_a_at,0.7191206689296875,SENP1,SUMO1/sentrin specific peptidase 1,SENP1
+233406_at,0.7194160245951061,,,
+AFFX-LysX-M_at,0.7195099837437111,,,
+211163_s_at,0.7215573262956657,TNFRSF10C,"tumor necrosis factor receptor superfamily, member 10c, decoy without an intracellular domain",TNFRSF10C
+213258_at,0.7225532849310418,TFPI,tissue factor pathway inhibitor (lipoprotein-associated coagulation inhibitor),TFPI
+213006_at,0.7233006076299419,CEBPD,"CCAAT/enhancer binding protein (C/EBP), delta",CEBPD
+233302_at,0.7244764162184233,,,
+236114_at,0.7247698342434352,,,
+232122_s_at,0.7249118424262323,VEPH1,ventricular zone expressed PH domain-containing 1,VEPH1
+205624_at,0.7255134130766545,CPA3,carboxypeptidase A3 (mast cell),CPA3
+208180_s_at,0.7267522056062787,HIST1H4H,"histone cluster 1, H4h",HIST1H4H
+218340_s_at,0.726841646399056,UBA6,ubiquitin-like modifier activating enzyme 6,UBA6
+AFFX-r2-Bs-phe-3_at,0.7268918629629275,,,
+209616_s_at,0.7270228084589245,CES1 /// LOC100653057,carboxylesterase 1 /// liver carboxylesterase 1-like,CES1
+236007_at,0.7279727766313817,AKAP10,A kinase (PRKA) anchor protein 10,AKAP10
+217975_at,0.7297869020814569,WBP5,WW domain binding protein 5,WBP5
+211654_x_at,0.730656884444599,HLA-DQB1,"major histocompatibility complex, class II, DQ beta 1",HLA-DQB1
+239243_at,0.7309843799059811,ZNF638 /// ZNF638-IT1,zinc finger protein 638 /// ZNF638 intronic transcript 1 (non-protein coding),ZNF638
+1558214_s_at,0.7311356184961876,CTNNA1,"catenin (cadherin-associated protein), alpha 1, 102kDa",CTNNA1
+224823_at,0.731156349137681,MYLK,myosin light chain kinase,MYLK
+235126_at,0.7323764736802122,FLVCR1-AS1,FLVCR1 antisense RNA 1 (head to head),FLVCR1-AS1
+1554997_a_at,0.733494428417826,PTGS2,prostaglandin-endoperoxide synthase 2 (prostaglandin G/H synthase and cyclooxygenase),PTGS2
+226736_at,0.7335320937477656,CHURC1,churchill domain containing 1,CHURC1
+239102_s_at,0.7337389796689141,,,
+216605_s_at,0.7343922967068582,CEACAM21,carcinoembryonic antigen-related cell adhesion molecule 21,CEACAM21
+210354_at,0.7344868636187006,IFNG,"interferon, gamma",IFNG
+238243_at,0.7358318713222776,,,
+209773_s_at,0.7365758333634695,RRM2,ribonucleotide reductase M2,RRM2
+203435_s_at,0.7383534291351134,MME,membrane metallo-endopeptidase,MME
+221942_s_at,0.7389283604778939,GUCY1A3,"guanylate cyclase 1, soluble, alpha 3",GUCY1A3
+1556185_a_at,0.7394044699649749,CTB-167B5.2,,CTB-167B5.2
+1557078_at,0.7396468062220629,SLFN5,schlafen family member 5,SLFN5
+201739_at,0.7402726052420532,SGK1,serum/glucocorticoid regulated kinase 1,SGK1
+236432_at,0.7404402111418972,,,
+1570566_at,0.7407289619953836,,,
+239647_at,0.7410313540217627,CHST13,carbohydrate (chondroitin 4) sulfotransferase 13,CHST13
+202323_s_at,0.7418481922930572,ACBD3,acyl-CoA binding domain containing 3,ACBD3
+225283_at,0.7428578891788956,ARRDC4,arrestin domain containing 4,ARRDC4
+244779_at,0.7430980386446777,ZDHHC2,"zinc finger, DHHC-type containing 2",ZDHHC2
+219410_at,0.7441790422282409,TMEM45A,transmembrane protein 45A,TMEM45A
+203372_s_at,0.7459796760980422,SOCS2,suppressor of cytokine signaling 2,SOCS2
+216985_s_at,0.7487792731895448,STX3,syntaxin 3,STX3
+AFFX-r2-Bs-lys-3_at,0.7495410141292174,,,
+234886_at,0.7503014608390695,TCRBV15S1,SubName: Full=V_segment translation product; Flags: Fragment;,TCRBV15S1
+1552773_at,0.7512647039315374,CLEC4D,"C-type lectin domain family 4, member D",CLEC4D
+204364_s_at,0.7524941366631147,REEP1,receptor accessory protein 1,REEP1
+201107_s_at,0.7526289115582837,THBS1,thrombospondin 1,THBS1
+238407_at,0.7531898677054456,,,
+227510_x_at,0.7546857382621004,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+242476_at,0.7559229730449032,,,
+205336_at,0.7559604233980053,PVALB,parvalbumin,PVALB
+222923_s_at,0.7579455451466043,KCNE3,"potassium voltage-gated channel, Isk-related family, member 3",KCNE3
+240013_at,0.7607945117869614,,,
+229307_at,0.7609843532614021,ANKRD28,ankyrin repeat domain 28,ANKRD28
+201905_s_at,0.7639211906893647,CTDSPL,"CTD (carboxy-terminal domain, RNA polymerase II, polypeptide A) small phosphatase-like",CTDSPL
+240744_at,0.7640685823513452,CPA5,carboxypeptidase A5,CPA5
+208029_s_at,0.7655592184303855,LAPTM4B,lysosomal protein transmembrane 4 beta,LAPTM4B
+218638_s_at,0.7662020915166458,LOC100130872 /// SPON2,"uncharacterized LOC100130872 /// spondin 2, extracellular matrix protein",LOC100130872
+214196_s_at,0.7664589105590793,TPP1,tripeptidyl peptidase I,TPP1
+243395_at,0.766586427783776,,,
+1568983_a_at,0.7673653720311554,GABPB1-AS1,GABPB1 antisense RNA 1,GABPB1-AS1
+228325_at,0.7674327383953238,SPIDR,scaffolding protein involved in DNA repair,SPIDR
+210772_at,0.7691787169574283,FPR2,formyl peptide receptor 2,FPR2
+231735_s_at,0.7713621684787181,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+207704_s_at,0.7715225632971864,GAS7,growth arrest-specific 7,GAS7
+AFFX-LysX-3_at,0.7719318126528906,,,
+205411_at,0.7721123024375286,STK4,serine/threonine kinase 4,STK4
+201279_s_at,0.7733056370797755,DAB2 /// LOC101926921,"Dab, mitogen-responsive phosphoprotein, homolog 2 (Drosophila) /// uncharacterized LOC101926921",DAB2
+231720_s_at,0.7737251542139579,JAM3,junctional adhesion molecule 3,JAM3
+214525_x_at,0.7785007288785082,MLH3,mutL homolog 3,MLH3
+1557551_at,0.7787426564185298,,,
+228772_at,0.779199429685393,HNMT,histamine N-methyltransferase,HNMT
+220404_at,0.7792954673169579,GPR97,G protein-coupled receptor 97,GPR97
+234632_x_at,0.7793459620261209,,,
+201890_at,0.7794062411698218,RRM2,ribonucleotide reductase M2,RRM2
+231600_at,0.7796110807225007,CLEC12B,"C-type lectin domain family 12, member B",CLEC12B
+224412_s_at,0.7812909630021325,TRPM6,"transient receptor potential cation channel, subfamily M, member 6",TRPM6
+218232_at,0.7817207754704395,C1QA,"complement component 1, q subcomponent, A chain",C1QA
+214321_at,0.7822984099399005,NOV,nephroblastoma overexpressed,NOV
+212813_at,0.7826731590778669,JAM3,junctional adhesion molecule 3,JAM3
+1553269_at,0.7827262948980271,ZNF718,zinc finger protein 718,ZNF718
+1553842_at,0.7828248400206061,BEND2,BEN domain containing 2,BEND2
+216015_s_at,0.7833205065636166,NLRP3,"NLR family, pyrin domain containing 3",NLRP3
+1555892_s_at,0.7840120316799212,PSMD5-AS1,PSMD5 antisense RNA 1 (head to head),PSMD5-AS1
+233827_s_at,0.785587334450152,SUPT16H,suppressor of Ty 16 homolog (S. cerevisiae),SUPT16H
+210077_s_at,0.786051155565845,SRSF5,serine/arginine-rich splicing factor 5,SRSF5
+243088_at,0.7864214350204453,,,
+211077_s_at,0.7868764514233603,TLK1,tousled-like kinase 1,TLK1
+1565716_at,0.7882778686401063,FUS,FUS RNA binding protein,FUS
+AFFX-DapX-M_at,0.7884624003508999,,,
+241893_at,0.7884900608094858,,,
+205612_at,0.7886949244765507,MMRN1,multimerin 1,MMRN1
+212573_at,0.7890607083157678,ENDOD1,endonuclease domain containing 1,ENDOD1
+1564776_at,0.7898795472953973,RP11-158G18.1,,RP11-158G18.1
+225612_s_at,0.7923333666286305,B3GNT5,"UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase 5",B3GNT5
+214469_at,0.7927702062685866,HIST1H2AE,"histone cluster 1, H2ae",HIST1H2AE
+235456_at,0.7929194881914431,,,
+227230_s_at,0.7931317113189714,KIAA1211,KIAA1211,KIAA1211
+203196_at,0.7938144899102351,ABCC4,"ATP-binding cassette, sub-family C (CFTR/MRP), member 4",ABCC4
+239412_at,0.7946668044925681,IRF5,interferon regulatory factor 5,IRF5
+207674_at,0.7970748921125023,FCAR,"Fc fragment of IgA, receptor for",FCAR
+221160_s_at,0.7974230326044729,CABP5,calcium binding protein 5,CABP5
+235885_at,0.797447739702575,P2RY12,"purinergic receptor P2Y, G-protein coupled, 12",P2RY12
+227824_at,0.8001919117023936,PRKCB,"protein kinase C, beta",PRKCB
+214039_s_at,0.8008256199805143,LAPTM4B,lysosomal protein transmembrane 4 beta,LAPTM4B
+219998_at,0.8034459206141001,LGALSL,"lectin, galactoside-binding-like",LGALSL
+230833_at,0.8036631661923215,ACRBP,acrosin binding protein,ACRBP
+242583_at,0.8038005507031258,STON2,stonin 2,STON2
+242134_at,0.8047160152025458,,,
+207008_at,0.806306888280577,CXCR2,chemokine (C-X-C motif) receptor 2,CXCR2
+1554918_a_at,0.807239006402435,ABCC4,"ATP-binding cassette, sub-family C (CFTR/MRP), member 4",ABCC4
+39402_at,0.8077849420731369,IL1B,"interleukin 1, beta",IL1B
+203591_s_at,0.8078173985740681,CSF3R,colony stimulating factor 3 receptor (granulocyte),CSF3R
+242688_at,0.807911356452774,,,
+223754_at,0.8090297710335731,C2orf88,chromosome 2 open reading frame 88,C2orf88
+210993_s_at,0.8110314491689496,SMAD1,SMAD family member 1,SMAD1
+210517_s_at,0.81214687587332,AKAP12,A kinase (PRKA) anchor protein 12,AKAP12
+215783_s_at,0.8122997629807563,ALPL,"alkaline phosphatase, liver/bone/kidney",ALPL
+222145_at,0.8123545457473492,,,
+1552516_a_at,0.8124844828296688,HIPK1,homeodomain interacting protein kinase 1,HIPK1
+229327_s_at,0.8145707696292527,,,
+230425_at,0.8156679621941701,EPHB1,EPH receptor B1,EPHB1
+1553055_a_at,0.8167462789618778,SLFN5,schlafen family member 5,SLFN5
+203434_s_at,0.8167859308595055,MME,membrane metallo-endopeptidase,MME
+202627_s_at,0.8170793330639327,SERPINE1,"serpin peptidase inhibitor, clade E (nexin, plasminogen activator inhibitor type 1), member 1",SERPINE1
+243006_at,0.8210550674430881,,,
+220570_at,0.8219476059174214,RETN,resistin,RETN
+1556277_a_at,0.822182438305201,PAPD4,PAP associated domain containing 4,PAPD4
+212681_at,0.822402728471834,EPB41L3,erythrocyte membrane protein band 4.1-like 3,EPB41L3
+232035_at,0.8225617555992194,HIST1H4H,"histone cluster 1, H4h",HIST1H4H
+235518_at,0.8225885616071016,SLC8A1,"solute carrier family 8 (sodium/calcium exchanger), member 1",SLC8A1
+222922_at,0.8229331519510039,KCNE3,"potassium voltage-gated channel, Isk-related family, member 3",KCNE3
+229045_at,0.8235018371368457,SNX20,sorting nexin 20,SNX20
+201015_s_at,0.82360714570074,JUP,junction plakoglobin,JUP
+210119_at,0.8243842887460172,KCNJ15,"potassium inwardly-rectifying channel, subfamily J, member 15",KCNJ15
+218872_at,0.8251339226941251,TESC,tescalcin,TESC
+1559156_at,0.8252542971759261,,,
+231252_at,0.825836557394958,KANSL1L,KAT8 regulatory NSL complex subunit 1-like,KANSL1L
+240665_at,0.82637954377279,,,
+211732_x_at,0.8267118354967075,HNMT,histamine N-methyltransferase,HNMT
+215891_s_at,0.8293471324830651,GM2A,GM2 ganglioside activator,GM2A
+201906_s_at,0.830810655878973,CTDSPL,"CTD (carboxy-terminal domain, RNA polymerase II, polypeptide A) small phosphatase-like",CTDSPL
+232629_at,0.8319388345734526,PROK2,prokineticin 2,PROK2
+223360_at,0.8333303354294972,SPATC1L,spermatogenesis and centriole associated 1-like,SPATC1L
+238348_x_at,0.8335597267836358,,,
+217739_s_at,0.8340255903822427,NAMPT,nicotinamide phosphoribosyltransferase,NAMPT
+242673_at,0.8349038467588591,,,
+242068_at,0.835164880228273,,,
+206111_at,0.8351858614948926,RNASE2,"ribonuclease, RNase A family, 2 (liver, eosinophil-derived neurotoxin)",RNASE2
+214540_at,0.8383909329352041,HIST1H2BO,"histone cluster 1, H2bo",HIST1H2BO
+1555680_a_at,0.8402323283256684,SMOX,spermine oxidase,SMOX
+206207_at,0.8411637053266238,CLC,Charcot-Leyden crystal galectin,CLC
+213472_at,0.8442884899005141,HNRNPH1,heterogeneous nuclear ribonucleoprotein H1 (H),HNRNPH1
+216782_at,0.8447324665706899,,,
+209676_at,0.8466632422235345,TFPI,tissue factor pathway inhibitor (lipoprotein-associated coagulation inhibitor),TFPI
+242440_at,0.8473770317538825,,,
+217777_s_at,0.8475964876374282,PTPLAD1,protein tyrosine phosphatase-like A domain containing 1,PTPLAD1
+207550_at,0.8478373226106263,MPL,"MPL proto-oncogene, thrombopoietin receptor",MPL
+1555167_s_at,0.8517924652727722,NAMPT,nicotinamide phosphoribosyltransferase,NAMPT
+202589_at,0.8520099999519498,TYMS,thymidylate synthetase,TYMS
+230860_at,0.8521966716017537,CEP19,centrosomal protein 19kDa,CEP19
+230574_at,0.8527385769167474,LOC100130938,uncharacterized LOC100130938,LOC100130938
+243802_at,0.854049779888334,DNAH12,"dynein, axonemal, heavy chain 12",DNAH12
+231042_s_at,0.8544764968007118,,,
+221999_at,0.855488562116559,VRK3,vaccinia related kinase 3,VRK3
+219957_at,0.8557910011648849,RUFY2,RUN and FYVE domain containing 2,RUFY2
+242117_at,0.8558463348130593,,,
+215352_at,0.8560109373595521,GIMAP1-GIMAP5 /// GIMAP5,"GIMAP1-GIMAP5 readthrough /// GTPase, IMAP family member 5",GIMAP1-GIMAP5
+203184_at,0.8565986833580405,FBN2,fibrillin 2,FBN2
+1555996_s_at,0.8569883861450648,EIF4A2 /// MIR1248 /// SNORA4 /// SNORA63 /// SNORA81 /// SNORD2,"eukaryotic translation initiation factor 4A2 /// microRNA 1248 /// small nucleolar RNA, H/ACA box 4 /// small nucleolar RNA, H/ACA box 63 /// small nucleolar RNA, H/ACA box 81 /// small nucleolar RNA, C/D box 2",EIF4A2
+201888_s_at,0.8580169937842322,IL13RA1,"interleukin 13 receptor, alpha 1",IL13RA1
+217738_at,0.8596051156634534,NAMPT,nicotinamide phosphoribosyltransferase,NAMPT
+206515_at,0.8600146566547148,CYP4F3,"cytochrome P450, family 4, subfamily F, polypeptide 3",CYP4F3
+233690_at,0.8612100017140986,,,
+226665_at,0.8613704478250918,AHSA2,"AHA1, activator of heat shock 90kDa protein ATPase homolog 2 (yeast)",AHSA2
+1554679_a_at,0.8630945565265878,LAPTM4B,lysosomal protein transmembrane 4 beta,LAPTM4B
+212768_s_at,0.8644806346861732,OLFM4,olfactomedin 4,OLFM4
+205114_s_at,0.8651850954566929,CCL3 /// CCL3L1 /// CCL3L3,chemokine (C-C motif) ligand 3 /// chemokine (C-C motif) ligand 3-like 1 /// chemokine (C-C motif) ligand 3-like 3,CCL3
+234644_x_at,0.8655872558648189,TNFRSF10C,"tumor necrosis factor receptor superfamily, member 10c, decoy without an intracellular domain",TNFRSF10C
+201904_s_at,0.8659532845313904,CTDSPL,"CTD (carboxy-terminal domain, RNA polymerase II, polypeptide A) small phosphatase-like",CTDSPL
+229541_at,0.8661726499977085,,,
+205463_s_at,0.8669675821858079,PDGFA,platelet-derived growth factor alpha polypeptide,PDGFA
+1558697_a_at,0.8680616535579904,KIAA0430,KIAA0430,KIAA0430
+1555766_a_at,0.86891038453073,GNG2,"guanine nucleotide binding protein (G protein), gamma 2",GNG2
+232744_x_at,0.8691270448417336,,,
+206883_x_at,0.8698920130567172,GP9,glycoprotein IX (platelet),GP9
+212606_at,0.8703211669110448,WDFY3,WD repeat and FYVE domain containing 3,WDFY3
+229830_at,0.8705045588742696,,,
+224321_at,0.8706157305114884,TMEFF2,transmembrane protein with EGF-like and two follistatin-like domains 2,TMEFF2
+227180_at,0.872094479852538,ELOVL7,ELOVL fatty acid elongase 7,ELOVL7
+239486_at,0.8731751153395644,REL,v-rel avian reticuloendotheliosis viral oncogene homolog,REL
+201616_s_at,0.8754404546806718,CALD1,caldesmon 1,CALD1
+201235_s_at,0.8757780764718794,BTG2,"BTG family, member 2",BTG2
+220336_s_at,0.8761640798858361,GP6,glycoprotein VI (platelet),GP6
+AFFX-r2-Bs-dap-M_at,0.8776774137715656,,,
+1564139_at,0.8785718148013284,A2M-AS1,A2M antisense RNA 1,A2M-AS1
+204007_at,0.8785832980491052,FCGR3B,"Fc fragment of IgG, low affinity IIIb, receptor (CD16b)",FCGR3B
+227404_s_at,0.8800637919460154,EGR1,early growth response 1,EGR1
+222662_at,0.8811623574615106,PPP1R3B,"protein phosphatase 1, regulatory subunit 3B",PPP1R3B
+208579_x_at,0.8869366316269603,H2BFS,"H2B histone family, member S (pseudogene)",H2BFS
+210095_s_at,0.8882585905832158,IGFBP3,insulin-like growth factor binding protein 3,IGFBP3
+1557811_a_at,0.888560116083928,,,
+213606_s_at,0.8885742390854375,ARHGDIA,Rho GDP dissociation inhibitor (GDI) alpha,ARHGDIA
+1555978_s_at,0.8885757569241567,MYL12A,"myosin, light chain 12A, regulatory, non-sarcomeric",MYL12A
+217966_s_at,0.8890245135087825,FAM129A,"family with sequence similarity 129, member A",FAM129A
+211307_s_at,0.8892105949004501,FCAR,"Fc fragment of IgA, receptor for",FCAR
+227769_at,0.8897290458401994,GPR27,G protein-coupled receptor 27,GPR27
+239893_at,0.8900800729788026,,,
+215666_at,0.8914126233372917,HLA-DRB4,"major histocompatibility complex, class II, DR beta 4",HLA-DRB4
+209686_at,0.892133303373772,S100B,S100 calcium binding protein B,S100B
+229228_at,0.8931423194500293,CREB5 /// LOC401317,cAMP responsive element binding protein 5 /// uncharacterized LOC401317,CREB5
+210773_s_at,0.8937222725756542,FPR2,formyl peptide receptor 2,FPR2
+219984_s_at,0.8945247021982803,HRASLS,HRAS-like suppressor,HRASLS
+226931_at,0.8963560830908416,TMTC1,transmembrane and tetratricopeptide repeat containing 1,TMTC1
+31874_at,0.8973287045252311,GAS2L1,growth arrest-specific 2 like 1,GAS2L1
+210169_at,0.8983208667895237,SEC14L5,SEC14-like 5 (S. cerevisiae),SEC14L5
+241015_at,0.899158143175861,,,
+206881_s_at,0.9001258458521156,LILRA3,"leukocyte immunoglobulin-like receptor, subfamily A (without TM domain), member 3",LILRA3
+225105_at,0.9021256949438696,C12orf75,chromosome 12 open reading frame 75,C12orf75
+239409_at,0.9026640043514232,,,
+205461_at,0.9030727714521629,RAB35,"RAB35, member RAS oncogene family",RAB35
+241403_at,0.9039907009937473,CLK4,CDC-like kinase 4,CLK4
+205197_s_at,0.9041088108020873,ATP7A,"ATPase, Cu++ transporting, alpha polypeptide",ATP7A
+220528_at,0.9065103966418118,VNN3,vanin 3,VNN3
+1560262_at,0.9074857636156966,AP001189.4,,AP001189.4
+1559835_at,0.9080859806779756,LINC01410,long intergenic non-protein coding RNA 1410,LINC01410
+242312_x_at,0.9111219341210757,,,
+205285_s_at,0.9114274866743265,FYB,FYN binding protein,FYB
+232431_at,0.914005771955833,NR3C1,"nuclear receptor subfamily 3, group C, member 1 (glucocorticoid receptor)",NR3C1
+1554696_s_at,0.9147423951601609,TYMS,thymidylate synthetase,TYMS
+1557924_s_at,0.9188747026830739,ALPL,"alkaline phosphatase, liver/bone/kidney",ALPL
+231341_at,0.9197297702915262,SLC35D3,"solute carrier family 35, member D3",SLC35D3
+223940_x_at,0.9198397222678939,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+207890_s_at,0.9208494909358722,MMP25,matrix metallopeptidase 25,MMP25
+203936_s_at,0.9209731261111826,MMP9,"matrix metallopeptidase 9 (gelatinase B, 92kDa gelatinase, 92kDa type IV collagenase)",MMP9
+206167_s_at,0.9210028500729434,ARHGAP6,Rho GTPase activating protein 6,ARHGAP6
+224391_s_at,0.9227199032238457,SIAE,sialic acid acetylesterase,SIAE
+211410_x_at,0.9249204887744149,KIR2DL5A,"killer cell immunoglobulin-like receptor, two domains, long cytoplasmic tail, 5A",KIR2DL5A
+241905_at,0.9251606275389693,PIK3C2A,"phosphatidylinositol-4-phosphate 3-kinase, catalytic subunit type 2 alpha",PIK3C2A
+231109_at,0.9283956113472018,,,
+1554600_s_at,0.929426789013805,LMNA,lamin A/C,LMNA
+237626_at,0.930220872372552,,,
+207840_at,0.9306881345890058,CD160,CD160 molecule,CD160
+238428_at,0.9311274603609276,KCNJ15,"potassium inwardly-rectifying channel, subfamily J, member 15",KCNJ15
+206548_at,0.9319156228642245,,,
+240265_at,0.9329988147857429,TRAF3IP3,TRAF3 interacting protein 3,TRAF3IP3
+243296_at,0.9331327290192695,NAMPT,nicotinamide phosphoribosyltransferase,NAMPT
+240499_at,0.9340075384140845,,,
+208767_s_at,0.9359089876657769,LAPTM4B,lysosomal protein transmembrane 4 beta,LAPTM4B
+210553_x_at,0.9366763031831008,LOC100507472 /// PCSK6,uncharacterized LOC100507472 /// proprotein convertase subtilisin/kexin type 6,LOC100507472
+229704_at,0.9382321997242034,,,
+223696_at,0.9390045454271588,ARSD,arylsulfatase D,ARSD
+214971_s_at,0.9398515274703917,ST6GAL1,"ST6 beta-galactosamide alpha-2,6-sialyltranferase 1",ST6GAL1
+212805_at,0.9416016511761632,PRUNE2,prune homolog 2 (Drosophila),PRUNE2
+201110_s_at,0.9420839123869865,THBS1,thrombospondin 1,THBS1
+243509_at,0.9449768634676919,,,
+219882_at,0.9456763872956018,TTLL7,"tubulin tyrosine ligase-like family, member 7",TTLL7
+225987_at,0.9475715301528151,STEAP4,STEAP family member 4,STEAP4
+226275_at,0.9488103133466317,MXD1,MAX dimerization protein 1,MXD1
+221695_s_at,0.9514088601219263,MAP3K2,mitogen-activated protein kinase kinase kinase 2,MAP3K2
+238342_at,0.9515236014942675,,,
+226146_at,0.9517928220522546,HEIH,hepatocellular carcinoma up-regulated EZH2-associated long non-coding RNA,HEIH
+210379_s_at,0.9524753072361185,TLK1,tousled-like kinase 1,TLK1
+1569401_at,0.9531352612607126,CLEC12A,"C-type lectin domain family 12, member A",CLEC12A
+208527_x_at,0.9559199087982979,HIST1H2BE,"histone cluster 1, H2be",HIST1H2BE
+214657_s_at,0.9572293430366801,MIR612 /// NEAT1,microRNA 612 /// nuclear paraspeckle assembly transcript 1 (non-protein coding),MIR612
+224568_x_at,0.9578926355188727,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+230585_at,0.9584359609718109,KCNJ15,"potassium inwardly-rectifying channel, subfamily J, member 15",KCNJ15
+202241_at,0.9593567245426308,TRIB1,tribbles pseudokinase 1,TRIB1
+212806_at,0.9595229681507003,PRUNE2,prune homolog 2 (Drosophila),PRUNE2
+205746_s_at,0.9596262648544284,ADAM17,ADAM metallopeptidase domain 17,ADAM17
+201243_s_at,0.9598397561267011,ATP1B1,"ATPase, Na+/K+ transporting, beta 1 polypeptide",ATP1B1
+242299_at,0.9602867107815349,,,
+211806_s_at,0.9604159652312485,KCNJ15,"potassium inwardly-rectifying channel, subfamily J, member 15",KCNJ15
+206522_at,0.9615619213040517,MGAM,maltase-glucoamylase (alpha-glucosidase),MGAM
+208490_x_at,0.9623216240984113,HIST1H2BC /// HIST1H2BE /// HIST1H2BF /// HIST1H2BG /// HIST1H2BI,"histone cluster 1, H2bc /// histone cluster 1, H2be /// histone cluster 1, H2bf /// histone cluster 1, H2bg /// histone cluster 1, H2bi",HIST1H2BC
+228648_at,0.9627076846024881,LRG1,leucine-rich alpha-2-glycoprotein 1,LRG1
+206115_at,0.9642942598204652,EGR3,early growth response 3,EGR3
+220421_at,0.96480258787114,BTNL8,butyrophilin-like 8,BTNL8
+213537_at,0.9650962052549696,HLA-DPA1,"major histocompatibility complex, class II, DP alpha 1",HLA-DPA1
+232213_at,0.965157956162057,PELI1,pellino E3 ubiquitin protein ligase 1,PELI1
+1565717_s_at,0.9668894634470084,FUS,FUS RNA binding protein,FUS
+230550_at,0.9669143980114066,MS4A6A,"membrane-spanning 4-domains, subfamily A, member 6A",MS4A6A
+202555_s_at,0.9677940986847925,MYLK,myosin light chain kinase,MYLK
+1567628_at,0.9700075506032155,CD74,"CD74 molecule, major histocompatibility complex, class II invariant chain",CD74
+336_at,0.9705692459991123,TBXA2R,thromboxane A2 receptor,TBXA2R
+208523_x_at,0.9715105469867688,HIST1H2BC /// HIST1H2BE /// HIST1H2BF /// HIST1H2BG /// HIST1H2BI,"histone cluster 1, H2bc /// histone cluster 1, H2be /// histone cluster 1, H2bf /// histone cluster 1, H2bg /// histone cluster 1, H2bi",HIST1H2BC
+202554_s_at,0.9721396365550448,GSTM3,glutathione S-transferase mu 3 (brain),GSTM3
+224965_at,0.9724846110203306,GNG2,"guanine nucleotide binding protein (G protein), gamma 2",GNG2
+209289_at,0.9740854113829693,NFIB,nuclear factor I/B,NFIB
+1557227_s_at,0.9744588296022915,TPR,"translocated promoter region, nuclear basket protein",TPR
+220784_s_at,0.9769625881551519,UTS2,urotensin 2,UTS2
+207389_at,0.9772304023251894,GP1BA,"glycoprotein Ib (platelet), alpha polypeptide",GP1BA
+229967_at,0.9777620515989542,CMTM2,CKLF-like MARVEL transmembrane domain containing 2,CMTM2
+203324_s_at,0.9780234511782389,CAV2,caveolin 2,CAV2
+238183_at,0.9804785092461826,,,
+227306_at,0.9805208076666145,RP11-363E7.4,,RP11-363E7.4
+1552950_at,0.9814383033131264,C15orf26,chromosome 15 open reading frame 26,C15orf26
+1563088_a_at,0.9836179970265302,LOC284837,uncharacterized LOC284837,LOC284837
+223717_s_at,0.9836699858585513,ACRBP,acrosin binding protein,ACRBP
+1560527_at,0.9840662463439134,NFE4,"nuclear factor, erythroid 4",NFE4
+222892_s_at,0.9879172546847526,TMEM40,transmembrane protein 40,TMEM40
+239798_at,0.9905472578736128,PDK1,"pyruvate dehydrogenase kinase, isozyme 1",PDK1
+239629_at,0.9910398507285499,,,
+222803_at,0.9911861149798132,PRTFDC1,phosphoribosyl transferase domain containing 1,PRTFDC1
+220467_at,0.9913972350684367,,,
+1568720_at,0.9915935134344098,ZNF506,zinc finger protein 506,ZNF506
+243086_at,0.9916289586624323,,,
+243115_at,0.9920206603058754,,,
+1565347_s_at,0.99349855940853,TFE3,transcription factor binding to IGHM enhancer 3,TFE3
+201242_s_at,0.9938974851137744,ATP1B1,"ATPase, Na+/K+ transporting, beta 1 polypeptide",ATP1B1
+1555039_a_at,0.9943684354199559,ABCC4,"ATP-binding cassette, sub-family C (CFTR/MRP), member 4",ABCC4
+1560034_a_at,0.994816774891635,,,
+1568838_at,0.9958771597212593,WASIR1 /// WASIR1 /// WASIR2 /// WASIR2,WASH and IL9R antisense RNA 1 ///  /// WASH and IL9R antisense RNA 2 ///,WASIR1
+222719_s_at,0.9962453666175652,PDGFC,platelet derived growth factor C,PDGFC
+202391_at,0.9964565985495789,BASP1,"brain abundant, membrane attached signal protein 1",BASP1
+240065_at,0.9978292219586682,FAM81B,"family with sequence similarity 81, member B",FAM81B
+230543_at,0.9980433464135214,,,
+238465_at,0.9982563083860546,SETD9,SET domain containing 9,SETD9
+223577_x_at,0.9982656435779279,MALAT1,metastasis associated lung adenocarcinoma transcript 1 (non-protein coding),MALAT1
+204041_at,0.9984326631751816,MAOB,monoamine oxidase B,MAOB

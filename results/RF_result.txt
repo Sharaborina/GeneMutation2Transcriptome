@@ -1,0 +1,100 @@
+Лог:
+
+/Users/lyubovsharaborina/PycharmProjects/InterpretNN/.venv/bin/python /Users/lyubovsharaborina/PycharmProjects/InterpretNN/ml_baseline_analysis.py
+Loading data...
+Expression: (34, 54675)
+Metadata: (34, 4)
+label
+1    24
+0    10
+Name: count, dtype: int64
+
+=== Cross-validation (Random Forest) ===
+
+Fold 1
+Accuracy:  1.000
+Precision: 1.000
+Recall:    1.000
+F1-score:  1.000
+
+Fold 2
+Accuracy:  1.000
+Precision: 1.000
+Recall:    1.000
+F1-score:  1.000
+
+Fold 3
+Accuracy:  0.857
+Precision: 0.833
+Recall:    1.000
+F1-score:  0.909
+
+Fold 4
+Accuracy:  1.000
+Precision: 1.000
+Recall:    1.000
+F1-score:  1.000
+
+Fold 5
+Accuracy:  1.000
+Precision: 1.000
+Recall:    1.000
+F1-score:  1.000
+
+=== CV Results ===
+Accuracy:  0.971 ± 0.057
+Precision: 0.967 ± 0.067
+Recall:    1.000 ± 0.000
+F1-score:  0.982 ± 0.036
+
+Training final model on ALL data...
+
+Feature importance...
+              gene  rf_importance gene_symbol_clean
+109      204439_at       0.020905            IFI44L
+80       242625_at       0.016755             RSAD2
+1521   209771_x_at       0.013685              CD24
+15     211560_s_at       0.013562             ALAS2
+620       44673_at       0.013233           SIGLEC1
+736      227609_at       0.011737            EPSTI1
+424      202086_at       0.010929               MX1
+1837   208651_x_at       0.009185              CD24
+389      231933_at       0.008964            MARCH8
+1175     220068_at       0.008863            VPREB3
+1551   216379_x_at       0.008662              CD24
+1573   205552_s_at       0.008645              OAS1
+882      225167_at       0.008589            FRMD4A
+113      213797_at       0.008553             RSAD2
+371      205569_at       0.008519             LAMP3
+1829    44790_s_at       0.008450         KIAA0226L
+57     216833_x_at       0.008445              GYPB
+1713     228372_at       0.008097         C10orf128
+58    1552583_s_at       0.007860            ABCC13
+17       240336_at       0.007495               HBM
+
+Running SHAP on full model...
+SHAP shape: (34, 2000)
+
+Top SHAP genes:
+             gene  shap_importance gene_symbol_clean
+109     204439_at         0.010234            IFI44L
+80      242625_at         0.008115             RSAD2
+1521  209771_x_at         0.007047              CD24
+620      44673_at         0.006865           SIGLEC1
+15    211560_s_at         0.006497             ALAS2
+736     227609_at         0.005826            EPSTI1
+424     202086_at         0.005552               MX1
+371     205569_at         0.004694             LAMP3
+1573  205552_s_at         0.004640              OAS1
+1175    220068_at         0.004498            VPREB3
+1551  216379_x_at         0.004439              CD24
+389     231933_at         0.004380            MARCH8
+113     213797_at         0.004376             RSAD2
+882     225167_at         0.004288            FRMD4A
+57    216833_x_at         0.004197              GYPB
+1837  208651_x_at         0.004135              CD24
+1829   44790_s_at         0.003961         KIAA0226L
+908   210873_x_at         0.003894          APOBEC3A
+17      240336_at         0.003729               HBM
+480   211699_x_at         0.003638              HBA1
+

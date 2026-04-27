@@ -1,0 +1,15 @@
+cat > .gitignore <<'EOF'
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+
+data/raw/
+*.soft
+*.soft.gz
+GPL570.txt
+
+data/processed/expression_matrix_GSE35007.csv
+data/processed/expression_matrix_GSE53441.csv
+EOF

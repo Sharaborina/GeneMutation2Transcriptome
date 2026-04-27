@@ -1,0 +1,4 @@
+Real accuracy: 0.9714
+Permutation mean accuracy: 0.6765
+Permutation std accuracy: 0.0471
+Permutation p-value: 0.0099

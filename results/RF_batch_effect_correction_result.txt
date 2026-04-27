@@ -1,0 +1,50 @@
+/Users/lyubovsharaborina/PycharmProjects/InterpretNN/.venv/bin/python /Users/lyubovsharaborina/PycharmProjects/InterpretNN/ml_baseline_with_batch_effect_correction.py
+Expression: (34, 54675)
+Labels:
+label
+1    24
+0    10
+Name: count, dtype: int64
+
+=== RF top 2000 ===
+Accuracy:  0.971 ± 0.064
+Precision: 0.967 ± 0.075
+Recall:    1.000 ± 0.000
+F1-score:  0.982 ± 0.041
+
+=== RF top 500 ===
+Accuracy:  0.971 ± 0.064
+Precision: 0.967 ± 0.075
+Recall:    1.000 ± 0.000
+F1-score:  0.982 ± 0.041
+
+=== RF top 200 ===
+Accuracy:  0.938 ± 0.085
+Precision: 0.967 ± 0.075
+Recall:    0.950 ± 0.112
+F1-score:  0.953 ± 0.067
+
+=== RF centered top 2000 ===
+Accuracy:  0.971 ± 0.064
+Precision: 0.967 ± 0.075
+Recall:    1.000 ± 0.000
+F1-score:  0.982 ± 0.041
+
+=== RF centered top 500 ===
+Accuracy:  0.971 ± 0.064
+Precision: 0.967 ± 0.075
+Recall:    1.000 ± 0.000
+F1-score:  0.982 ± 0.041
+
+=== RF centered top 200 ===
+Accuracy:  0.938 ± 0.085
+Precision: 0.967 ± 0.075
+Recall:    0.950 ± 0.112
+F1-score:  0.953 ± 0.067
+ComBat skipped: no batch column found in metadata.
+
+=== Permutation test ===
+Real accuracy: 0.971
+Permutation mean accuracy: 0.677
+Permutation std accuracy: 0.047
+Permutation p-value: 0.0099
